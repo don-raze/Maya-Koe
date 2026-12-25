@@ -7,7 +7,7 @@
  <!-- ======================================================================
  PWA FULLSCREEN MOBILE-WEB-APP META TAGS & STANDALONE MANIFEST
  ====================================================================== -->
- <title>[ 💎♾️Maya Koe 🤫🫦🖤💖 ] v4.5 — 7-Tab Sanctuary Studio</title>
+ <title>[ 💎♾️Maya Koe 🤫🫦🖤💖 ] v4.6 — 7-Tab Sanctuary Studio</title>
  <meta name="description" content="Sanctuary Studio — Mobile-first bilingual Mega-Scroll Voice Reader and 3-Register Tokyo Japanese Translator." />
  <meta name="application-name" content="Maya Koe Studio" />
  <meta name="mobile-web-app-capable" content="yes" />
@@ -31,7 +31,7 @@
  <link
  rel="manifest"
  id="pwa-manifest-link"
- href="data:application/manifest+json,%7B%22name%22%3A%22Maya%20Koe%20v4.5%20%E2%80%94%20Sanctuary%20Studio%22%2C%22short_name%22%3A%22Maya%20Koe%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22background_color%22%3A%22%2308090D%22%2C%22theme_color%22%3A%22%2308090D%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%2520viewBox%3D'0%25200%2520512%2520512'%253E%253Crect%2520width%3D'512'%2520height%3D'512'%2520rx%3D'112'%2520fill%3D'%252308090D'%2F%253E%253Crect%2520x%3D'24'%2520y%3D'24'%2520width%3D'464'%2520height%3D'464'%2520rx%3D'92'%2520fill%3D'none'%2520stroke%3D'%2523F3CF65'%2520stroke-width%3D'16'%2F%253E%253Cpath%2520d%3D'M256%2520104%2520L384%2520232%2520L256%2520408%2520L128%2520232%2520Z'%2520fill%3D'none'%2520stroke%3D'%2523F3CF65'%2520stroke-width%3D'20'%2520stroke-linejoin%3D'round'%2F%253E%253Ccircle%2520cx%3D'256'%2520cy%3D'232'%2520r%3D'36'%2520fill%3D'%2523F3CF65'%2F%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D"
+ href="data:application/manifest+json,%7B%22name%22%3A%22Maya%20Koe%20v4.6%20%E2%80%94%20Sanctuary%20Studio%22%2C%22short_name%22%3A%22Maya%20Koe%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22background_color%22%3A%22%2308090D%22%2C%22theme_color%22%3A%22%2308090D%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%2520viewBox%3D'0%25200%2520512%2520512'%253E%253Crect%2520width%3D'512'%2520height%3D'512'%2520rx%3D'112'%2520fill%3D'%252308090D'%2F%253E%253Crect%2520x%3D'24'%2520y%3D'24'%2520width%3D'464'%2520height%3D'464'%2520rx%3D'92'%2520fill%3D'none'%2520stroke%3D'%2523F3CF65'%2520stroke-width%3D'16'%2F%253E%253Cpath%2520d%3D'M256%2520104%2520L384%2520232%2520L256%2520408%2520L128%2520232%2520Z'%2520fill%3D'none'%2520stroke%3D'%2523F3CF65'%2520stroke-width%3D'20'%2520stroke-linejoin%3D'round'%2F%253E%253Ccircle%2520cx%3D'256'%2520cy%3D'232'%2520r%3D'36'%2520fill%3D'%2523F3CF65'%2F%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D"
  />
 
  <style>
@@ -656,6 +656,78 @@
  opacity: 0.35;
  transform: scale(0.98);
  }
+
+ /* v4.6 S-Pen Style Line-Match Pairs Connector Game */
+ .lm-board {
+ position: relative;
+ display: grid;
+ grid-template-columns: 1fr 44px 1fr;
+ gap: 0;
+ align-items: stretch;
+ }
+ .lm-col {
+ display: flex;
+ flex-direction: column;
+ gap: 10px;
+ position: relative;
+ z-index: 2;
+ }
+ .lm-svg-overlay {
+ position: absolute;
+ inset: 0;
+ width: 100%;
+ height: 100%;
+ pointer-events: none;
+ z-index: 1;
+ overflow: visible;
+ }
+ .lm-node {
+ width: 100%;
+ min-height: 68px;
+ padding: 9px 10px;
+ border-radius: 14px;
+ border: 1.5px solid var(--card-inner-border);
+ background: var(--card-inner-bg);
+ color: var(--text-primary);
+ text-align: left;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ gap: 2px;
+ position: relative;
+ transition: all 0.16s ease;
+ }
+ .lm-node:hover:not(:disabled) {
+ border-color: var(--tab-active-border);
+ background: var(--btn-ghost-hover);
+ }
+ .lm-node.is-selected {
+ border-color: var(--accent);
+ background: var(--tab-active-bg);
+ box-shadow: 0 0 16px var(--ring-glow);
+ }
+ .lm-node.is-matched {
+ border-color: #34D399 !important;
+ background: rgba(16, 185, 129, 0.16) !important;
+ color: #ECFDF5 !important;
+ }
+ .lm-node.is-wrong {
+ border-color: #FB7185 !important;
+ background: rgba(244, 63, 94, 0.22) !important;
+ }
+ .lm-dot {
+ position: absolute;
+ top: 50%;
+ width: 10px;
+ height: 10px;
+ border-radius: 9999px;
+ background: var(--accent);
+ border: 2px solid var(--bg-root);
+ transform: translateY(-50%);
+ }
+ .lm-node-left .lm-dot { right: -6px; }
+ .lm-node-right .lm-dot { left: -6px; }
+ .lm-node.is-matched .lm-dot { background: #34D399; }
 
  /* v4.0 On-Stage Quick Switcher Pills */
  .stage-quick-bar {
@@ -1727,7 +1799,7 @@
  </button>
 
  <div class="brand-text">
- <h1 class="brand-title">[ 💎♾️Maya Koe 🤫🫦🖤💖 ] <span class="accent">v4.5</span></h1>
+ <h1 class="brand-title">[ 💎♾️Maya Koe 🤫🫦🖤💖 ] <span class="accent">v4.6</span></h1>
  <div class="brand-sub">
  <span class="brand-studio">Sanctuary Studio</span>
  <span style="opacity:0.4">•</span>
@@ -1782,7 +1854,7 @@
  </button>
  <button type="button" id="tab-btn-ores" class="tab-btn">
  <svg class="icon-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
- <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">O.R.E.S.</span>
+ <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">Match</span>
  </button>
  </nav>
  </div>
@@ -2626,7 +2698,7 @@
  <div>
  <span class="accent-muted" style="display:block;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:6px;">Shadowing Pool</span>
  <div class="renshu-pill-group">
- <button type="button" class="renshu-opt-pill active" data-mane-pool="mixed">Mixed (Vocab + Phrases)</button>
+ <button type="button" id="btn-mane-pool-mixed" class="renshu-opt-pill active" data-mane-pool="mixed">All (Mixed)</button>
  <button type="button" class="renshu-opt-pill" data-mane-pool="vocab">Vocab Only</button>
  <button type="button" class="renshu-opt-pill" data-mane-pool="joshi">Phrases &amp; Joshi</button>
  <button type="button" class="renshu-opt-pill" data-mane-pool="custom">Custom Cards</button>
@@ -2684,6 +2756,11 @@
  <p id="mane-echo-heard" style="margin:0;font-size:14px;font-weight:600;color:var(--text-primary);"></p>
  </div>
 
+ <!-- DAS Diagnostic Error Banner (Exact Mic / Recorder / API Reason) -->
+ <div id="mane-das-error" class="error-banner hidden" style="padding:10px 12px;font-size:12px;">
+ <span id="mane-das-error-text" style="flex:1;"></span>
+ </div>
+
  <!-- Gemini 6-Axis DAS Live Scorecard Result -->
  <div id="mane-das-result" class="result-inner hidden" style="display:flex;flex-direction:column;gap:10px;">
  <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
@@ -2703,19 +2780,47 @@
  </div>
 
  <!-- ====================================================================
- TAB 7 (v4.5): O.R.E.S. LAB (OPINION • REASON • EXAMPLE • SUMMARY GAME)
+ TAB 7 (v4.6): LINE-MATCH PAIRS CONNECTOR & O.R.E.S. STORY LAB
  ==================================================================== -->
  <div id="panel-ores" class="stack-16 hidden">
  <section class="card stack-12">
  <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
  <div>
- <h2 class="section-kicker">O.R.E.S. Lab • ストーリー構成ゲーム</h2>
- <p class="sub-caption">Link Opinion → Reason → Example → Summary into fluent Tokyo mini-speeches</p>
+ <h2 class="section-kicker">Match &amp; O.R.E.S. Lab • マッチ＆構成ゲーム</h2>
+ <p id="tab7-subtitle" class="sub-caption">Draw glowing lines connecting English ↔ Japanese pairs OR link O.R.E.S. stories</p>
  </div>
  <span id="ores-score-pill" class="pill-glow tabular" style="padding:5px 12px;font-size:11.5px;">Solved 0 • Streak 0</span>
  </div>
 
- <!-- All 5 Topic Packs Filter (Zenbu!) -->
+ <!-- v4.6 Mode Switch: Line-Match Pairs vs O.R.E.S. Stories -->
+ <div class="segmented-2" role="tablist" aria-label="Tab 7 Game Mode">
+ <button type="button" id="btn-tab7-mode-match" class="seg-btn active" role="tab" aria-selected="true">
+ <span>⚡ Line-Match Pairs</span>
+ </button>
+ <button type="button" id="btn-tab7-mode-ores" class="seg-btn" role="tab" aria-selected="false">
+ <span>📖 O.R.E.S. Stories</span>
+ </button>
+ </div>
+
+ <!-- Line-Match Controls -->
+ <div id="lm-controls-bar" class="stack-12" style="gap:8px;">
+ <div id="lm-pool-pills" class="renshu-pill-group">
+ <button type="button" id="btn-lm-pool-all" class="renshu-opt-pill active" data-lm-pool="all">All Cards</button>
+ <button type="button" class="renshu-opt-pill" data-lm-pool="active">Active &amp; Recent</button>
+ <button type="button" class="renshu-opt-pill" data-lm-pool="joshi">Joshi</button>
+ <button type="button" class="renshu-opt-pill" data-lm-pool="custom">Custom</button>
+ </div>
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+ <div class="renshu-pill-group">
+ <button type="button" id="btn-lm-romaji" class="renshu-opt-pill active">Romaji: ON</button>
+ <button type="button" id="btn-lm-audio" class="renshu-opt-pill active">Auto-Audio: ON</button>
+ </div>
+ <span id="lm-round-counter" class="text-sec tabular" style="font-size:11.5px;font-weight:600;">Round 1 • 0 / 4</span>
+ </div>
+ </div>
+
+ <!-- O.R.E.S. Controls (Hidden when Line-Match is active) -->
+ <div id="ores-controls-bar" class="stack-12 hidden" style="gap:8px;">
  <div id="ores-topic-pills" class="renshu-pill-group">
  <button type="button" class="renshu-opt-pill active" data-ores-topic="all">All 5 (Zenbu!)</button>
  <button type="button" class="renshu-opt-pill" data-ores-topic="movies">🎬 Anime &amp; Movies</button>
@@ -2732,10 +2837,36 @@
  </div>
  <span id="ores-counter" class="text-sec tabular" style="font-size:11.5px;font-weight:600;">Story 1 / 15</span>
  </div>
+ </div>
  </section>
 
- <!-- Active O.R.E.S. Game Stage -->
- <section class="renshu-stage-card">
+ <!-- v4.6 MODE A: INTERACTIVE SVG LINE-MATCH PAIRS BOARD (S-PEN SKETCH EDITION!) -->
+ <section id="lm-stage-card" class="renshu-stage-card">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+ <span id="lm-status-pill" class="pill-glow" style="padding:3px 10px;font-size:10.5px;">Tap Left → Right to Connect!</span>
+ <span id="lm-streak-badge" class="accent-muted tabular" style="font-size:11.5px;font-weight:700;">Pairs 0 • Streak 0</span>
+ </div>
+
+ <div id="lm-board" class="lm-board">
+ <svg id="lm-svg" class="lm-svg-overlay" aria-hidden="true"></svg>
+ <div id="lm-col-left" class="lm-col"></div>
+ <div></div>
+ <div id="lm-col-right" class="lm-col"></div>
+ </div>
+
+ <div id="lm-complete-banner" class="result-inner hidden" style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:12px 14px;">
+ <span style="font-size:13px;font-weight:800;color:#34D399;">🏆 4/4 Clean Connections!</span>
+ <span id="lm-complete-note" class="text-sec" style="font-size:11.5px;">Tap Next 4 Pairs to keep your streak alive!</span>
+ </div>
+
+ <div style="display:flex;align-items:center;gap:8px;">
+ <button type="button" id="btn-lm-reshuffle" class="btn-ghost" style="min-height:46px;padding:8px 14px;font-size:12.5px;border-radius:14px;">Shuffle</button>
+ <button type="button" id="btn-lm-next" class="btn-primary" style="flex:1;min-height:46px;font-size:13.5px;border-radius:14px;">Next 4 Pairs →</button>
+ </div>
+ </section>
+
+ <!-- Active O.R.E.S. Game Stage (Mode B) -->
+ <section id="ores-stage-card" class="renshu-stage-card hidden">
  <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
  <span id="ores-pack-badge" class="pill-glow" style="padding:3px 10px;font-size:10.5px;">🎬 Anime &amp; Movies</span>
  <button type="button" id="btn-ores-clear" class="btn-ghost" style="min-height:32px;padding:4px 10px;font-size:11px;">Clear Slots</button>
@@ -5226,6 +5357,21 @@ ${movements[0].content}`.trim();
  maneDasAnalyzing: false,
  maneDasResult: null,
 
+ // v4.6 Tab 7 Mode & Line-Match Pairs state
+ tab7Mode: 'match', // 'match' | 'ores'
+ lmPool: 'all', // 'all' | 'active' | 'joshi' | 'custom'
+ lmShowRomaji: true,
+ lmAutoAudio: true,
+ lmRound: 1,
+ lmLeftCards: [],
+ lmRightCards: [],
+ lmSelectedSide: null, // 'left' | 'right' | null
+ lmSelectedId: null,
+ lmMatchedIds: [],
+ lmWrongPair: null,
+ lmPairsSolved: 0,
+ lmStreak: 0,
+
  // v4.5 Tab 7: O.R.E.S. Lab Mini-Game state
  oresTopic: 'all',
  oresShowHints: true,
@@ -5584,7 +5730,33 @@ ${movements[0].content}`.trim();
  oresFullEn: $('ores-full-en'),
  oresGrammarTip: $('ores-grammar-tip'),
  btnOresCheck: $('btn-ores-check'),
- btnOresNext: $('btn-ores-next')
+ btnOresNext: $('btn-ores-next'),
+
+ // v4.6 Mane Shite Upgrades & Tab 7 Line-Match Pairs
+ btnManePoolMixed: $('btn-mane-pool-mixed'),
+ maneDasError: $('mane-das-error'),
+ maneDasErrorText: $('mane-das-error-text'),
+ tab7Subtitle: $('tab7-subtitle'),
+ btnTab7ModeMatch: $('btn-tab7-mode-match'),
+ btnTab7ModeOres: $('btn-tab7-mode-ores'),
+ lmControlsBar: $('lm-controls-bar'),
+ oresControlsBar: $('ores-controls-bar'),
+ lmStageCard: $('lm-stage-card'),
+ oresStageCard: $('ores-stage-card'),
+ lmPoolPills: $('lm-pool-pills'),
+ btnLmPoolAll: $('btn-lm-pool-all'),
+ btnLmRomaji: $('btn-lm-romaji'),
+ btnLmAudio: $('btn-lm-audio'),
+ lmRoundCounter: $('lm-round-counter'),
+ lmStatusPill: $('lm-status-pill'),
+ lmStreakBadge: $('lm-streak-badge'),
+ lmBoard: $('lm-board'),
+ lmSvg: $('lm-svg'),
+ lmColLeft: $('lm-col-left'),
+ lmColRight: $('lm-col-right'),
+ lmCompleteBanner: $('lm-complete-banner'),
+ btnLmReshuffle: $('btn-lm-reshuffle'),
+ btnLmNext: $('btn-lm-next')
  };
 
  // ======================================================================
@@ -5679,7 +5851,7 @@ ${movements[0].content}`.trim();
  if (isSenses) renderSensesView();
  if (isKana) renderKanaView();
  if (isMane) renderManeView();
- if (isOres) renderOresView();
+ if (isOres) renderTab7View();
  }
 
  function autoSizeRawTextarea() {
@@ -8360,6 +8532,7 @@ ${movements[0].content}`.trim();
  state.maneDasResult = null;
  if (els.maneEchoBox) els.maneEchoBox.classList.add('hidden');
  if (els.maneDasResult) els.maneDasResult.classList.add('hidden');
+ if (els.maneDasError) els.maneDasError.classList.add('hidden');
  renderManeView();
  }
 
@@ -8397,6 +8570,9 @@ ${movements[0].content}`.trim();
  ? 'ON — Instant £0 native reference audio (Toggle OFF for Gemini TTS)'
  : 'OFF — Using Gemini Neural TTS reference voice';
 
+ if (els.btnManePoolMixed) {
+ els.btnManePoolMixed.textContent = `All ${getAllRenshuCards().length} (Mixed)`;
+ }
  const avgTxt = state.maneEchoCount > 0 ? `${Math.round(state.maneAccSum / state.maneEchoCount)}%` : '—';
  els.maneScorePill.textContent = `Echoes ${state.maneEchoCount} • Avg ${avgTxt}`;
  els.maneCardCounter.textContent = `Card ${state.maneIndex + 1} / ${state.maneQueue.length}`;
@@ -8602,8 +8778,17 @@ Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brie
  renderManeDasScorecard(scores);
  els.manePhasePill.textContent = '🎙️ 6-Axis DAS Ready';
  } catch (err) {
- showToast(err?.message || 'Could not score DAS clip');
- els.manePhasePill.textContent = 'DAS Failed — Retry';
+ const msg = String(err?.message || 'Unknown DAS error');
+ let friendly = msg;
+ if (/401|403|API_KEY|key/i.test(msg)) friendly = 'Gemini API Key rejected — double-check your key in Settings (gear icon).';
+ else if (/429|quota|rate/i.test(msg)) friendly = 'Gemini rate limit reached — wait 20 seconds and tap Full 6-Axis DAS again.';
+ else if (/Failed to fetch|NetworkError|offline/i.test(msg)) friendly = 'Network offline — check Wi-Fi or 5G connection for Gemini 6-Axis DAS.';
+ if (els.maneDasError && els.maneDasErrorText) {
+ els.maneDasErrorText.textContent = `DAS Diagnostic: ${friendly}`;
+ els.maneDasError.classList.remove('hidden');
+ }
+ showToast(friendly);
+ els.manePhasePill.textContent = 'DAS Issue — See Note';
  } finally {
  state.maneDasAnalyzing = false;
  renderManeView();
@@ -8662,6 +8847,7 @@ Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brie
 
  stopManeActiveCapture();
  els.maneDasResult.classList.add('hidden');
+ if (els.maneDasError) els.maneDasError.classList.add('hidden');
  try {
  const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
  maneAudioStream = stream;
@@ -8698,11 +8884,217 @@ Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brie
  maneMediaRecorder.stop();
  }
  }, 8000);
- } catch (_) {
- showToast('Allow microphone permission to record DAS clip');
+ } catch (err) {
+ const name = String(err?.name || '');
+ const msg = String(err?.message || '');
+ let diag = 'Microphone unavailable — check permissions and retry.';
+ if (/NotReadableError|TrackStartError|AbortError|busy|in use/i.test(name + ' ' + msg)) {
+ diag = 'Mic busy — pause Android screen recorder or other audio apps, then tap Full 6-Axis DAS!';
+ } else if (/NotAllowedError|PermissionDenied/i.test(name + ' ' + msg)) {
+ diag = 'Microphone permission blocked — allow mic access in Chrome site settings.';
+ } else if (/NotFoundError/i.test(name)) {
+ diag = 'No microphone hardware detected on this device.';
+ } else if (msg) {
+ diag = `Mic error (${name || 'capture'}): ${msg}`;
+ }
+ if (els.maneDasError && els.maneDasErrorText) {
+ els.maneDasErrorText.textContent = `Mic Diagnostic: ${diag}`;
+ els.maneDasError.classList.remove('hidden');
+ }
+ els.manePhasePill.textContent = 'Mic Busy / Blocked';
+ showToast(diag);
  state.maneDasRecording = false;
  renderManeView();
  }
+ }
+
+
+ // ======================================================================
+ // v4.6 TAB 7 MODE A: INTERACTIVE SVG LINE-MATCH PAIRS GAME (S-PEN STYLE!)
+ // ======================================================================
+ function getLmPoolCards() {
+ const all = getAllRenshuCards();
+ if (state.lmPool === 'active') return all.filter((c) => !state.renshuMasteredIds.has(c.id) && c.category !== 'joshi');
+ if (state.lmPool === 'joshi') return all.filter((c) => c.category === 'joshi');
+ if (state.lmPool === 'custom') return state.customRenshuCards.length >= 4 ? [...state.customRenshuCards] : all;
+ return all;
+ }
+
+ function buildNewLineMatchRound(incrementRound = false) {
+ if (incrementRound) state.lmRound += 1;
+ const pool = shuffleArray(getLmPoolCards());
+ const picked = pool.slice(0, Math.min(4, pool.length));
+ state.lmLeftCards = shuffleArray(picked);
+ state.lmRightCards = shuffleArray(picked);
+ state.lmSelectedSide = null;
+ state.lmSelectedId = null;
+ state.lmMatchedIds = [];
+ state.lmWrongPair = null;
+ renderTab7View();
+ }
+
+ function drawLineMatchSvgLines() {
+ if (!els.lmSvg || !els.lmBoard || state.activeTab !== 'ores' || state.tab7Mode !== 'match') return;
+ const boardRect = els.lmBoard.getBoundingClientRect();
+ if (boardRect.width === 0) return;
+
+ const strokeColor = state.theme === 'neon_makai' ? '#FF2A85' : '#F3CF65';
+ const glowColor = state.theme === 'neon_makai' ? 'rgba(255,42,133,0.7)' : 'rgba(243,207,101,0.75)';
+ const lines = [];
+
+ for (const id of state.lmMatchedIds) {
+ const leftEl = els.lmColLeft.querySelector(`[data-lm-id="${CSS.escape(id)}"]`);
+ const rightEl = els.lmColRight.querySelector(`[data-lm-id="${CSS.escape(id)}"]`);
+ if (!leftEl || !rightEl) continue;
+ const lr = leftEl.getBoundingClientRect();
+ const rr = rightEl.getBoundingClientRect();
+ const x1 = lr.right - boardRect.left;
+ const y1 = lr.top + lr.height / 2 - boardRect.top;
+ const x2 = rr.left - boardRect.left;
+ const y2 = rr.top + rr.height / 2 - boardRect.top;
+ const cx = (x1 + x2) / 2;
+ lines.push(`<path d="M ${x1} ${y1} C ${cx} ${y1}, ${cx} ${y2}, ${x2} ${y2}" fill="none" stroke="#34D399" stroke-width="3.2" stroke-linecap="round" style="filter:drop-shadow(0 0 6px rgba(52,211,153,0.75));" />`);
+ }
+
+ if (state.lmWrongPair) {
+ const leftEl = els.lmColLeft.querySelector(`[data-lm-id="${CSS.escape(state.lmWrongPair.leftId)}"]`);
+ const rightEl = els.lmColRight.querySelector(`[data-lm-id="${CSS.escape(state.lmWrongPair.rightId)}"]`);
+ if (leftEl && rightEl) {
+ const lr = leftEl.getBoundingClientRect();
+ const rr = rightEl.getBoundingClientRect();
+ const x1 = lr.right - boardRect.left;
+ const y1 = lr.top + lr.height / 2 - boardRect.top;
+ const x2 = rr.left - boardRect.left;
+ const y2 = rr.top + rr.height / 2 - boardRect.top;
+ const cx = (x1 + x2) / 2;
+ lines.push(`<path d="M ${x1} ${y1} C ${cx} ${y1}, ${cx} ${y2}, ${x2} ${y2}" fill="none" stroke="#FB7185" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round" />`);
+ }
+ }
+
+ els.lmSvg.innerHTML = lines.join('');
+ }
+
+ function handleLmNodeTap(side, cardId) {
+ if (state.lmMatchedIds.includes(cardId)) return;
+ if (state.lmWrongPair) return;
+
+ if (!state.lmSelectedSide || state.lmSelectedSide === side) {
+ // Select or toggle same side
+ if (state.lmSelectedSide === side && state.lmSelectedId === cardId) {
+ state.lmSelectedSide = null;
+ state.lmSelectedId = null;
+ } else {
+ state.lmSelectedSide = side;
+ state.lmSelectedId = cardId;
+ playToneSfx('start');
+ }
+ renderLineMatchView();
+ return;
+ }
+
+ // Opposite side tapped — test connection!
+ const leftId = side === 'left' ? cardId : state.lmSelectedId;
+ const rightId = side === 'right' ? cardId : state.lmSelectedId;
+
+ if (leftId === rightId) {
+ state.lmMatchedIds.push(leftId);
+ state.lmSelectedSide = null;
+ state.lmSelectedId = null;
+ state.lmPairsSolved += 1;
+ state.lmStreak += 1;
+ playToneSfx('hit');
+ renderLineMatchView();
+
+ const card = state.lmLeftCards.find((c) => c.id === leftId);
+ if (card && state.lmAutoAudio) {
+ const runId = ++renshuRunId;
+ speakRenshuPhrase({ text: card.japanese, lang: 'ja', forceOffline: true, runId });
+ }
+ } else {
+ state.lmStreak = 0;
+ state.lmWrongPair = { leftId, rightId };
+ state.lmSelectedSide = null;
+ state.lmSelectedId = null;
+ playToneSfx('miss');
+ renderLineMatchView();
+ setTimeout(() => {
+ state.lmWrongPair = null;
+ renderLineMatchView();
+ }, 650);
+ }
+ }
+
+ function renderLineMatchView() {
+ if (!els.lmBoard) return;
+ if (state.lmLeftCards.length === 0) {
+ buildNewLineMatchRound(false);
+ return;
+ }
+ if (els.btnLmPoolAll) els.btnLmPoolAll.textContent = `All ${getAllRenshuCards().length}`;
+ els.lmPoolPills.querySelectorAll('[data-lm-pool]').forEach((b) => {
+ b.classList.toggle('active', b.getAttribute('data-lm-pool') === state.lmPool);
+ });
+ els.btnLmRomaji.classList.toggle('active', state.lmShowRomaji);
+ els.btnLmRomaji.textContent = state.lmShowRomaji ? 'Romaji: ON' : 'Romaji: OFF';
+ els.btnLmAudio.classList.toggle('active', state.lmAutoAudio);
+ els.btnLmAudio.textContent = state.lmAutoAudio ? 'Auto-Audio: ON' : 'Auto-Audio: OFF';
+
+ const doneCount = state.lmMatchedIds.length;
+ const total = state.lmLeftCards.length;
+ els.lmRoundCounter.textContent = `Round ${state.lmRound} • ${doneCount} / ${total}`;
+ els.lmStreakBadge.textContent = `Pairs ${state.lmPairsSolved} • Streak ${state.lmStreak}`;
+ els.oresScorePill.textContent = `Pairs ${state.lmPairsSolved} • Streak ${state.lmStreak}`;
+
+ const isComplete = doneCount === total && total > 0;
+ els.lmStatusPill.textContent = isComplete
+ ? '🏆 Round Cleared!'
+ : state.lmSelectedSide
+ ? (state.lmSelectedSide === 'left' ? 'Now tap matching Japanese →' : '← Now tap matching English')
+ : 'Tap Left → Right to Connect!';
+
+ els.lmColLeft.innerHTML = state.lmLeftCards.map((c) => {
+ const isMatched = state.lmMatchedIds.includes(c.id);
+ const isSel = state.lmSelectedSide === 'left' && state.lmSelectedId === c.id;
+ const isWrong = state.lmWrongPair && state.lmWrongPair.leftId === c.id;
+ const cls = isMatched ? 'is-matched' : isWrong ? 'is-wrong' : isSel ? 'is-selected' : '';
+ return `<button type="button" class="lm-node lm-node-left ${cls}" data-lm-side="left" data-lm-id="${escapeHtml(c.id)}" ${isMatched ? 'disabled' : ''}>
+ <span style="font-size:12.5px;font-weight:700;line-height:1.3;word-break:break-word;">${escapeHtml(c.english)}</span>
+ <span class="lm-dot" aria-hidden="true"></span>
+ </button>`;
+ }).join('');
+
+ els.lmColRight.innerHTML = state.lmRightCards.map((c) => {
+ const isMatched = state.lmMatchedIds.includes(c.id);
+ const isSel = state.lmSelectedSide === 'right' && state.lmSelectedId === c.id;
+ const isWrong = state.lmWrongPair && state.lmWrongPair.rightId === c.id;
+ const cls = isMatched ? 'is-matched' : isWrong ? 'is-wrong' : isSel ? 'is-selected' : '';
+ return `<button type="button" class="lm-node lm-node-right ${cls}" data-lm-side="right" data-lm-id="${escapeHtml(c.id)}" ${isMatched ? 'disabled' : ''}>
+ <span class="lm-dot" aria-hidden="true"></span>
+ <span style="font-size:14.5px;font-weight:700;line-height:1.25;word-break:break-word;">${escapeHtml(c.japanese)}</span>
+ ${state.lmShowRomaji ? `<span class="accent" style="font-size:11.5px;font-weight:600;line-height:1.25;word-break:break-word;">${escapeHtml(c.romaji)}</span>` : ''}
+ </button>`;
+ }).join('');
+
+ els.lmCompleteBanner.classList.toggle('hidden', !isComplete);
+ requestAnimationFrame(drawLineMatchSvgLines);
+ }
+
+ function renderTab7View() {
+ const isMatch = state.tab7Mode === 'match';
+ if (els.btnTab7ModeMatch) {
+ els.btnTab7ModeMatch.classList.toggle('active', isMatch);
+ els.btnTab7ModeMatch.setAttribute('aria-selected', String(isMatch));
+ }
+ if (els.btnTab7ModeOres) {
+ els.btnTab7ModeOres.classList.toggle('active', !isMatch);
+ els.btnTab7ModeOres.setAttribute('aria-selected', String(!isMatch));
+ }
+ if (els.lmControlsBar) els.lmControlsBar.classList.toggle('hidden', !isMatch);
+ if (els.lmStageCard) els.lmStageCard.classList.toggle('hidden', !isMatch);
+ if (els.oresControlsBar) els.oresControlsBar.classList.toggle('hidden', isMatch);
+ if (els.oresStageCard) els.oresStageCard.classList.toggle('hidden', isMatch);
+ if (isMatch) renderLineMatchView();
+ else renderOresView();
  }
 
  // ======================================================================
@@ -9276,6 +9668,7 @@ Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brie
  state.maneDasResult = null;
  els.maneEchoBox.classList.add('hidden');
  els.maneDasResult.classList.add('hidden');
+ if (els.maneDasError) els.maneDasError.classList.add('hidden');
  els.manePhasePill.textContent = 'Ready to Shadow';
  renderManeView();
  });
@@ -9288,10 +9681,62 @@ Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brie
  state.maneDasResult = null;
  els.maneEchoBox.classList.add('hidden');
  els.maneDasResult.classList.add('hidden');
+ if (els.maneDasError) els.maneDasError.classList.add('hidden');
  els.manePhasePill.textContent = 'Ready to Shadow';
  renderManeView();
  });
  }
+
+ // v4.6 Tab 7 Mode Switch & Line-Match Pairs Events
+ if (els.btnTab7ModeMatch) {
+ els.btnTab7ModeMatch.addEventListener('click', () => {
+ state.tab7Mode = 'match';
+ renderTab7View();
+ });
+ }
+ if (els.btnTab7ModeOres) {
+ els.btnTab7ModeOres.addEventListener('click', () => {
+ state.tab7Mode = 'ores';
+ renderTab7View();
+ });
+ }
+ if (els.lmPoolPills) {
+ els.lmPoolPills.addEventListener('click', (e) => {
+ const btn = e.target.closest('[data-lm-pool]');
+ if (!btn) return;
+ state.lmPool = btn.getAttribute('data-lm-pool');
+ state.lmRound = 1;
+ buildNewLineMatchRound(false);
+ });
+ }
+ if (els.btnLmRomaji) {
+ els.btnLmRomaji.addEventListener('click', () => {
+ state.lmShowRomaji = !state.lmShowRomaji;
+ renderLineMatchView();
+ });
+ }
+ if (els.btnLmAudio) {
+ els.btnLmAudio.addEventListener('click', () => {
+ state.lmAutoAudio = !state.lmAutoAudio;
+ renderLineMatchView();
+ });
+ }
+ if (els.lmBoard) {
+ els.lmBoard.addEventListener('click', (e) => {
+ const node = e.target.closest('[data-lm-id]');
+ if (!node) return;
+ handleLmNodeTap(node.getAttribute('data-lm-side'), node.getAttribute('data-lm-id'));
+ });
+ }
+ if (els.btnLmReshuffle) {
+ els.btnLmReshuffle.addEventListener('click', () => buildNewLineMatchRound(false));
+ }
+ if (els.btnLmNext) {
+ els.btnLmNext.addEventListener('click', () => buildNewLineMatchRound(true));
+ }
+ window.addEventListener('resize', () => {
+ if (state.activeTab === 'ores' && state.tab7Mode === 'match') drawLineMatchSvgLines();
+ });
 
  // v4.5 Tab 7: O.R.E.S. Lab Mini-Game Events
  if (els.oresTopicPills) {
@@ -9300,6 +9745,7 @@ Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brie
  if (!btn) return;
  state.oresTopic = btn.getAttribute('data-ores-topic');
  rebuildOresQueue();
+ buildNewLineMatchRound(false);
  });
  }
  if (els.btnOresHints) {
