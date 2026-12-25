@@ -7,7 +7,7 @@
  <!-- ======================================================================
  PWA FULLSCREEN MOBILE-WEB-APP META TAGS & STANDALONE MANIFEST
  ====================================================================== -->
- <title>[ 💎♾️Maya Koe 🤫🫦🖤💖 ] v4.0.3 — Sanctuary Studio</title>
+ <title>[ 💎♾️Maya Koe 🤫🫦🖤💖 ] v4.5 — 7-Tab Sanctuary Studio</title>
  <meta name="description" content="Sanctuary Studio — Mobile-first bilingual Mega-Scroll Voice Reader and 3-Register Tokyo Japanese Translator." />
  <meta name="application-name" content="Maya Koe Studio" />
  <meta name="mobile-web-app-capable" content="yes" />
@@ -31,7 +31,7 @@
  <link
  rel="manifest"
  id="pwa-manifest-link"
- href="data:application/manifest+json,%7B%22name%22%3A%22Maya%20Koe%20v4.0.3%20%E2%80%94%20Sanctuary%20Studio%22%2C%22short_name%22%3A%22Maya%20Koe%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22background_color%22%3A%22%2308090D%22%2C%22theme_color%22%3A%22%2308090D%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%2520viewBox%3D'0%25200%2520512%2520512'%253E%253Crect%2520width%3D'512'%2520height%3D'512'%2520rx%3D'112'%2520fill%3D'%252308090D'%2F%253E%253Crect%2520x%3D'24'%2520y%3D'24'%2520width%3D'464'%2520height%3D'464'%2520rx%3D'92'%2520fill%3D'none'%2520stroke%3D'%2523F3CF65'%2520stroke-width%3D'16'%2F%253E%253Cpath%2520d%3D'M256%2520104%2520L384%2520232%2520L256%2520408%2520L128%2520232%2520Z'%2520fill%3D'none'%2520stroke%3D'%2523F3CF65'%2520stroke-width%3D'20'%2520stroke-linejoin%3D'round'%2F%253E%253Ccircle%2520cx%3D'256'%2520cy%3D'232'%2520r%3D'36'%2520fill%3D'%2523F3CF65'%2F%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D"
+ href="data:application/manifest+json,%7B%22name%22%3A%22Maya%20Koe%20v4.5%20%E2%80%94%20Sanctuary%20Studio%22%2C%22short_name%22%3A%22Maya%20Koe%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22background_color%22%3A%22%2308090D%22%2C%22theme_color%22%3A%22%2308090D%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%2520viewBox%3D'0%25200%2520512%2520512'%253E%253Crect%2520width%3D'512'%2520height%3D'512'%2520rx%3D'112'%2520fill%3D'%252308090D'%2F%253E%253Crect%2520x%3D'24'%2520y%3D'24'%2520width%3D'464'%2520height%3D'464'%2520rx%3D'92'%2520fill%3D'none'%2520stroke%3D'%2523F3CF65'%2520stroke-width%3D'16'%2F%253E%253Cpath%2520d%3D'M256%2520104%2520L384%2520232%2520L256%2520408%2520L128%2520232%2520Z'%2520fill%3D'none'%2520stroke%3D'%2523F3CF65'%2520stroke-width%3D'20'%2520stroke-linejoin%3D'round'%2F%253E%253Ccircle%2520cx%3D'256'%2520cy%3D'232'%2520r%3D'36'%2520fill%3D'%2523F3CF65'%2F%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D"
  />
 
  <style>
@@ -463,41 +463,198 @@
  .dot-gold { width: 8px; height: 8px; border-radius: 9999px; background: #F3CF65; flex-shrink: 0; }
  .dot-makai { width: 8px; height: 8px; border-radius: 9999px; background: #FF2A85; flex-shrink: 0; }
 
- /* 5-Tab Studio Navigation (v4.0 Responsive Mobile-First) */
+ /* 7-Tab Studio Navigation (v4.5 Responsive Mobile-First 4+3 / 7-Col) */
  .tab-nav {
  margin-top: 10px;
- display: grid;
- grid-template-columns: repeat(5, 1fr);
- gap: 4px;
+ display: flex;
+ flex-wrap: wrap;
+ gap: 5px;
  }
 
  .tab-btn {
- min-height: 48px;
- padding: 6px 3px;
- border-radius: 13px;
+ flex: 1 1 22%;
+ min-height: 42px;
+ padding: 6px 4px;
+ border-radius: 12px;
  border: 1px solid transparent;
- font-size: 10px;
+ font-size: 10.5px;
  font-weight: 600;
  display: flex;
- flex-direction: column;
+ flex-direction: row;
  align-items: center;
  justify-content: center;
- gap: 3px;
+ gap: 4px;
  color: var(--tab-inactive-text);
  transition: all 0.2s ease;
  min-width: 0;
  }
 
- @media (min-width: 500px) {
- .tab-nav { gap: 6px; }
+ @media (min-width: 560px) {
+ .tab-nav { gap: 5px; }
  .tab-btn {
- flex-direction: row;
- min-height: 42px;
- padding: 7px 6px;
- font-size: 11px;
- gap: 5px;
- border-radius: 14px;
+ flex: 1 1 0;
+ min-height: 40px;
+ padding: 6px 5px;
+ font-size: 10.5px;
+ gap: 4px;
+ border-radius: 13px;
  }
+ }
+
+ /* v4.5 3-Mode Segmented Control, Voice Dojo, Mane Shite DAS & O.R.E.S. Lab */
+ .segmented-3 {
+ display: grid;
+ grid-template-columns: repeat(3, 1fr);
+ gap: 4px;
+ padding: 4px;
+ border-radius: 16px;
+ background: var(--card-inner-bg);
+ border: 1px solid var(--card-inner-border);
+ }
+ .segmented-3 .seg-btn {
+ min-height: 42px;
+ padding: 6px 5px;
+ font-size: 11px;
+ flex-direction: column;
+ gap: 2px;
+ }
+ @media (min-width: 500px) {
+ .segmented-3 .seg-btn {
+ flex-direction: row;
+ font-size: 11.5px;
+ gap: 5px;
+ }
+ }
+
+ .mic-orb {
+ width: 96px;
+ height: 96px;
+ border-radius: 9999px;
+ border: 2px solid var(--tab-active-border);
+ background: var(--card-inner-bg);
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ justify-content: center;
+ margin: 4px auto;
+ transition: all 0.22s ease;
+ }
+ .mic-orb.is-listening {
+ border-color: #FB7185;
+ box-shadow: 0 0 26px rgba(244, 63, 94, 0.45);
+ animation: avatarRingPulse 1.05s ease-in-out infinite;
+ }
+ .mic-orb.is-success {
+ border-color: #34D399;
+ box-shadow: 0 0 24px rgba(52, 211, 153, 0.4);
+ }
+ .mic-transcript-box {
+ border-radius: 14px;
+ border: 1px solid var(--card-inner-border);
+ background: rgba(255, 255, 255, 0.03);
+ padding: 10px 13px;
+ font-size: 13px;
+ min-height: 44px;
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ gap: 8px;
+ }
+
+ /* 6-Axis DAS Scorecard Bars */
+ .das-grid {
+ display: grid;
+ grid-template-columns: 1fr;
+ gap: 8px;
+ }
+ @media (min-width: 480px) {
+ .das-grid { grid-template-columns: 1fr 1fr; }
+ }
+ .das-row {
+ padding: 9px 11px;
+ border-radius: 13px;
+ border: 1px solid var(--card-inner-border);
+ background: var(--card-inner-bg);
+ display: flex;
+ flex-direction: column;
+ gap: 5px;
+ }
+ .das-bar-track {
+ width: 100%;
+ height: 6px;
+ border-radius: 9999px;
+ background: var(--progress-track);
+ overflow: hidden;
+ }
+ .das-bar-fill {
+ height: 100%;
+ border-radius: 9999px;
+ background: var(--progress-fill);
+ transition: width 0.35s ease;
+ }
+
+ /* O.R.E.S. Lab Interactive Slots & Clause Tiles */
+ .ores-slot {
+ width: 100%;
+ min-height: 60px;
+ padding: 10px 12px;
+ border-radius: 15px;
+ border: 1.5px dashed var(--card-inner-border);
+ background: var(--card-inner-bg);
+ text-align: left;
+ display: flex;
+ align-items: flex-start;
+ gap: 10px;
+ transition: all 0.18s ease;
+ }
+ .ores-slot.is-filled {
+ border-style: solid;
+ border-color: var(--tab-active-border);
+ background: var(--tab-active-bg);
+ }
+ .ores-slot.is-correct {
+ border-style: solid !important;
+ border-color: #34D399 !important;
+ background: rgba(16, 185, 129, 0.16) !important;
+ }
+ .ores-slot.is-wrong {
+ border-style: solid !important;
+ border-color: #FB7185 !important;
+ background: rgba(244, 63, 94, 0.16) !important;
+ }
+ .ores-letter {
+ width: 28px;
+ height: 28px;
+ border-radius: 9px;
+ flex-shrink: 0;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ font-size: 13px;
+ font-weight: 800;
+ background: var(--badge-active-bg);
+ color: var(--badge-active-text);
+ margin-top: 2px;
+ }
+ .ores-tile {
+ width: 100%;
+ padding: 11px 13px;
+ border-radius: 15px;
+ border: 1px solid var(--card-inner-border);
+ background: var(--btn-ghost-bg);
+ text-align: left;
+ display: flex;
+ flex-direction: column;
+ gap: 3px;
+ transition: all 0.16s ease;
+ }
+ .ores-tile:hover:not(:disabled) {
+ border-color: var(--tab-active-border);
+ background: var(--btn-ghost-hover);
+ }
+ .ores-tile:disabled {
+ opacity: 0.35;
+ transform: scale(0.98);
  }
 
  /* v4.0 On-Stage Quick Switcher Pills */
@@ -1570,7 +1727,7 @@
  </button>
 
  <div class="brand-text">
- <h1 class="brand-title">[ 💎♾️Maya Koe 🤫🫦🖤💖 ] <span class="accent">v4.0.3</span></h1>
+ <h1 class="brand-title">[ 💎♾️Maya Koe 🤫🫦🖤💖 ] <span class="accent">v4.5</span></h1>
  <div class="brand-sub">
  <span class="brand-studio">Sanctuary Studio</span>
  <span style="opacity:0.4">•</span>
@@ -1597,7 +1754,7 @@
  </button>
  </div>
 
- <!-- Row 3: 5 Studio Tabs (v4.0) -->
+ <!-- Row 3: 7 Studio Tabs (v4.5) -->
  <nav class="tab-nav" aria-label="Studio Tabs">
  <button type="button" id="tab-btn-reader" class="tab-btn active">
  <svg class="icon-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
@@ -1618,6 +1775,14 @@
  <button type="button" id="tab-btn-kana" class="tab-btn">
  <svg class="icon-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h16v3"/><path d="M9 20h6"/><path d="M12 4v16"/></svg>
  <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">Kana Lab</span>
+ </button>
+ <button type="button" id="tab-btn-mane" class="tab-btn">
+ <svg class="icon-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+ <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">Mane Shite</span>
+ </button>
+ <button type="button" id="tab-btn-ores" class="tab-btn">
+ <svg class="icon-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+ <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">O.R.E.S.</span>
  </button>
  </nav>
  </div>
@@ -1979,15 +2144,19 @@
  </button>
  </div>
 
- <!-- Mode A vs Mode B Switcher -->
- <div class="segmented-2" role="tablist" aria-label="Renshu Drill Mode">
+ <!-- Mode A vs Mode B vs Mode C (v4.5 5s Voice Dojo) Switcher -->
+ <div class="segmented-3" role="tablist" aria-label="Renshu Drill Mode">
  <button type="button" id="btn-renshu-mode-a" class="seg-btn active" role="tab" aria-selected="true">
  <svg class="icon-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 8h10"/><path d="M7 12h6"/></svg>
- <span>Mode A: Timed Flashcards</span>
+ <span>Flashcards</span>
  </button>
  <button type="button" id="btn-renshu-mode-b" class="seg-btn" role="tab" aria-selected="false">
  <svg class="icon-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
- <span>Mode B: Audio Freestyle</span>
+ <span>Freestyle</span>
+ </button>
+ <button type="button" id="btn-renshu-mode-c" class="seg-btn" role="tab" aria-selected="false">
+ <svg class="icon-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+ <span>5s Voice Dojo</span>
  </button>
  </div>
 
@@ -2233,6 +2402,82 @@
  </div>
  </div>
  </section>
+
+
+ <!-- 4. MODE C (v4.5): 5-SECOND HANDS-FREE SPOKEN VOICE QUICKFIRE DOJO (£0 WEB SPEECH API) -->
+ <section id="renshu-mode-c-panel" class="stack-16 hidden">
+ <div class="card stack-12">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+ <div>
+ <h3 class="section-kicker" style="font-size:11px;">5-Second Voice Quickfire Dojo • £0 Hands-Free</h3>
+ <p class="sub-caption">Auto-starting ja-JP mic per card • Randomized across your entire deck</p>
+ </div>
+ <span id="vq-score-pill" class="pill-glow tabular" style="padding:4px 10px;font-size:11px;">Hit 0 / 0 • Streak 0</span>
+ </div>
+
+ <div class="renshu-controls-row">
+ <div>
+ <span class="accent-muted" style="display:block;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:6px;">Drill Length</span>
+ <div class="renshu-pill-group">
+ <button type="button" class="renshu-opt-pill active" data-vq-size="10">10 Cards</button>
+ <button type="button" class="renshu-opt-pill" data-vq-size="20">20 Quickfire</button>
+ <button type="button" class="renshu-opt-pill" data-vq-size="full">Full Deck</button>
+ </div>
+ </div>
+ <div>
+ <span class="accent-muted" style="display:block;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:6px;">Voice Timer &amp; SFX</span>
+ <div class="renshu-pill-group">
+ <button type="button" class="renshu-opt-pill active" data-vq-secs="5">5s</button>
+ <button type="button" class="renshu-opt-pill" data-vq-secs="8">8s</button>
+ <button type="button" class="renshu-opt-pill" data-vq-secs="10">10s</button>
+ <button type="button" id="btn-vq-sfx" class="renshu-opt-pill active">SFX: ON</button>
+ </div>
+ </div>
+ </div>
+ </div>
+
+ <div class="renshu-stage-card">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+ <span id="vq-phase-pill" class="pill-glow" style="padding:4px 11px;font-size:11px;">Standby</span>
+ <span id="vq-counter-label" class="accent-muted tabular" style="font-size:11.5px;font-weight:700;">0 / 10</span>
+ </div>
+
+ <div class="renshu-timer-track">
+ <div id="vq-timer-fill" class="renshu-timer-fill" style="width:100%;"></div>
+ </div>
+
+ <div id="vq-mic-orb" class="mic-orb">
+ <span id="vq-orb-num" class="freestyle-orb-num" style="font-size:26px;">5.0s</span>
+ <span id="vq-orb-label" class="freestyle-orb-label">Mic Ready</span>
+ </div>
+
+ <div class="renshu-prompt-box" style="min-height:118px;">
+ <span id="vq-card-tag" class="accent-muted" style="font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;">Speak the Japanese Aloud</span>
+ <p id="vq-english-prompt" class="renshu-prompt-main" style="font-size:20px;">Tap Start Voice Dojo — mic opens automatically for every card!</p>
+ </div>
+
+ <div class="mic-transcript-box">
+ <span class="accent-muted" style="font-size:11px;font-weight:700;flex-shrink:0;">Heard:</span>
+ <span id="vq-heard-text" style="flex:1;font-weight:600;color:var(--text-primary);text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">—</span>
+ </div>
+
+ <div id="vq-answer-flash" class="result-inner hidden" style="display:flex;flex-direction:column;gap:5px;">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+ <span id="vq-verdict-badge" style="font-size:12px;font-weight:800;"></span>
+ <button type="button" id="btn-vq-hear" class="btn-secondary" style="min-height:32px;padding:4px 10px;font-size:11px;">Hear JP</button>
+ </div>
+ <p id="vq-ans-jp" class="jp-main" style="font-size:19px;"></p>
+ <p id="vq-ans-romaji" class="jp-romaji" style="margin-top:2px;"></p>
+ <p id="vq-ans-hook" class="text-sec" style="margin:2px 0 0;font-size:11.5px;line-height:1.45;"></p>
+ </div>
+
+ <div style="display:flex;align-items:center;gap:8px;">
+ <button type="button" id="btn-vq-start" class="btn-primary" style="flex:1;min-height:50px;font-size:14px;">Start Voice Dojo</button>
+ <button type="button" id="btn-vq-skip" class="btn-ghost" style="min-height:50px;padding:0 14px;font-size:12px;border-radius:16px;" disabled>Next</button>
+ <button type="button" id="btn-vq-stop" class="btn-ghost" style="min-height:50px;padding:0 14px;font-size:12px;border-radius:16px;" disabled>Stop</button>
+ </div>
+ </div>
+ </section>
  </div>
 
  <!-- ====================================================================
@@ -2360,6 +2605,169 @@
  <div id="kana-sprint-footer" class="hidden" style="display:flex;gap:8px;">
  <button type="button" id="btn-kana-sprint-audio" class="btn-secondary" style="min-height:44px;padding:8px 14px;font-size:12px;">Hear Sound</button>
  <button type="button" id="btn-kana-sprint-next" class="btn-primary" style="flex:1;min-height:44px;font-size:13px;">Next Kana →</button>
+ </div>
+ </section>
+ </div>
+
+ <!-- ====================================================================
+ TAB 6 (v4.5): MANE SHITE! (真似して！ REPEAT AFTER ME SHADOWING + 6-AXIS DAS)
+ ==================================================================== -->
+ <div id="panel-mane" class="stack-16 hidden">
+ <section class="card stack-12">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+ <div>
+ <h2 class="section-kicker">Mane Shite! • 真似して！ Shadowing Lab</h2>
+ <p class="sub-caption">Hear native Japanese → echo immediately → optional Gemini 6-Axis DAS</p>
+ </div>
+ <span id="mane-score-pill" class="pill-glow tabular" style="padding:5px 12px;font-size:11.5px;">Echoes 0 • Avg —</span>
+ </div>
+
+ <div class="renshu-controls-row">
+ <div>
+ <span class="accent-muted" style="display:block;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:6px;">Shadowing Pool</span>
+ <div class="renshu-pill-group">
+ <button type="button" class="renshu-opt-pill active" data-mane-pool="mixed">Mixed (Vocab + Phrases)</button>
+ <button type="button" class="renshu-opt-pill" data-mane-pool="vocab">Vocab Only</button>
+ <button type="button" class="renshu-opt-pill" data-mane-pool="joshi">Phrases &amp; Joshi</button>
+ <button type="button" class="renshu-opt-pill" data-mane-pool="custom">Custom Cards</button>
+ </div>
+ </div>
+ <div>
+ <span class="accent-muted" style="display:block;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:6px;">Playback Speed</span>
+ <div class="renshu-pill-group">
+ <button type="button" class="renshu-opt-pill" data-mane-speed="0.80">Slow 0.8x</button>
+ <button type="button" class="renshu-opt-pill active" data-mane-speed="0.95">Natural 0.95x</button>
+ <button type="button" class="renshu-opt-pill" data-mane-speed="1.10">Tokyo 1.1x</button>
+ </div>
+ </div>
+ </div>
+
+ <button type="button" id="btn-mane-offline-toggle" class="toggle-row" role="switch" aria-checked="true">
+ <div style="min-width:0;">
+ <span style="display:block;font-size:12px;font-weight:600;line-height:1.35;">Instant Offline ja-JP Reference Voice</span>
+ <span id="mane-offline-sub" class="sub-caption" style="display:block;">ON — Instant £0 native reference audio (Toggle OFF for Gemini TTS)</span>
+ </div>
+ <span id="mane-offline-track" class="switch-track is-on" aria-hidden="true"><span class="switch-thumb"></span></span>
+ </button>
+ </section>
+
+ <!-- Live Mane Shite Stage -->
+ <section class="renshu-stage-card">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+ <span id="mane-phase-pill" class="pill-glow" style="padding:4px 11px;font-size:11px;">Ready to Shadow</span>
+ <span id="mane-card-counter" class="accent-muted tabular" style="font-size:11.5px;font-weight:700;">Card 1 / 1</span>
+ </div>
+
+ <div class="renshu-prompt-box" style="min-height:132px;">
+ <span id="mane-card-tag" class="accent-muted" style="font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;">Repeat After Maya</span>
+ <p id="mane-target-jp" class="renshu-prompt-main" style="font-size:23px;"></p>
+ <p id="mane-target-romaji" class="renshu-prompt-sub"></p>
+ <p id="mane-target-en" class="text-sec" style="margin:2px 0 0;font-size:12.5px;"></p>
+ </div>
+
+ <!-- Primary Action Buttons: Instant £0 Echo vs Optional Gemini 6-Axis DAS -->
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+ <button type="button" id="btn-mane-echo" class="btn-primary" style="min-height:50px;padding:10px 12px;font-size:13px;">
+ ▶ Hear &amp; Echo (£0)
+ </button>
+ <button type="button" id="btn-mane-das" class="btn-secondary" style="min-height:50px;padding:10px 12px;font-size:12.5px;border-radius:16px;">
+ 🎙️ Full 6-Axis DAS
+ </button>
+ </div>
+
+ <!-- Fast Browser Echo Feedback -->
+ <div id="mane-echo-box" class="card-inner hidden" style="padding:12px 14px;display:flex;flex-direction:column;gap:6px;">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+ <span id="mane-echo-status" style="font-size:12px;font-weight:700;color:var(--accent);">Listening...</span>
+ <span id="mane-echo-metrics" class="tabular accent-muted" style="font-size:11.5px;font-weight:700;"></span>
+ </div>
+ <p id="mane-echo-heard" style="margin:0;font-size:14px;font-weight:600;color:var(--text-primary);"></p>
+ </div>
+
+ <!-- Gemini 6-Axis DAS Live Scorecard Result -->
+ <div id="mane-das-result" class="result-inner hidden" style="display:flex;flex-direction:column;gap:10px;">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+ <span class="accent" style="font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:0.06em;">🎙️ Direct Access Tokyo Accent Scorecard</span>
+ <span id="mane-das-avg" class="pill-glow tabular" style="padding:3px 10px;font-size:11.5px;">— / 10</span>
+ </div>
+ <div id="mane-das-bars" class="das-grid"></div>
+ <p id="mane-das-tip" style="margin:2px 0 0;font-size:12.5px;line-height:1.55;color:var(--text-primary);"></p>
+ </div>
+
+ <div style="display:flex;align-items:center;gap:8px;">
+ <button type="button" id="btn-mane-listen-only" class="btn-ghost" style="min-height:44px;padding:8px 13px;font-size:12px;border-radius:14px;">Listen Only</button>
+ <button type="button" id="btn-mane-prev" class="btn-ghost" style="min-height:44px;padding:8px 13px;font-size:12px;border-radius:14px;">← Prev</button>
+ <button type="button" id="btn-mane-next" class="btn-primary" style="flex:1;min-height:44px;font-size:13px;border-radius:14px;">Next Phrase →</button>
+ </div>
+ </section>
+ </div>
+
+ <!-- ====================================================================
+ TAB 7 (v4.5): O.R.E.S. LAB (OPINION • REASON • EXAMPLE • SUMMARY GAME)
+ ==================================================================== -->
+ <div id="panel-ores" class="stack-16 hidden">
+ <section class="card stack-12">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+ <div>
+ <h2 class="section-kicker">O.R.E.S. Lab • ストーリー構成ゲーム</h2>
+ <p class="sub-caption">Link Opinion → Reason → Example → Summary into fluent Tokyo mini-speeches</p>
+ </div>
+ <span id="ores-score-pill" class="pill-glow tabular" style="padding:5px 12px;font-size:11.5px;">Solved 0 • Streak 0</span>
+ </div>
+
+ <!-- All 5 Topic Packs Filter (Zenbu!) -->
+ <div id="ores-topic-pills" class="renshu-pill-group">
+ <button type="button" class="renshu-opt-pill active" data-ores-topic="all">All 5 (Zenbu!)</button>
+ <button type="button" class="renshu-opt-pill" data-ores-topic="movies">🎬 Anime &amp; Movies</button>
+ <button type="button" class="renshu-opt-pill" data-ores-topic="food">🍜 Food &amp; Ramen</button>
+ <button type="button" class="renshu-opt-pill" data-ores-topic="travel">🇯🇵 Tokyo Travel</button>
+ <button type="button" class="renshu-opt-pill" data-ores-topic="football">⚽ Football &amp; Cars</button>
+ <button type="button" class="renshu-opt-pill" data-ores-topic="daily">🎵 Music &amp; Daily</button>
+ </div>
+
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+ <div class="renshu-pill-group">
+ <button type="button" id="btn-ores-hints" class="renshu-opt-pill active">EN Hints: ON</button>
+ <button type="button" id="btn-ores-romaji" class="renshu-opt-pill active">Romaji: ON</button>
+ </div>
+ <span id="ores-counter" class="text-sec tabular" style="font-size:11.5px;font-weight:600;">Story 1 / 15</span>
+ </div>
+ </section>
+
+ <!-- Active O.R.E.S. Game Stage -->
+ <section class="renshu-stage-card">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+ <span id="ores-pack-badge" class="pill-glow" style="padding:3px 10px;font-size:10.5px;">🎬 Anime &amp; Movies</span>
+ <button type="button" id="btn-ores-clear" class="btn-ghost" style="min-height:32px;padding:4px 10px;font-size:11px;">Clear Slots</button>
+ </div>
+
+ <div>
+ <h3 id="ores-scenario-title" style="margin:0;font-size:17px;font-weight:700;color:var(--text-primary);"></h3>
+ <p id="ores-scenario-sub" class="sub-caption" style="margin-top:3px;">Tap the 4 shuffled Japanese clauses below in O → R → E → S order. Tap any filled slot to pop it back out.</p>
+ </div>
+
+ <!-- 4 O.R.E.S. Drop Slots -->
+ <div id="ores-slots-wrap" class="stack-12" style="gap:8px;"></div>
+
+ <!-- 4 Shuffled Japanese Clause Tiles -->
+ <div style="padding-top:4px;">
+ <span class="accent-muted" style="display:block;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:7px;">Tap Clauses to Link Your Story</span>
+ <div id="ores-tiles-wrap" class="stack-12" style="gap:8px;"></div>
+ </div>
+
+ <!-- Verification & Full Story Playback Panel -->
+ <div id="ores-result-panel" class="result-inner hidden" style="display:flex;flex-direction:column;gap:8px;">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+ <span id="ores-verdict-line" style="font-size:13px;font-weight:800;"></span>
+ <button type="button" id="btn-ores-play-full" class="btn-secondary" style="min-height:36px;padding:5px 12px;font-size:11.5px;">▶ Play Full Story</button>
+ </div>
+ <p id="ores-full-en" style="margin:0;font-size:12.5px;line-height:1.55;color:var(--text-primary);"></p>
+ <p id="ores-grammar-tip" class="text-sec" style="margin:0;font-size:11.5px;line-height:1.5;"></p>
+ </div>
+
+ <div style="display:flex;align-items:center;gap:8px;">
+ <button type="button" id="btn-ores-check" class="btn-primary" style="flex:1;min-height:48px;font-size:13.5px;">Check O.R.E.S. Flow</button>
+ <button type="button" id="btn-ores-next" class="btn-secondary" style="min-height:48px;padding:0 16px;font-size:13px;border-radius:16px;">Next Story →</button>
  </div>
  </section>
  </div>
@@ -3723,6 +4131,180 @@ Tap any passage right here in the Live Story Stage to jump directly to its chunk
  { r: 'n', h: 'ん', k: 'ン', g: 'yrwn', hook: 'Literally looks like cursive "n" (ん) / One drop smiling UP (ン)' }
  ];
 
+
+ const ORES_SCENARIOS = [
+ // Pack 1: Anime & Movies (3)
+ {
+ id: 'm1', topic: 'movies', packLabel: '🎬 Anime & Movies',
+ title: 'Recommending a Time-Travel Movie',
+ tip: 'Classic O.R.E.S. connectors: ~to omou (I think), totemo (very), Tatoeba (for example), Dakara (so/therefore)!',
+ clauses: [
+ { role: 'O', label: 'Opinion', cue: 'I think this movie is interesting.', jp: 'この映画は面白いと思う。', romaji: 'Kono eiga wa omoshiroi to omou.' },
+ { role: 'R', label: 'Reason', cue: 'The story is very unique.', jp: 'ストーリーがとても独特だよ。', romaji: 'Sutōrī ga totemo dokutoku da yo.' },
+ { role: 'E', label: 'Example', cue: 'For example, the main character travels through time.', jp: '例えば、主人公が時間を旅するんだよ。', romaji: 'Tatoeba, shujinkō ga jikan o tabi suru nda yo.' },
+ { role: 'S', label: 'Summary', cue: 'So I recommend this movie!', jp: 'だから、この映画おすすめだよ！', romaji: 'Dakara, kono eiga osusume da yo!' }
+ ]
+ },
+ {
+ id: 'm2', topic: 'movies', packLabel: '🎬 Anime & Movies',
+ title: 'Roasting a Terrible Action Film',
+ tip: 'Casual negative past (~janakatta) + Tatoeba + Dakara = effortless Tokyo movie review!',
+ clauses: [
+ { role: 'O', label: 'Opinion', cue: 'Honestly, that movie wasn’t very good.', jp: '実は、あの映画はあまり良くなかったよ。', romaji: 'Jitsu wa, ano eiga wa amari yokunakatta yo.' },
+ { role: 'R', label: 'Reason', cue: 'Because the acting was weird.', jp: '演技がちょっと変だったから。', romaji: 'Engi ga chotto hen datta kara.' },
+ { role: 'E', label: 'Example', cue: 'For example, the actor fell and died, then blinked!', jp: '例えば、俳優が倒れて死んだのに、瞬きしたんだよ！', romaji: 'Tatoeba, haiyū ga taorete shinda noni, mabataki shita nda yo!' },
+ { role: 'S', label: 'Summary', cue: 'So let’s watch anime instead!', jp: 'だから、代わりにアニメを見よう！', romaji: 'Dakara, kawari ni anime o miyō!' }
+ ]
+ },
+ {
+ id: 'm3', topic: 'movies', packLabel: '🎬 Anime & Movies',
+ title: 'Why Naruto & Bleach Are Goated',
+ tip: 'Notice ~ga suki (I like), ~shi (and on top of that!), Tatoeba, Dakara!',
+ clauses: [
+ { role: 'O', label: 'Opinion', cue: 'I really love classic anime.', jp: '昔からのアニメが本当に好きだよ。', romaji: 'Mukashi kara no anime ga hontō ni suki da yo.' },
+ { role: 'R', label: 'Reason', cue: 'The music is awesome and the story is deep.', jp: '音楽もかっこいいし、ストーリーも深いからね。', romaji: 'Ongaku mo kakkoii shi, sutōrī mo fukai kara ne.' },
+ { role: 'E', label: 'Example', cue: 'For example, Naruto’s Blue Bird still gives me nostalgia.', jp: '例えば、ナルトのブルーバードは今でも懐かしいよ。', romaji: 'Tatoeba, Naruto no Burū Bādo wa ima demo natsukashii yo.' },
+ { role: 'S', label: 'Summary', cue: 'So anime is the best way to enjoy Japanese!', jp: 'だから、アニメは日本語を楽しむのに最高だよ！', romaji: 'Dakara, anime wa Nihongo o tanoshimu noni saikō da yo!' }
+ ]
+ },
+ // Pack 2: Food & Ramen (3)
+ {
+ id: 'f1', topic: 'food', packLabel: '🍜 Food & Ramen',
+ title: 'Late-Night Tokyo Ramen Run',
+ tip: 'Stacks your own graduated words: yasui (cheap), umai (delicious), yashoku (late-night snack)!',
+ clauses: [
+ { role: 'O', label: 'Opinion', cue: 'This ramen shop is the best!', jp: 'このラーメン屋は最高だと思う！', romaji: 'Kono rāmen-ya wa saikō da to omou!' },
+ { role: 'R', label: 'Reason', cue: 'Because it’s delicious and cheap too.', jp: 'うまいし、値段も安いからね。', romaji: 'Umai shi, nedan mo yasui kara ne.' },
+ { role: 'E', label: 'Example', cue: 'For example, eating it as a late-night snack feels amazing.', jp: '例えば、夜食に食べると本当に最高なんだよ。', romaji: 'Tatoeba, yashoku ni taberu to hontō ni saikō nanda yo.' },
+ { role: 'S', label: 'Summary', cue: 'So I definitely want to come again!', jp: 'だから、絶対にまた来たいよ！', romaji: 'Dakara, zettai ni mata kitai yo!' }
+ ]
+ },
+ {
+ id: 'f2', topic: 'food', packLabel: '🍜 Food & Ramen',
+ title: 'Morning Matcha at Home',
+ tip: 'Uses your Sasuke Uchiha hook (uchi de = at home) + Camera-Zoom order!',
+ clauses: [
+ { role: 'O', label: 'Opinion', cue: 'Drinking tea at home in the morning is calm.', jp: '朝うちでお茶を飲むのは穏やかだね。', romaji: 'Asa uchi de ocha o nomu no wa odayaka da ne.' },
+ { role: 'R', label: 'Reason', cue: 'Because the room is quiet and warm.', jp: '部屋が静かで暖かいからね。', romaji: 'Heya ga shizuka de atatakai kara ne.' },
+ { role: 'E', label: 'Example', cue: 'For example, when I hold a warm mug, I feel peace of mind.', jp: '例えば、暖かいカップを持つと安心するよ。', romaji: 'Tatoeba, atatakai kappu o motsu to anshin suru yo.' },
+ { role: 'S', label: 'Summary', cue: 'So I want to keep this morning habit going!', jp: 'だから、この朝の習慣を続けたいよ！', romaji: 'Dakara, kono asa no shūkan o tsuzuketai yo!' }
+ ]
+ },
+ {
+ id: 'f3', topic: 'food', packLabel: '🍜 Food & Ramen',
+ title: 'Respecting Good Dinner Fuel',
+ tip: 'Features bangohan (dinner) + Clock-Eating energy!',
+ clauses: [
+ { role: 'O', label: 'Opinion', cue: 'Eating proper dinner is really important.', jp: 'ちゃんと晩ご飯を食べるのは本当に大事だよ。', romaji: 'Chanto bangohan o taberu no wa hontō ni daiji da yo.' },
+ { role: 'R', label: 'Reason', cue: 'Because my mood stays calm when I eat well.', jp: 'しっかり食べると、気分が落ち着くからね。', romaji: 'Shikkari taberu to, kibun ga ochitsuku kara ne.' },
+ { role: 'E', label: 'Example', cue: 'For example, rice with tuna and cucumber is easy and great.', jp: '例えば、ご飯とツナときゅうりは簡単でうまいよ。', romaji: 'Tatoeba, gohan to tsuna to kyūri wa kantan de umai yo.' },
+ { role: 'S', label: 'Summary', cue: 'So let’s never skip dinner!', jp: 'だから、晩ご飯は絶対に抜かないよ！', romaji: 'Dakara, bangohan wa zettai ni nukanai yo!' }
+ ]
+ },
+ // Pack 3: Tokyo Travel (3)
+ {
+ id: 't1', topic: 'travel', packLabel: '🇯🇵 Tokyo Travel',
+ title: 'Arriving in Tokyo 2028 (Trip #1 of Many!)',
+ tip: 'Uses Tōkyō ni tsuita (arrived in Tokyo!) + mirai (future)!',
+ clauses: [
+ { role: 'O', label: 'Opinion', cue: 'I am definitely going to Japan in 2028!', jp: '二〇二八年に絶対日本に行くよ！', romaji: 'Nisen nijū-hachi-nen ni zettai Nihon ni iku yo!' },
+ { role: 'R', label: 'Reason', cue: 'Because I want to see the real streets and make local friends.', jp: '本物の街を見て、現地の友達を作りたいから。', romaji: 'Honmono no machi o mite, genchi no tomodachi o tsukuritai kara.' },
+ { role: 'E', label: 'Example', cue: 'For example, first Tokyo and Kyoto, and next time Osaka!', jp: '例えば、最初は東京と京都、次は大阪に行きたいな。', romaji: 'Tatoeba, saisho wa Tōkyō to Kyōto, tsugi wa Ōsaka ni ikitai na.' },
+ { role: 'S', label: 'Summary', cue: 'So 2028 is only the very first trip!', jp: 'だから、二〇二八年は最初の旅にすぎないよ！', romaji: 'Dakara, nisen nijū-hachi-nen wa saisho no tabi ni suginai yo!' }
+ ]
+ },
+ {
+ id: 't2', topic: 'travel', packLabel: '🇯🇵 Tokyo Travel',
+ title: 'Avoiding Golden Week Crowds',
+ tip: 'Straight out of your Golden Week video! Uses hitogomi (crowds) & takai (expensive)!',
+ clauses: [
+ { role: 'O', label: 'Opinion', cue: 'Traveling during Golden Week is tough.', jp: 'ゴールデンウィークの旅行は大変だと思う。', romaji: 'Gōruden Wīku no ryokō wa taihen da to omou.' },
+ { role: 'R', label: 'Reason', cue: 'Because crowds are huge and prices are really high.', jp: '人混みが多いし、値段も本当に高いからね。', romaji: 'Hitogomi ga ōi shi, nedan mo hontō ni takai kara ne.' },
+ { role: 'E', label: 'Example', cue: 'For example, Shinkansen tickets sell out fast.', jp: '例えば、新幹線のチケットがすぐ売り切れちゃうんだよ。', romaji: 'Tatoeba, Shinkansen no chiketto ga sugu urikirechau nda yo.' },
+ { role: 'S', label: 'Summary', cue: 'So it’s better to travel during a quiet season!', jp: 'だから、静かな季節に旅行する方がいいよ！', romaji: 'Dakara, shizuka na kisetsu ni ryokō suru hō ga ii yo!' }
+ ]
+ },
+ {
+ id: 't3', topic: 'travel', packLabel: '🇯🇵 Tokyo Travel',
+ title: 'Asking Politely at a Tokyo Café',
+ tip: 'Combines your street survival frames cleanly into one story!',
+ clauses: [
+ { role: 'O', label: 'Opinion', cue: 'Using polite Japanese in shops feels awesome.', jp: '店で丁寧な日本語を使うのは気持ちいいね。', romaji: 'Mise de teinei na Nihongo o tsukau no wa kimochi ii ne.' },
+ { role: 'R', label: 'Reason', cue: 'Because the staff always smile gently back.', jp: '店員さんがいつも優しく笑ってくれるからね。', romaji: 'Ten’in-san ga itsumo yasashiku waratte kureru kara ne.' },
+ { role: 'E', label: 'Example', cue: 'For example, saying "Sumimasen, kōhī o hitotsu onegaishimasu."', jp: '例えば、「すみません、コーヒーを一つお願いします」って言うよ。', romaji: 'Tatoeba, "Sumimasen, kōhī o hitotsu onegaishimasu" tte iu yo.' },
+ { role: 'S', label: 'Summary', cue: 'So I’m practicing street phrases every day!', jp: 'だから、毎日街のフレーズを練習してるよ！', romaji: 'Dakara, mainichi machi no furēzu o renshū shiteru yo!' }
+ ]
+ },
+ // Pack 4: Football & Cars (3)
+ {
+ id: 's1', topic: 'football', packLabel: '⚽ Football & Cars',
+ title: 'Arsenal Matchday Hype!',
+ tip: 'Drops your video_2 Arsenal shouts straight into real Japanese storytelling!',
+ clauses: [
+ { role: 'O', label: 'Opinion', cue: 'Watching Arsenal with my sons is the best fun!', jp: '息子たちとアーセナルを見るのは最高に楽しいよ！', romaji: 'Musuko-tachi to Āsenaru o miru no wa saikō ni tanoshii yo!' },
+ { role: 'R', label: 'Reason', cue: 'Because the whole living room gets full of energy.', jp: 'リビング全体が元気いっぱいになるからね。', romaji: 'Ribingu zentai ga genki ippai ni naru kara ne.' },
+ { role: 'E', label: 'Example', cue: 'For example, when they shoot, I shout "Ike! Ute! Kimero!"', jp: '例えば、チャンスの時に「行け！撃て！決めろ！」って叫ぶよ！', romaji: 'Tatoeba, chansu no toki ni "Ike! Ute! Kimero!" tte sakebu yo!' },
+ { role: 'S', label: 'Summary', cue: 'So matchday is always a great day!', jp: 'だから、試合の日はいつも最高の日だよ！', romaji: 'Dakara, shiai no hi wa itsumo saikō no hi da yo!' }
+ ]
+ },
+ {
+ id: 's2', topic: 'football', packLabel: '⚽ Football & Cars',
+ title: 'Night Drive Peace in the Car',
+ tip: 'Uses kuruma (car), ongaku (music), and anshin (peace of mind)!',
+ clauses: [
+ { role: 'O', label: 'Opinion', cue: 'Driving my car at night clears my head.', jp: '夜に車を運転すると頭がスッキリするよ。', romaji: 'Yoru ni kuruma o unten suru to atama ga sukkiri suru yo.' },
+ { role: 'R', label: 'Reason', cue: 'Because the road is quiet and it’s my own space.', jp: '道が静かだし、自分だけの空間だからね。', romaji: 'Michi ga shizuka da shi, jibun dake no kūkan dakara ne.' },
+ { role: 'E', label: 'Example', cue: 'For example, playing Japanese hip-hop while cruising feels amazing.', jp: '例えば、日本のヒップホップを聴きながら走ると最高だよ。', romaji: 'Tatoeba, Nihon no hippu-hoppu o kikinagara hashiru to saikō da yo.' },
+ { role: 'S', label: 'Summary', cue: 'So my car is my moving sanctuary!', jp: 'だから、車は俺の動くサンクチュアリだよ！', romaji: 'Dakara, kuruma wa ore no ugoku sankuchuari da yo!' }
+ ]
+ },
+ {
+ id: 's3', topic: 'football', packLabel: '⚽ Football & Cars',
+ title: 'Upgrading the Car on a Sunny Day',
+ tip: 'Uses freshly graduated hare (sunny!) and kakkoii (cool/sharp)!',
+ clauses: [
+ { role: 'O', label: 'Opinion', cue: 'Taking care of your own car feels really good.', jp: '自分の車を大事にするのは本当に楽しいよ。', romaji: 'Jibun no kuruma o daiji ni suru no wa hontō ni tanoshii yo.' },
+ { role: 'R', label: 'Reason', cue: 'Because even small upgrades make it look super sharp.', jp: '小さなカスタムでもめちゃくちゃかっこよくなるからね。', romaji: 'Chiisana kasutamu demo mechakucha kakko yoku naru kara ne.' },
+ { role: 'E', label: 'Example', cue: 'For example, fitting smoke wind deflectors on a sunny day.', jp: '例えば、晴れの日にウィンドディフレクターを付けるんだよ。', romaji: 'Tatoeba, hare no hi ni windo difurekutā o tsukeru nda yo.' },
+ { role: 'S', label: 'Summary', cue: 'So I always keep my car looking clean!', jp: 'だから、車はいつも綺麗にしているよ！', romaji: 'Dakara, kuruma wa itsumo kirei ni shite iru yo!' }
+ ]
+ },
+ // Pack 5: Music & Daily Life (3)
+ {
+ id: 'd1', topic: 'daily', packLabel: '🎵 Music & Daily Life',
+ title: 'Learning Japanese Through Music (My Nindō!)',
+ tip: 'Celebrates your Nindō — learning through rhythm, sound, and feeling!',
+ clauses: [
+ { role: 'O', label: 'Opinion', cue: 'Learning Japanese with music is my ninja way!', jp: '音楽で日本語を覚えるのが俺の忍道だよ！', romaji: 'Ongaku de Nihongo o oboeru no ga ore no nindō da yo!' },
+ { role: 'R', label: 'Reason', cue: 'Because rhythm makes words stick naturally in my head.', jp: 'リズムがあると、言葉が自然に頭に残るからね。', romaji: 'Rizumu ga aru to, kotoba ga shizen ni atama ni nokoru kara ne.' },
+ { role: 'E', label: 'Example', cue: 'For example, Hanemii’s "Tomaranai" taught me negative -nai!', jp: '例えば、Hanemiiの「止まらない」で否定形を覚えたよ！', romaji: 'Tatoeba, Hanemii no "Tomaranai" de hiteikei o oboeta yo!' },
+ { role: 'S', label: 'Summary', cue: 'So I listen to Japanese music every single day!', jp: 'だから、毎日日本の音楽を聴いているよ！', romaji: 'Dakara, mainichi Nihon no ongaku o kiite iru yo!' }
+ ]
+ },
+ {
+ id: 'd2', topic: 'daily', packLabel: '🎵 Music & Daily Life',
+ title: 'Our Unique Self-Study App (Maya Koe!)',
+ tip: 'Uses your own line: dokutoku na dokugaku (unique self-study)!',
+ clauses: [
+ { role: 'O', label: 'Opinion', cue: 'My Japanese self-study method is really unique!', jp: '俺の日本語の独学は本当に独特だよ！', romaji: 'Ore no Nihongo no dokugaku wa hontō ni dokutoku da yo!' },
+ { role: 'R', label: 'Reason', cue: 'Because I built a custom studio app together with Maya.', jp: 'マヤと一緒に自分だけのアプリを作ったからね。', romaji: 'Maya to issho ni jibun dake no apuri o tsukutta kara ne.' },
+ { role: 'E', label: 'Example', cue: 'For example, I do 5-second voice drills and shadowing every week.', jp: '例えば、毎週五秒ボイス練習とシャドーイングをしてるよ。', romaji: 'Tatoeba, maishū go-byō boisu renshū to shadōingu o shiteru yo.' },
+ { role: 'S', label: 'Summary', cue: 'So I’m definitely going to become fluent!', jp: 'だから、絶対にペラペラになるよ！', romaji: 'Dakara, zettai ni perapera ni naru yo!' }
+ ]
+ },
+ {
+ id: 'd3', topic: 'daily', packLabel: '🎵 Music & Daily Life',
+ title: 'Taking Life at My Own Pace (Kiraku & Yukkuri)',
+ tip: 'Uses kiraku (easygoing), yukkuri (slowly), and tsuzukeru (keep going)!',
+ clauses: [
+ { role: 'O', label: 'Opinion', cue: 'Going at your own pace is the best way to improve.', jp: '自分のペースで進むのが一番上手くなると思う。', romaji: 'Jibun no pēsu de susumu no ga ichiban umaku naru to omou.' },
+ { role: 'R', label: 'Reason', cue: 'Because rushing just makes you tired and stressed.', jp: '急ぐと疲れるし、ストレスになるだけだからね。', romaji: 'Isogu to tsukareru shi, sutoresu ni naru dake dakara ne.' },
+ { role: 'E', label: 'Example', cue: 'For example, even 10 minutes of practice a day adds up fast.', jp: '例えば、一日十分の練習でもすぐに力になるよ。', romaji: 'Tatoeba, ichinichi juppun no renshū demo sugu ni chikara ni naru yo.' },
+ { role: 'S', label: 'Summary', cue: 'So let’s keep going easygoing and steady!', jp: 'だから、気楽にゆっくり続けよう！', romaji: 'Dakara, kiraku ni yukkuri tsuzukeyō!' }
+ ]
+ }
+ ];
+
  // Inline SVG snippets
  const ICONS = {
  camera: '<svg class="icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>',
@@ -4616,7 +5198,45 @@ ${movements[0].content}`.trim();
  kanaSprintSelected: null,
  kanaSprintScoreRight: 0,
  kanaSprintScoreTotal: 0,
- kanaSprintStreak: 0
+ kanaSprintStreak: 0,
+
+ // v4.5 Mode C: 5-Second Voice Quickfire Dojo state
+ vqSize: '10',
+ vqSecs: 5,
+ vqSfx: true,
+ vqStatus: 'idle', // 'idle' | 'listening' | 'reveal' | 'done'
+ vqQueue: [],
+ vqIndex: 0,
+ vqScoreHit: 0,
+ vqScoreTotal: 0,
+ vqStreak: 0,
+ vqTimerLeftMs: 5000,
+ vqHeard: '',
+
+ // v4.5 Tab 6: Mane Shite! Shadowing + Gemini 6-Axis DAS state
+ manePool: 'mixed', // 'mixed' | 'vocab' | 'joshi' | 'custom'
+ maneSpeed: 0.95,
+ maneOffline: true,
+ maneQueue: [],
+ maneIndex: 0,
+ maneEchoCount: 0,
+ maneAccSum: 0,
+ maneEchoStatus: 'idle',
+ maneDasRecording: false,
+ maneDasAnalyzing: false,
+ maneDasResult: null,
+
+ // v4.5 Tab 7: O.R.E.S. Lab Mini-Game state
+ oresTopic: 'all',
+ oresShowHints: true,
+ oresShowRomaji: true,
+ oresQueue: [],
+ oresIndex: 0,
+ oresShuffledTiles: [],
+ oresPlaced: [null, null, null, null],
+ oresChecked: false,
+ oresSolved: 0,
+ oresStreak: 0
  };
 
  // Persistent audio players for rock-solid Android Chrome continuity
@@ -4633,6 +5253,15 @@ ${movements[0].content}`.trim();
  let fcTimerInterval = null;
  let fsCountdownInterval = null;
  let fsDelayTimeout = null;
+ let vqTimerInterval = null;
+ let vqNextTimeout = null;
+ let vqSpeechRec = null;
+ let maneSpeechRec = null;
+ let maneMediaRecorder = null;
+ let maneAudioChunks = [];
+ let maneRecTimer = null;
+ let maneAudioStream = null;
+ let sfxAudioCtx = null;
  let wakeLockSentinel = null;
  let pacingTimer = null;
  let toastTimer = null;
@@ -4880,7 +5509,82 @@ ${movements[0].content}`.trim();
  btnSettingsPickAvatar: $('btn-settings-pick-avatar'),
  btnSettingsClearAvatar: $('btn-settings-clear-avatar'),
  btnClearApiKey: $('btn-clear-api-key'),
- btnSaveSettings: $('btn-save-settings')
+ btnSaveSettings: $('btn-save-settings'),
+
+ // v4.5 Tab Buttons & Panels
+ tabBtnMane: $('tab-btn-mane'),
+ tabBtnOres: $('tab-btn-ores'),
+ panelMane: $('panel-mane'),
+ panelOres: $('panel-ores'),
+
+ // v4.5 Mode C: 5s Voice Dojo
+ btnRenshuModeC: $('btn-renshu-mode-c'),
+ renshuModeCPanel: $('renshu-mode-c-panel'),
+ vqScorePill: $('vq-score-pill'),
+ btnVqSfx: $('btn-vq-sfx'),
+ vqPhasePill: $('vq-phase-pill'),
+ vqCounterLabel: $('vq-counter-label'),
+ vqTimerFill: $('vq-timer-fill'),
+ vqMicOrb: $('vq-mic-orb'),
+ vqOrbNum: $('vq-orb-num'),
+ vqOrbLabel: $('vq-orb-label'),
+ vqCardTag: $('vq-card-tag'),
+ vqEnglishPrompt: $('vq-english-prompt'),
+ vqHeardText: $('vq-heard-text'),
+ vqAnswerFlash: $('vq-answer-flash'),
+ vqVerdictBadge: $('vq-verdict-badge'),
+ btnVqHear: $('btn-vq-hear'),
+ vqAnsJp: $('vq-ans-jp'),
+ vqAnsRomaji: $('vq-ans-romaji'),
+ vqAnsHook: $('vq-ans-hook'),
+ btnVqStart: $('btn-vq-start'),
+ btnVqSkip: $('btn-vq-skip'),
+ btnVqStop: $('btn-vq-stop'),
+
+ // v4.5 Tab 6: Mane Shite! & 6-Axis DAS
+ maneScorePill: $('mane-score-pill'),
+ btnManeOfflineToggle: $('btn-mane-offline-toggle'),
+ maneOfflineSub: $('mane-offline-sub'),
+ maneOfflineTrack: $('mane-offline-track'),
+ manePhasePill: $('mane-phase-pill'),
+ maneCardCounter: $('mane-card-counter'),
+ maneCardTag: $('mane-card-tag'),
+ maneTargetJp: $('mane-target-jp'),
+ maneTargetRomaji: $('mane-target-romaji'),
+ maneTargetEn: $('mane-target-en'),
+ btnManeEcho: $('btn-mane-echo'),
+ btnManeDas: $('btn-mane-das'),
+ maneEchoBox: $('mane-echo-box'),
+ maneEchoStatus: $('mane-echo-status'),
+ maneEchoMetrics: $('mane-echo-metrics'),
+ maneEchoHeard: $('mane-echo-heard'),
+ maneDasResult: $('mane-das-result'),
+ maneDasAvg: $('mane-das-avg'),
+ maneDasBars: $('mane-das-bars'),
+ maneDasTip: $('mane-das-tip'),
+ btnManeListenOnly: $('btn-mane-listen-only'),
+ btnManePrev: $('btn-mane-prev'),
+ btnManeNext: $('btn-mane-next'),
+
+ // v4.5 Tab 7: O.R.E.S. Lab
+ oresScorePill: $('ores-score-pill'),
+ oresTopicPills: $('ores-topic-pills'),
+ btnOresHints: $('btn-ores-hints'),
+ btnOresRomaji: $('btn-ores-romaji'),
+ oresCounter: $('ores-counter'),
+ oresPackBadge: $('ores-pack-badge'),
+ btnOresClear: $('btn-ores-clear'),
+ oresScenarioTitle: $('ores-scenario-title'),
+ oresScenarioSub: $('ores-scenario-sub'),
+ oresSlotsWrap: $('ores-slots-wrap'),
+ oresTilesWrap: $('ores-tiles-wrap'),
+ oresResultPanel: $('ores-result-panel'),
+ oresVerdictLine: $('ores-verdict-line'),
+ btnOresPlayFull: $('btn-ores-play-full'),
+ oresFullEn: $('ores-full-en'),
+ oresGrammarTip: $('ores-grammar-tip'),
+ btnOresCheck: $('btn-ores-check'),
+ btnOresNext: $('btn-ores-next')
  };
 
  // ======================================================================
@@ -4937,33 +5641,45 @@ ${movements[0].content}`.trim();
  const isRenshu = state.activeTab === 'renshu';
  const isSenses = state.activeTab === 'senses';
  const isKana = state.activeTab === 'kana';
+ const isMane = state.activeTab === 'mane';
+ const isOres = state.activeTab === 'ores';
  els.tabBtnReader.classList.toggle('active', isReader);
  els.tabBtnTranslator.classList.toggle('active', isTranslator);
  els.tabBtnRenshu.classList.toggle('active', isRenshu);
  els.tabBtnSenses.classList.toggle('active', isSenses);
  els.tabBtnKana.classList.toggle('active', isKana);
+ if (els.tabBtnMane) els.tabBtnMane.classList.toggle('active', isMane);
+ if (els.tabBtnOres) els.tabBtnOres.classList.toggle('active', isOres);
  els.panelReader.classList.toggle('hidden', !isReader);
  els.panelTranslator.classList.toggle('hidden', !isTranslator);
  els.panelRenshu.classList.toggle('hidden', !isRenshu);
  els.panelSenses.classList.toggle('hidden', !isSenses);
  els.panelKana.classList.toggle('hidden', !isKana);
+ if (els.panelMane) els.panelMane.classList.toggle('hidden', !isMane);
+ if (els.panelOres) els.panelOres.classList.toggle('hidden', !isOres);
  els.bottomDock.classList.toggle('hidden', !isReader);
  els.appMain.classList.toggle('tab-translator-pad', !isReader);
  if (isReader) autoSizeRawTextarea();
  if (!isRenshu) {
  clearFcTimer();
  state.fcSessionStarted = false;
+ stopVoiceQuickfire(false);
  } else {
  renderRenshuDeckCounts();
  renderRenshuImportPanel();
  if (state.renshuMode === 'flashcards') {
  renderFlashcardView();
- } else {
+ } else if (state.renshuMode === 'freestyle') {
  renderFreestyleView();
+ } else {
+ renderVoiceDojoView();
  }
  }
+ if (!isMane) stopManeActiveCapture();
  if (isSenses) renderSensesView();
  if (isKana) renderKanaView();
+ if (isMane) renderManeView();
+ if (isOres) renderOresView();
  }
 
  function autoSizeRawTextarea() {
@@ -6285,12 +7001,19 @@ ${movements[0].content}`.trim();
 
  function renderRenshuModeSwitch() {
  const isModeA = state.renshuMode === 'flashcards';
+ const isModeB = state.renshuMode === 'freestyle';
+ const isModeC = state.renshuMode === 'voicedojo';
  els.btnRenshuModeA.classList.toggle('active', isModeA);
  els.btnRenshuModeA.setAttribute('aria-selected', String(isModeA));
- els.btnRenshuModeB.classList.toggle('active', !isModeA);
- els.btnRenshuModeB.setAttribute('aria-selected', String(!isModeA));
+ els.btnRenshuModeB.classList.toggle('active', isModeB);
+ els.btnRenshuModeB.setAttribute('aria-selected', String(isModeB));
+ if (els.btnRenshuModeC) {
+ els.btnRenshuModeC.classList.toggle('active', isModeC);
+ els.btnRenshuModeC.setAttribute('aria-selected', String(isModeC));
+ }
  els.renshuModeAPanel.classList.toggle('hidden', !isModeA);
- els.renshuModeBPanel.classList.toggle('hidden', isModeA);
+ els.renshuModeBPanel.classList.toggle('hidden', !isModeB);
+ if (els.renshuModeCPanel) els.renshuModeCPanel.classList.toggle('hidden', !isModeC);
  }
 
  function clearFcTimer() {
@@ -7250,6 +7973,857 @@ ${movements[0].content}`.trim();
  }).join('');
  }
 
+
+ // ======================================================================
+ // v4.5 AUDIO SFX + SMART JAPANESE VOICE MATCHING HELPERS
+ // ======================================================================
+ function playToneSfx(type) {
+ if (!state.vqSfx && state.activeTab === 'renshu' && state.renshuMode === 'voicedojo') return;
+ try {
+ const AudioCtx = window.AudioContext || window.webkitAudioContext;
+ if (!AudioCtx) return;
+ if (!sfxAudioCtx) sfxAudioCtx = new AudioCtx();
+ if (sfxAudioCtx.state === 'suspended') sfxAudioCtx.resume();
+ const now = sfxAudioCtx.currentTime;
+
+ const beep = (freq, startOff, dur, vol = 0.08, wave = 'sine') => {
+ const osc = sfxAudioCtx.createOscillator();
+ const gain = sfxAudioCtx.createGain();
+ osc.type = wave;
+ osc.frequency.setValueAtTime(freq, now + startOff);
+ gain.gain.setValueAtTime(0.001, now + startOff);
+ gain.gain.exponentialRampToValueAtTime(vol, now + startOff + 0.015);
+ gain.gain.exponentialRampToValueAtTime(0.0001, now + startOff + dur);
+ osc.connect(gain);
+ gain.connect(sfxAudioCtx.destination);
+ osc.start(now + startOff);
+ osc.stop(now + startOff + dur + 0.02);
+ };
+
+ if (type === 'start') {
+ beep(660, 0, 0.11, 0.06, 'sine');
+ } else if (type === 'hit') {
+ beep(523.25, 0, 0.12, 0.08, 'triangle');
+ beep(659.25, 0.09, 0.13, 0.08, 'triangle');
+ beep(783.99, 0.18, 0.22, 0.09, 'triangle');
+ } else if (type === 'miss') {
+ beep(240, 0, 0.18, 0.07, 'sawtooth');
+ beep(185, 0.14, 0.22, 0.07, 'sawtooth');
+ }
+ } catch (_) {}
+ }
+
+ function getSpeechRecognitionCtor() {
+ return window.SpeechRecognition || window.webkitSpeechRecognition || null;
+ }
+
+ function katakanaToHiragana(str) {
+ return String(str || '').replace(/[ァ-ヶ]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60));
+ }
+
+ function romajiToHiragana(input) {
+ let s = String(input || '')
+ .toLowerCase()
+ .replace(/ā/g, 'aa').replace(/ī/g, 'ii').replace(/ū/g, 'uu').replace(/ē/g, 'ee').replace(/ō/g, 'ou')
+ .replace(/[^a-z\s]/g, ' ')
+ .replace(/\s+/g, '');
+ const map = {
+ kya:'きゃ',kyu:'きゅ',kyo:'きょ',sha:'しゃ',shu:'しゅ',sho:'しょ',cha:'ちゃ',chu:'ちゅ',cho:'ちょ',
+ nya:'にゃ',nyu:'にゅ',nyo:'にょ',hya:'ひゃ',hyu:'ひゅ',hyo:'ひょ',mya:'みゃ',myu:'みゅ',myo:'みょ',
+ rya:'りゃ',ryu:'りゅ',ryo:'りょ',gya:'ぎゃ',gyu:'ぎゅ',gyo:'ぎょ',ja:'じゃ',ju:'じゅ',jo:'じょ',
+ bya:'びゃ',byu:'びゅ',byo:'びょ',pya:'ぴゃ',pyu:'ぴゅ',pyo:'ぴょ',tsu:'つ',chi:'ち',shi:'し',
+ ka:'か',ki:'き',ku:'く',ke:'け',ko:'こ',sa:'さ',si:'し',su:'す',se:'せ',so:'そ',
+ ta:'た',ti:'ち',tu:'つ',te:'て',to:'と',na:'な',ni:'に',nu:'ぬ',ne:'ね',no:'の',
+ ha:'は',hi:'ひ',fu:'ふ',hu:'ふ',he:'へ',ho:'ほ',ma:'ま',mi:'み',mu:'む',me:'め',mo:'も',
+ ya:'や',yu:'ゆ',yo:'よ',ra:'ら',ri:'り',ru:'る',re:'れ',ro:'ろ',wa:'わ',wo:'を',
+ ga:'が',gi:'ぎ',gu:'ぐ',ge:'げ',go:'ご',za:'ざ',ji:'じ',zi:'じ',zu:'ず',ze:'ぜ',zo:'ぞ',
+ da:'だ',di:'ぢ',du:'づ',de:'で',do:'ど',ba:'ば',bi:'び',bu:'ぶ',be:'べ',bo:'ぼ',
+ pa:'ぱ',pi:'ぴ',pu:'ぷ',pe:'ぺ',po:'ぽ',a:'あ',i:'い',u:'う',e:'え',o:'お'
+ };
+ let out = '';
+ let i = 0;
+ while (i < s.length) {
+ if (i + 1 < s.length && s[i] === s[i + 1] && 'kstpgzdbchfmr'.includes(s[i])) {
+ out += 'っ';
+ i += 1;
+ continue;
+ }
+ const s3 = s.slice(i, i + 3);
+ if (map[s3]) { out += map[s3]; i += 3; continue; }
+ const s2 = s.slice(i, i + 2);
+ if (map[s2]) { out += map[s2]; i += 2; continue; }
+ if (s[i] === 'n') {
+ const next = s[i + 1] || '';
+ if (!next || !'aiueoy'.includes(next)) {
+ out += 'ん';
+ i += 1;
+ continue;
+ }
+ }
+ const s1 = s[i];
+ if (map[s1]) { out += map[s1]; i += 1; continue; }
+ i += 1;
+ }
+ return out;
+ }
+
+ function cleanJpForMatch(str) {
+ return katakanaToHiragana(String(str || ''))
+ .toLowerCase()
+ .replace(/[\s.,!?。！？・「」『』()（）\-—–~〜_:'"’ー]/g, '')
+ .replace(/おう/g, 'おお')
+ .replace(/を/g, 'お');
+ }
+
+ function levenshteinSim(a, b) {
+ if (!a || !b) return 0;
+ if (a === b) return 1;
+ const m = a.length, n = b.length;
+ const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
+ for (let i = 0; i <= m; i++) dp[i][0] = i;
+ for (let j = 0; j <= n; j++) dp[0][j] = j;
+ for (let i = 1; i <= m; i++) {
+ for (let j = 1; j <= n; j++) {
+ const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+ dp[i][j] = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost);
+ }
+ }
+ return Math.max(0, 1 - dp[m][n] / Math.max(m, n));
+ }
+
+ function evaluateSpokenMatch(transcript, card) {
+ const heardClean = cleanJpForMatch(transcript);
+ if (!heardClean) return { matched: false, score: 0 };
+
+ // Support slash-separated variants like "開ける / 開けました"
+ const jpParts = String(card.japanese || '').split(/[/／・]/).map((s) => cleanJpForMatch(s)).filter(Boolean);
+ const kanaParts = String(card.kana || '').split(/[/／・]/).map((s) => cleanJpForMatch(s)).filter(Boolean);
+ const romajiParts = String(card.romaji || '').split(/[/／・]/).map((s) => cleanJpForMatch(romajiToHiragana(s))).filter(Boolean);
+ const targets = Array.from(new Set([...jpParts, ...kanaParts, ...romajiParts])).filter(Boolean);
+
+ let best = 0;
+ for (const t of targets) {
+ if (!t) continue;
+ if (heardClean === t || heardClean.includes(t) || (heardClean.length >= 2 && t.includes(heardClean) && heardClean.length >= t.length * 0.72)) {
+ return { matched: true, score: 100 };
+ }
+ const sim = levenshteinSim(heardClean, t);
+ if (sim > best) best = sim;
+ }
+ const pct = Math.round(best * 100);
+ return { matched: pct >= 68, score: pct };
+ }
+
+ // ======================================================================
+ // v4.5 MODE C: 5-SECOND SPOKEN VOICE QUICKFIRE DOJO (£0 HANDS-FREE)
+ // ======================================================================
+ function clearVqTimers() {
+ if (vqTimerInterval) { clearInterval(vqTimerInterval); vqTimerInterval = null; }
+ if (vqNextTimeout) { clearTimeout(vqNextTimeout); vqNextTimeout = null; }
+ if (vqSpeechRec) {
+ try { vqSpeechRec.onresult = null; vqSpeechRec.onerror = null; vqSpeechRec.onend = null; vqSpeechRec.abort(); } catch (_) {}
+ vqSpeechRec = null;
+ }
+ }
+
+ function stopVoiceQuickfire(showMsg = false) {
+ clearVqTimers();
+ state.vqStatus = 'idle';
+ state.vqHeard = '';
+ state.vqTimerLeftMs = state.vqSecs * 1000;
+ releaseWakeLock();
+ renderVoiceDojoView();
+ if (showMsg) showToast('Voice Quickfire Dojo stopped');
+ }
+
+ function renderVoiceDojoView() {
+ if (!els.renshuModeCPanel) return;
+ document.querySelectorAll('[data-vq-size]').forEach((b) => {
+ b.classList.toggle('active', b.getAttribute('data-vq-size') === state.vqSize);
+ });
+ document.querySelectorAll('[data-vq-secs]').forEach((b) => {
+ b.classList.toggle('active', parseInt(b.getAttribute('data-vq-secs'), 10) === state.vqSecs);
+ });
+ if (els.btnVqSfx) {
+ els.btnVqSfx.classList.toggle('active', state.vqSfx);
+ els.btnVqSfx.textContent = state.vqSfx ? 'SFX: ON' : 'SFX: OFF';
+ }
+
+ els.vqScorePill.textContent = `Hit ${state.vqScoreHit} / ${state.vqScoreTotal} • Streak ${state.vqStreak}`;
+ const total = state.vqQueue.length || (state.vqSize === 'full' ? getFilteredRenshuCards().length : Math.min(parseInt(state.vqSize, 10) || 10, getFilteredRenshuCards().length));
+ const shown = state.vqStatus === 'idle' ? 0 : Math.min(state.vqIndex + 1, total);
+ els.vqCounterLabel.textContent = `${shown} / ${total}`;
+
+ const pct = state.vqSecs > 0 ? Math.max(0, Math.min(100, (state.vqTimerLeftMs / (state.vqSecs * 1000)) * 100)) : 100;
+ els.vqTimerFill.style.width = `${pct}%`;
+
+ els.vqMicOrb.classList.toggle('is-listening', state.vqStatus === 'listening');
+ els.vqMicOrb.classList.toggle('is-success', state.vqStatus === 'reveal' && els.vqVerdictBadge.dataset.hit === '1');
+ els.vqHeardText.textContent = state.vqHeard || '—';
+
+ if (state.vqStatus === 'idle') {
+ els.vqPhasePill.textContent = 'Standby';
+ els.vqOrbNum.textContent = `${state.vqSecs}.0s`;
+ els.vqOrbLabel.textContent = 'Mic Ready';
+ els.vqCardTag.textContent = 'Speak the Japanese Aloud';
+ els.vqEnglishPrompt.textContent = `Tap Start Voice Dojo to drill ${total} randomized cards hands-free!`;
+ els.vqAnswerFlash.classList.add('hidden');
+ els.btnVqStart.textContent = 'Start Voice Dojo';
+ els.btnVqSkip.disabled = true;
+ els.btnVqStop.disabled = true;
+ } else if (state.vqStatus === 'done') {
+ els.vqPhasePill.textContent = 'Dojo Complete!';
+ els.vqOrbNum.textContent = '🏆';
+ els.vqOrbLabel.textContent = `${state.vqScoreHit}/${state.vqScoreTotal}`;
+ els.vqCardTag.textContent = 'Session Finished';
+ els.vqEnglishPrompt.textContent = `Voice Quickfire complete! ${state.vqScoreHit} hits out of ${state.vqScoreTotal} cards!`;
+ els.vqAnswerFlash.classList.add('hidden');
+ els.btnVqStart.textContent = 'Run Another Dojo';
+ els.btnVqSkip.disabled = true;
+ els.btnVqStop.disabled = true;
+ } else {
+ const card = state.vqQueue[state.vqIndex];
+ if (card) {
+ els.vqCardTag.textContent = card.tag || 'Speak Japanese Now';
+ els.vqEnglishPrompt.textContent = card.english;
+ }
+ if (state.vqStatus === 'listening') {
+ els.vqPhasePill.textContent = '🎙️ Listening (ja-JP)...';
+ els.vqOrbNum.textContent = `${(state.vqTimerLeftMs / 1000).toFixed(1)}s`;
+ els.vqOrbLabel.textContent = 'SPEAK NOW';
+ els.vqAnswerFlash.classList.add('hidden');
+ } else if (state.vqStatus === 'reveal') {
+ els.vqPhasePill.textContent = 'Answer Flash';
+ els.vqOrbNum.textContent = els.vqVerdictBadge.dataset.hit === '1' ? '✓' : '⏱️';
+ els.vqOrbLabel.textContent = els.vqVerdictBadge.dataset.hit === '1' ? 'NAILED!' : 'NEXT...';
+ els.vqAnswerFlash.classList.remove('hidden');
+ }
+ els.btnVqStart.textContent = 'Restart Dojo';
+ els.btnVqSkip.disabled = false;
+ els.btnVqStop.disabled = false;
+ }
+ }
+
+ function finishVqCard(card, isHit, scorePct) {
+ if (state.vqStatus !== 'listening') return;
+ clearVqTimers();
+ state.vqStatus = 'reveal';
+ state.vqScoreTotal += 1;
+ if (isHit) {
+ state.vqScoreHit += 1;
+ state.vqStreak += 1;
+ playToneSfx('hit');
+ } else {
+ state.vqStreak = 0;
+ playToneSfx('miss');
+ }
+
+ els.vqVerdictBadge.dataset.hit = isHit ? '1' : '0';
+ els.vqVerdictBadge.textContent = isHit
+ ? `✓ NAILED IT! (${scorePct}% match)`
+ : `⏱️ Time's Up — Lock It In!`;
+ els.vqVerdictBadge.style.color = isHit ? '#34D399' : '#FB7185';
+ els.vqAnsJp.textContent = card.japanese;
+ els.vqAnsRomaji.textContent = card.romaji;
+ els.vqAnsHook.textContent = card.note || '';
+ renderVoiceDojoView();
+
+ vqNextTimeout = setTimeout(() => {
+ if (state.vqStatus !== 'reveal') return;
+ runVqCardAt(state.vqIndex + 1);
+ }, 2500);
+ }
+
+ function runVqCardAt(idx) {
+ clearVqTimers();
+ if (idx >= state.vqQueue.length) {
+ state.vqStatus = 'done';
+ releaseWakeLock();
+ renderVoiceDojoView();
+ showToast(`Voice Dojo Complete! ${state.vqScoreHit}/${state.vqScoreTotal} hits!`);
+ return;
+ }
+
+ const RecCtor = getSpeechRecognitionCtor();
+ if (!RecCtor) {
+ showToast('Browser SpeechRecognition requires Chrome on Android/Desktop');
+ stopVoiceQuickfire(false);
+ return;
+ }
+
+ state.vqIndex = idx;
+ state.vqHeard = '';
+ state.vqStatus = 'listening';
+ const totalMs = state.vqSecs * 1000;
+ state.vqTimerLeftMs = totalMs;
+ const card = state.vqQueue[idx];
+
+ playToneSfx('start');
+ renderVoiceDojoView();
+
+ const startedAt = Date.now();
+ vqTimerInterval = setInterval(() => {
+ if (state.vqStatus !== 'listening') { clearInterval(vqTimerInterval); vqTimerInterval = null; return; }
+ const left = Math.max(0, totalMs - (Date.now() - startedAt));
+ state.vqTimerLeftMs = left;
+ els.vqOrbNum.textContent = `${(left / 1000).toFixed(1)}s`;
+ els.vqTimerFill.style.width = `${(left / totalMs) * 100}%`;
+ if (left <= 0) {
+ const finalEval = evaluateSpokenMatch(state.vqHeard, card);
+ finishVqCard(card, finalEval.matched, finalEval.score);
+ }
+ }, 80);
+
+ try {
+ const rec = new RecCtor();
+ vqSpeechRec = rec;
+ rec.lang = 'ja-JP';
+ rec.interimResults = true;
+ rec.continuous = false;
+ rec.maxAlternatives = 3;
+
+ rec.onresult = (event) => {
+ if (state.vqStatus !== 'listening') return;
+ let combined = '';
+ let bestEval = { matched: false, score: 0 };
+ for (let i = 0; i < event.results.length; i++) {
+ const res = event.results[i];
+ combined += res[0].transcript;
+ for (let a = 0; a < res.length; a++) {
+ const ev = evaluateSpokenMatch(res[a].transcript, card);
+ if (ev.score > bestEval.score) bestEval = ev;
+ }
+ }
+ state.vqHeard = combined.trim();
+ els.vqHeardText.textContent = state.vqHeard || '—';
+ if (bestEval.matched) {
+ finishVqCard(card, true, bestEval.score);
+ }
+ };
+
+ rec.onerror = (ev) => {
+ if (ev?.error === 'not-allowed') {
+ showToast('Microphone permission denied — allow mic in Chrome settings');
+ stopVoiceQuickfire(false);
+ }
+ };
+
+ rec.start();
+ } catch (_) {
+ showToast('Could not start microphone — tap Start Voice Dojo again');
+ stopVoiceQuickfire(false);
+ }
+ }
+
+ function startVoiceQuickfireDojo() {
+ const RecCtor = getSpeechRecognitionCtor();
+ if (!RecCtor) {
+ showToast('Web Speech mic needs Chrome (Android or Desktop)');
+ return;
+ }
+ const pool = getFilteredRenshuCards();
+ if (pool.length === 0) {
+ showToast('No cards in this Deck Filter');
+ return;
+ }
+ stopReaderAudio(false);
+ stopCardAudio();
+ stopRenshuAudio(true);
+ clearFcTimer();
+
+ const shuffled = shuffleArray(pool);
+ const count = state.vqSize === 'full' ? shuffled.length : Math.min(parseInt(state.vqSize, 10) || 10, shuffled.length);
+ state.vqQueue = shuffled.slice(0, count);
+ state.vqIndex = 0;
+ state.vqScoreHit = 0;
+ state.vqScoreTotal = 0;
+ state.vqStreak = 0;
+ requestWakeLock();
+ runVqCardAt(0);
+ }
+
+ // ======================================================================
+ // v4.5 TAB 6: MANE SHITE! (REPEAT AFTER ME + GEMINI 6-AXIS DAS AUDIT)
+ // ======================================================================
+ function getManeCards() {
+ const all = getAllRenshuCards();
+ if (state.manePool === 'vocab') return all.filter((c) => c.category !== 'joshi');
+ if (state.manePool === 'joshi') return all.filter((c) => c.category === 'joshi');
+ if (state.manePool === 'custom') return state.customRenshuCards.length ? [...state.customRenshuCards] : all;
+ return all;
+ }
+
+ function rebuildManeQueue(shuffle = true) {
+ const pool = getManeCards();
+ state.maneQueue = shuffle ? shuffleArray(pool) : pool;
+ state.maneIndex = 0;
+ state.maneDasResult = null;
+ if (els.maneEchoBox) els.maneEchoBox.classList.add('hidden');
+ if (els.maneDasResult) els.maneDasResult.classList.add('hidden');
+ renderManeView();
+ }
+
+ function stopManeActiveCapture() {
+ if (maneSpeechRec) {
+ try { maneSpeechRec.onresult = null; maneSpeechRec.onerror = null; maneSpeechRec.onend = null; maneSpeechRec.abort(); } catch (_) {}
+ maneSpeechRec = null;
+ }
+ if (maneRecTimer) { clearTimeout(maneRecTimer); maneRecTimer = null; }
+ if (maneMediaRecorder && maneMediaRecorder.state !== 'inactive') {
+ try { maneMediaRecorder.stop(); } catch (_) {}
+ }
+ if (maneAudioStream) {
+ try { maneAudioStream.getTracks().forEach((t) => t.stop()); } catch (_) {}
+ maneAudioStream = null;
+ }
+ state.maneDasRecording = false;
+ }
+
+ function renderManeView() {
+ if (!els.panelMane) return;
+ if (state.maneQueue.length === 0) state.maneQueue = shuffleArray(getManeCards());
+ const card = state.maneQueue[state.maneIndex] || state.maneQueue[0];
+
+ document.querySelectorAll('[data-mane-pool]').forEach((b) => {
+ b.classList.toggle('active', b.getAttribute('data-mane-pool') === state.manePool);
+ });
+ document.querySelectorAll('[data-mane-speed]').forEach((b) => {
+ b.classList.toggle('active', Math.abs(parseFloat(b.getAttribute('data-mane-speed')) - state.maneSpeed) < 0.02);
+ });
+
+ els.btnManeOfflineToggle.setAttribute('aria-checked', String(state.maneOffline));
+ els.maneOfflineTrack.classList.toggle('is-on', state.maneOffline);
+ els.maneOfflineSub.textContent = state.maneOffline
+ ? 'ON — Instant £0 native reference audio (Toggle OFF for Gemini TTS)'
+ : 'OFF — Using Gemini Neural TTS reference voice';
+
+ const avgTxt = state.maneEchoCount > 0 ? `${Math.round(state.maneAccSum / state.maneEchoCount)}%` : '—';
+ els.maneScorePill.textContent = `Echoes ${state.maneEchoCount} • Avg ${avgTxt}`;
+ els.maneCardCounter.textContent = `Card ${state.maneIndex + 1} / ${state.maneQueue.length}`;
+
+ if (card) {
+ els.maneCardTag.textContent = card.tag || 'Repeat After Maya';
+ els.maneTargetJp.textContent = card.japanese;
+ els.maneTargetRomaji.textContent = card.romaji;
+ els.maneTargetEn.textContent = card.english;
+ }
+
+ if (state.maneDasRecording) {
+ els.btnManeDas.textContent = '⏹ Stop & Score DAS';
+ els.btnManeDas.className = 'btn-primary';
+ } else if (state.maneDasAnalyzing) {
+ els.btnManeDas.textContent = 'Scoring 6 Axes...';
+ els.btnManeDas.className = 'btn-secondary';
+ } else {
+ els.btnManeDas.textContent = '🎙️ Full 6-Axis DAS';
+ els.btnManeDas.className = 'btn-secondary';
+ }
+ els.btnManeDas.style.minHeight = '50px';
+ els.btnManeDas.style.padding = '10px 12px';
+ els.btnManeDas.style.fontSize = '12.5px';
+ els.btnManeDas.style.borderRadius = '16px';
+ }
+
+ async function playManeReference(card) {
+ stopReaderAudio(false);
+ stopCardAudio();
+ stopRenshuAudio(true);
+ const runId = ++renshuRunId;
+ const savedRate = state.browserRate;
+ state.browserRate = state.maneSpeed;
+ await speakRenshuPhrase({
+ text: card.japanese,
+ lang: 'ja',
+ forceOffline: state.maneOffline,
+ runId,
+ styleOverride: 'Clear, natural native Tokyo Japanese pronunciation for shadowing practice'
+ });
+ state.browserRate = savedRate;
+ }
+
+ async function handleManeHearAndEcho() {
+ const card = state.maneQueue[state.maneIndex];
+ if (!card) return;
+ const RecCtor = getSpeechRecognitionCtor();
+ if (!RecCtor) {
+ showToast('Chrome Web Speech API required for Echo scoring — playing reference audio');
+ await playManeReference(card);
+ return;
+ }
+
+ stopManeActiveCapture();
+ els.manePhasePill.textContent = '🔊 Listen Carefully...';
+ els.maneEchoBox.classList.remove('hidden');
+ els.maneEchoStatus.textContent = 'Playing native Japanese...';
+ els.maneEchoMetrics.textContent = '';
+ els.maneEchoHeard.textContent = '—';
+
+ await playManeReference(card);
+
+ playToneSfx('start');
+ els.manePhasePill.textContent = '🎙️ Echo Now!';
+ els.maneEchoStatus.textContent = 'Listening to your echo (ja-JP)...';
+ const echoStarted = Date.now();
+
+ try {
+ const rec = new RecCtor();
+ maneSpeechRec = rec;
+ rec.lang = 'ja-JP';
+ rec.interimResults = true;
+ rec.continuous = false;
+ rec.maxAlternatives = 3;
+
+ let bestTranscript = '';
+ let bestEval = { matched: false, score: 0 };
+
+ rec.onresult = (event) => {
+ let txt = '';
+ for (let i = 0; i < event.results.length; i++) {
+ const r = event.results[i];
+ txt += r[0].transcript;
+ for (let a = 0; a < r.length; a++) {
+ const ev = evaluateSpokenMatch(r[a].transcript, card);
+ if (ev.score > bestEval.score) {
+ bestEval = ev;
+ bestTranscript = r[a].transcript;
+ }
+ }
+ }
+ els.maneEchoHeard.textContent = txt.trim() || '—';
+ };
+
+ rec.onend = () => {
+ const elapsedSec = ((Date.now() - echoStarted) / 1000).toFixed(1);
+ const finalTxt = bestTranscript || els.maneEchoHeard.textContent;
+ if (finalTxt && finalTxt !== '—') {
+ state.maneEchoCount += 1;
+ state.maneAccSum += bestEval.score;
+ els.maneEchoStatus.textContent = bestEval.matched ? '✓ Clean Tokyo Shadow!' : 'Close — Try 1 More Echo!';
+ els.maneEchoStatus.style.color = bestEval.matched ? '#34D399' : '#FBBF24';
+ els.maneEchoMetrics.textContent = `${bestEval.score}% Match • ${elapsedSec}s`;
+ els.manePhasePill.textContent = bestEval.matched ? 'Echo Nailed!' : 'Shadow Again';
+ playToneSfx(bestEval.matched ? 'hit' : 'miss');
+ renderManeView();
+ } else {
+ els.maneEchoStatus.textContent = 'No voice detected — tap Hear & Echo to retry';
+ els.manePhasePill.textContent = 'Ready to Shadow';
+ }
+ };
+
+ rec.onerror = (ev) => {
+ if (ev?.error === 'not-allowed') showToast('Allow mic permission in Chrome to shadow');
+ els.manePhasePill.textContent = 'Ready to Shadow';
+ };
+
+ rec.start();
+ } catch (_) {
+ showToast('Could not open microphone');
+ }
+ }
+
+ function blobToBase64Raw(blob) {
+ return new Promise((resolve, reject) => {
+ const reader = new FileReader();
+ reader.onerror = () => reject(new Error('Failed to encode audio clip'));
+ reader.onloadend = () => {
+ const dataUrl = String(reader.result || '');
+ const idx = dataUrl.indexOf(',');
+ resolve(idx >= 0 ? dataUrl.slice(idx + 1) : dataUrl);
+ };
+ reader.readAsDataURL(blob);
+ });
+ }
+
+ async function analyzeManeDasAudio(audioBlob, card) {
+ state.maneDasAnalyzing = true;
+ els.manePhasePill.textContent = '🧠 Scoring 6-Axis DAS...';
+ renderManeView();
+
+ try {
+ const b64 = await blobToBase64Raw(audioBlob);
+ const mimeType = (audioBlob.type || 'audio/webm').split(';')[0];
+ const key = encodeURIComponent(state.apiKey.trim());
+ const promptText = `You are a candid, encouraging native Tokyo Japanese pronunciation coach (DAS 6-Axis Scorecard).
+Target Japanese: "${card.japanese}"
+Target Romaji: "${card.romaji}"
+English meaning: "${card.english}"
+
+Listen to the user's audio recording carefully and score their actual spoken Japanese honestly out of 10 (1 decimal place, e.g. 7.8) across these exact 6 axes:
+1. takasa (Pitch accent contour)
+2. nagare (Flow & particle smoothness)
+3. hayasa (Natural conversational speed)
+4. honmonodo (Native Tokyo naturalness)
+5. nobitoma (Vowel length & double-consonant timing)
+6. shiin (Consonant precision: Japanese R-tap & crisp TS)
+Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brief heard_romaji. Return strictly valid JSON.`;
+
+ const payload = JSON.stringify({
+ contents: [{
+ role: 'user',
+ parts: [
+ { inlineData: { mimeType, data: b64 } },
+ { text: promptText }
+ ]
+ }],
+ generationConfig: {
+ responseMimeType: 'application/json',
+ responseSchema: {
+ type: 'OBJECT',
+ properties: {
+ takasa: { type: 'NUMBER' },
+ nagare: { type: 'NUMBER' },
+ hayasa: { type: 'NUMBER' },
+ honmonodo: { type: 'NUMBER' },
+ nobitoma: { type: 'NUMBER' },
+ shiin: { type: 'NUMBER' },
+ tip: { type: 'STRING' }
+ },
+ required: ['takasa', 'nagare', 'hayasa', 'honmonodo', 'nobitoma', 'shiin', 'tip']
+ }
+ }
+ });
+
+ let resp = await fetchWithBackoff(
+ `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${key}`,
+ { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: payload }
+ );
+ if (resp.status === 404) {
+ resp = await fetchWithBackoff(
+ `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent?key=${key}`,
+ { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: payload }
+ );
+ }
+ if (!resp.ok) throw new Error(`Gemini DAS error (${resp.status})`);
+ const data = await resp.json();
+ const raw = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+ if (!raw) throw new Error('Empty DAS response from Gemini');
+ const scores = JSON.parse(raw);
+ state.maneDasResult = scores;
+ renderManeDasScorecard(scores);
+ els.manePhasePill.textContent = '🎙️ 6-Axis DAS Ready';
+ } catch (err) {
+ showToast(err?.message || 'Could not score DAS clip');
+ els.manePhasePill.textContent = 'DAS Failed — Retry';
+ } finally {
+ state.maneDasAnalyzing = false;
+ renderManeView();
+ }
+ }
+
+ function renderManeDasScorecard(s) {
+ if (!s) return;
+ const axes = [
+ { k: 'takasa', label: '1. Takasa (高さ Pitch)' },
+ { k: 'nagare', label: '2. Nagare (流れ Flow)' },
+ { k: 'hayasa', label: '3. Hayasa (速さ Speed)' },
+ { k: 'honmonodo', label: '4. Honmono-do (本物度)' },
+ { k: 'nobitoma', label: '5. Nobi to Ma (伸びと間)' },
+ { k: 'shiin', label: '6. Shiin (子音 R-Tap/TS)' }
+ ];
+ let sum = 0;
+ els.maneDasBars.innerHTML = axes.map((a) => {
+ const val = Math.max(0, Math.min(10, Number(s[a.k]) || 0));
+ sum += val;
+ return `<div class="das-row">
+ <div style="display:flex;justify-content:space-between;font-size:11px;font-weight:700;">
+ <span class="text-sec">${a.label}</span>
+ <span class="accent tabular">${val.toFixed(1)} / 10</span>
+ </div>
+ <div class="das-bar-track"><div class="das-bar-fill" style="width:${val * 10}%;"></div></div>
+ </div>`;
+ }).join('');
+ const avg = (sum / 6).toFixed(1);
+ els.maneDasAvg.textContent = `Avg ${avg} / 10`;
+ els.maneDasTip.innerHTML = `<strong class="accent">Tokyo Sensei Fix:</strong> ${escapeHtml(s.tip || '')}`;
+ els.maneDasResult.classList.remove('hidden');
+ }
+
+ async function handleManeDasToggle() {
+ const card = state.maneQueue[state.maneIndex];
+ if (!card) return;
+ if (!state.apiKey || !state.apiKey.trim()) {
+ showToast('Add your Gemini API Key in Settings to unlock 6-Axis DAS Audio Audit!');
+ openSettingsModal();
+ return;
+ }
+ if (state.maneDasAnalyzing) return;
+
+ if (state.maneDasRecording && maneMediaRecorder) {
+ clearTimeout(maneRecTimer);
+ maneRecTimer = null;
+ try { maneMediaRecorder.stop(); } catch (_) {}
+ return;
+ }
+
+ if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || typeof MediaRecorder === 'undefined') {
+ showToast('Audio recording not supported in this browser');
+ return;
+ }
+
+ stopManeActiveCapture();
+ els.maneDasResult.classList.add('hidden');
+ try {
+ const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+ maneAudioStream = stream;
+ const mimeCandidates = ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', ''];
+ const chosenMime = mimeCandidates.find((m) => !m || MediaRecorder.isTypeSupported(m)) || '';
+ const mr = chosenMime ? new MediaRecorder(stream, { mimeType: chosenMime }) : new MediaRecorder(stream);
+ maneMediaRecorder = mr;
+ maneAudioChunks = [];
+
+ mr.ondataavailable = (ev) => { if (ev.data && ev.data.size > 0) maneAudioChunks.push(ev.data); };
+ mr.onstop = () => {
+ state.maneDasRecording = false;
+ if (maneAudioStream) {
+ maneAudioStream.getTracks().forEach((t) => t.stop());
+ maneAudioStream = null;
+ }
+ const blob = new Blob(maneAudioChunks, { type: mr.mimeType || 'audio/webm' });
+ if (blob.size > 800) {
+ analyzeManeDasAudio(blob, card);
+ } else {
+ showToast('Clip too short — speak for 2–6 seconds');
+ renderManeView();
+ }
+ };
+
+ mr.start();
+ state.maneDasRecording = true;
+ els.manePhasePill.textContent = '🔴 Recording (up to 8s) — Speak Now!';
+ playToneSfx('start');
+ renderManeView();
+
+ maneRecTimer = setTimeout(() => {
+ if (state.maneDasRecording && maneMediaRecorder && maneMediaRecorder.state !== 'inactive') {
+ maneMediaRecorder.stop();
+ }
+ }, 8000);
+ } catch (_) {
+ showToast('Allow microphone permission to record DAS clip');
+ state.maneDasRecording = false;
+ renderManeView();
+ }
+ }
+
+ // ======================================================================
+ // v4.5 TAB 7: O.R.E.S. LAB (INTERACTIVE SENTENCE-BUILDER MINI-GAME)
+ // ======================================================================
+ function rebuildOresQueue() {
+ const pool = state.oresTopic === 'all'
+ ? [...ORES_SCENARIOS]
+ : ORES_SCENARIOS.filter((s) => s.topic === state.oresTopic);
+ state.oresQueue = shuffleArray(pool);
+ state.oresIndex = 0;
+ loadCurrentOresScenario();
+ }
+
+ function loadCurrentOresScenario() {
+ const sc = state.oresQueue[state.oresIndex];
+ if (!sc) return;
+ state.oresPlaced = [null, null, null, null];
+ state.oresChecked = false;
+ state.oresShuffledTiles = shuffleArray(sc.clauses.map((c, idx) => ({ ...c, origIdx: idx })));
+ renderOresView();
+ }
+
+ function renderOresView() {
+ if (!els.panelOres) return;
+ if (state.oresQueue.length === 0) {
+ state.oresQueue = [...ORES_SCENARIOS];
+ loadCurrentOresScenario();
+ return;
+ }
+ const sc = state.oresQueue[state.oresIndex];
+ if (!sc) return;
+
+ els.oresScorePill.textContent = `Solved ${state.oresSolved} • Streak ${state.oresStreak}`;
+ els.oresTopicPills.querySelectorAll('[data-ores-topic]').forEach((b) => {
+ b.classList.toggle('active', b.getAttribute('data-ores-topic') === state.oresTopic);
+ });
+ els.btnOresHints.classList.toggle('active', state.oresShowHints);
+ els.btnOresHints.textContent = state.oresShowHints ? 'EN Hints: ON' : 'EN Hints: OFF';
+ els.btnOresRomaji.classList.toggle('active', state.oresShowRomaji);
+ els.btnOresRomaji.textContent = state.oresShowRomaji ? 'Romaji: ON' : 'Romaji: OFF';
+ els.oresCounter.textContent = `Story ${state.oresIndex + 1} / ${state.oresQueue.length}`;
+ els.oresPackBadge.textContent = sc.packLabel;
+ els.oresScenarioTitle.textContent = sc.title;
+
+ const roles = [
+ { key: 'O', name: 'Opinion' },
+ { key: 'R', name: 'Reason' },
+ { key: 'E', name: 'Example' },
+ { key: 'S', name: 'Summary' }
+ ];
+
+ els.oresSlotsWrap.innerHTML = roles.map((r, slotIdx) => {
+ const placed = state.oresPlaced[slotIdx];
+ const targetClause = sc.clauses[slotIdx];
+ let cls = '';
+ if (placed) cls = 'is-filled';
+ if (state.oresChecked && placed) {
+ cls = placed.role === r.key ? 'is-correct' : 'is-wrong';
+ }
+ return `<button type="button" class="ores-slot ${cls}" data-ores-slot="${slotIdx}">
+ <span class="ores-letter">${r.key}</span>
+ <div style="flex:1;min-width:0;">
+ <div style="display:flex;justify-content:space-between;gap:6px;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;">
+ <span class="accent">${r.name}</span>
+ ${placed && !state.oresChecked ? '<span class="text-sec">Tap to remove</span>' : ''}
+ </div>
+ ${
+ placed
+ ? `<p style="margin:4px 0 0;font-size:14.5px;font-weight:700;color:var(--text-primary);line-height:1.35;">${escapeHtml(placed.jp)}</p>
+ ${state.oresShowRomaji ? `<p class="accent" style="margin:2px 0 0;font-size:12px;">${escapeHtml(placed.romaji)}</p>` : ''}`
+ : `<p class="text-sec" style="margin:4px 0 0;font-size:12px;font-style:italic;">${state.oresShowHints ? escapeHtml(targetClause.cue) : `Tap the ${r.name} clause below...`}</p>`
+ }
+ </div>
+ </button>`;
+ }).join('');
+
+ const usedRoles = new Set(state.oresPlaced.filter(Boolean).map((p) => p.role));
+ els.oresTilesWrap.innerHTML = state.oresShuffledTiles.map((tile, tIdx) => {
+ const isUsed = usedRoles.has(tile.role);
+ return `<button type="button" class="ores-tile" data-ores-tile="${tIdx}" ${isUsed || state.oresChecked ? 'disabled' : ''}>
+ <span style="font-size:14.5px;font-weight:700;color:var(--text-primary);line-height:1.35;">${escapeHtml(tile.jp)}</span>
+ ${state.oresShowRomaji ? `<span class="accent-muted" style="font-size:12px;">${escapeHtml(tile.romaji)}</span>` : ''}
+ </button>`;
+ }).join('');
+
+ const allFilled = state.oresPlaced.every(Boolean);
+ els.btnOresCheck.disabled = !allFilled || state.oresChecked;
+
+ if (state.oresChecked) {
+ const allCorrect = roles.every((r, i) => state.oresPlaced[i]?.role === r.key);
+ els.oresVerdictLine.textContent = allCorrect
+ ? '🏆 Perfect O.R.E.S. Flow! Native Tokyo Storytelling!'
+ : 'Close! Compare your order against the English flow below:';
+ els.oresVerdictLine.style.color = allCorrect ? '#34D399' : '#FBBF24';
+ els.oresFullEn.textContent = sc.clauses.map((c) => `${c.role}: ${c.cue}`).join(' ');
+ els.oresGrammarTip.textContent = sc.tip;
+ els.oresResultPanel.classList.remove('hidden');
+ } else {
+ els.oresResultPanel.classList.add('hidden');
+ }
+ }
+
+ async function playFullOresStory() {
+ const sc = state.oresQueue[state.oresIndex];
+ if (!sc) return;
+ stopReaderAudio(false);
+ stopCardAudio();
+ stopRenshuAudio(true);
+ const fullJp = sc.clauses.map((c) => c.jp).join(' ');
+ const runId = ++renshuRunId;
+ showToast('Playing full O.R.E.S. Japanese story...');
+ await speakRenshuPhrase({
+ text: fullJp,
+ lang: 'ja',
+ forceOffline: false,
+ runId,
+ styleOverride: 'Warm, expressive native Tokyo Japanese speaker telling a short story smoothly'
+ });
+ }
+
  // ======================================================================
  // SETTINGS MODAL CONTROLLER
  // ======================================================================
@@ -7357,6 +8931,18 @@ ${movements[0].content}`.trim();
  state.activeTab = 'kana';
  renderTabs();
  });
+ if (els.tabBtnMane) {
+ els.tabBtnMane.addEventListener('click', () => {
+ state.activeTab = 'mane';
+ renderTabs();
+ });
+ }
+ if (els.tabBtnOres) {
+ els.tabBtnOres.addEventListener('click', () => {
+ state.activeTab = 'ores';
+ renderTabs();
+ });
+ }
 
  // v4.0 On-Stage Model Switcher & Chunk Size Pills
  if (els.stageModelPills) {
@@ -7581,6 +9167,7 @@ ${movements[0].content}`.trim();
 
  // Renshu Mode Switcher (Mode A vs Mode B)
  els.btnRenshuModeA.addEventListener('click', () => {
+ stopVoiceQuickfire(false);
  stopRenshuAudio(true);
  state.renshuMode = 'flashcards';
  state.fcSessionStarted = false;
@@ -7591,11 +9178,199 @@ ${movements[0].content}`.trim();
  els.btnRenshuModeB.addEventListener('click', () => {
  clearFcTimer();
  state.fcSessionStarted = false;
+ stopVoiceQuickfire(false);
  stopRenshuAudio(false);
  state.renshuMode = 'freestyle';
  renderRenshuModeSwitch();
  renderFreestyleView();
  });
+ if (els.btnRenshuModeC) {
+ els.btnRenshuModeC.addEventListener('click', () => {
+ clearFcTimer();
+ state.fcSessionStarted = false;
+ stopRenshuAudio(true);
+ state.renshuMode = 'voicedojo';
+ renderRenshuModeSwitch();
+ renderVoiceDojoView();
+ });
+ }
+
+ // v4.5 Mode C: 5s Voice Quickfire Dojo Events
+ if (els.renshuModeCPanel) {
+ els.renshuModeCPanel.addEventListener('click', (e) => {
+ const sz = e.target.closest('[data-vq-size]');
+ if (sz) {
+ state.vqSize = sz.getAttribute('data-vq-size');
+ if (state.vqStatus !== 'idle') stopVoiceQuickfire(false);
+ renderVoiceDojoView();
+ return;
+ }
+ const sc = e.target.closest('[data-vq-secs]');
+ if (sc) {
+ state.vqSecs = parseInt(sc.getAttribute('data-vq-secs'), 10);
+ state.vqTimerLeftMs = state.vqSecs * 1000;
+ renderVoiceDojoView();
+ }
+ });
+ }
+ if (els.btnVqSfx) {
+ els.btnVqSfx.addEventListener('click', () => {
+ state.vqSfx = !state.vqSfx;
+ renderVoiceDojoView();
+ if (state.vqSfx) playToneSfx('start');
+ });
+ }
+ if (els.btnVqStart) els.btnVqStart.addEventListener('click', startVoiceQuickfireDojo);
+ if (els.btnVqSkip) {
+ els.btnVqSkip.addEventListener('click', () => {
+ if (state.vqStatus === 'idle' || state.vqStatus === 'done') return;
+ runVqCardAt(state.vqIndex + 1);
+ });
+ }
+ if (els.btnVqStop) els.btnVqStop.addEventListener('click', () => stopVoiceQuickfire(true));
+ if (els.btnVqHear) {
+ els.btnVqHear.addEventListener('click', () => {
+ const card = state.vqQueue[state.vqIndex];
+ if (!card) return;
+ const runId = ++renshuRunId;
+ speakRenshuPhrase({ text: card.japanese, lang: 'ja', forceOffline: true, runId });
+ });
+ }
+
+ // v4.5 Tab 6: Mane Shite! Shadowing & 6-Axis DAS Events
+ if (els.panelMane) {
+ els.panelMane.addEventListener('click', (e) => {
+ const pBtn = e.target.closest('[data-mane-pool]');
+ if (pBtn) {
+ stopManeActiveCapture();
+ state.manePool = pBtn.getAttribute('data-mane-pool');
+ rebuildManeQueue(true);
+ return;
+ }
+ const spBtn = e.target.closest('[data-mane-speed]');
+ if (spBtn) {
+ state.maneSpeed = parseFloat(spBtn.getAttribute('data-mane-speed'));
+ renderManeView();
+ }
+ });
+ }
+ if (els.btnManeOfflineToggle) {
+ els.btnManeOfflineToggle.addEventListener('click', () => {
+ state.maneOffline = !state.maneOffline;
+ renderManeView();
+ });
+ }
+ if (els.btnManeEcho) els.btnManeEcho.addEventListener('click', handleManeHearAndEcho);
+ if (els.btnManeDas) els.btnManeDas.addEventListener('click', handleManeDasToggle);
+ if (els.btnManeListenOnly) {
+ els.btnManeListenOnly.addEventListener('click', () => {
+ const card = state.maneQueue[state.maneIndex];
+ if (card) playManeReference(card);
+ });
+ }
+ if (els.btnManePrev) {
+ els.btnManePrev.addEventListener('click', () => {
+ stopManeActiveCapture();
+ if (state.maneQueue.length === 0) return;
+ state.maneIndex = (state.maneIndex - 1 + state.maneQueue.length) % state.maneQueue.length;
+ state.maneDasResult = null;
+ els.maneEchoBox.classList.add('hidden');
+ els.maneDasResult.classList.add('hidden');
+ els.manePhasePill.textContent = 'Ready to Shadow';
+ renderManeView();
+ });
+ }
+ if (els.btnManeNext) {
+ els.btnManeNext.addEventListener('click', () => {
+ stopManeActiveCapture();
+ if (state.maneQueue.length === 0) return;
+ state.maneIndex = (state.maneIndex + 1) % state.maneQueue.length;
+ state.maneDasResult = null;
+ els.maneEchoBox.classList.add('hidden');
+ els.maneDasResult.classList.add('hidden');
+ els.manePhasePill.textContent = 'Ready to Shadow';
+ renderManeView();
+ });
+ }
+
+ // v4.5 Tab 7: O.R.E.S. Lab Mini-Game Events
+ if (els.oresTopicPills) {
+ els.oresTopicPills.addEventListener('click', (e) => {
+ const btn = e.target.closest('[data-ores-topic]');
+ if (!btn) return;
+ state.oresTopic = btn.getAttribute('data-ores-topic');
+ rebuildOresQueue();
+ });
+ }
+ if (els.btnOresHints) {
+ els.btnOresHints.addEventListener('click', () => {
+ state.oresShowHints = !state.oresShowHints;
+ renderOresView();
+ });
+ }
+ if (els.btnOresRomaji) {
+ els.btnOresRomaji.addEventListener('click', () => {
+ state.oresShowRomaji = !state.oresShowRomaji;
+ renderOresView();
+ });
+ }
+ if (els.btnOresClear) {
+ els.btnOresClear.addEventListener('click', () => {
+ state.oresPlaced = [null, null, null, null];
+ state.oresChecked = false;
+ renderOresView();
+ });
+ }
+ if (els.oresTilesWrap) {
+ els.oresTilesWrap.addEventListener('click', (e) => {
+ const btn = e.target.closest('[data-ores-tile]');
+ if (!btn || state.oresChecked) return;
+ const tIdx = parseInt(btn.getAttribute('data-ores-tile'), 10);
+ const tile = state.oresShuffledTiles[tIdx];
+ if (!tile) return;
+ const openSlot = state.oresPlaced.findIndex((x) => x === null);
+ if (openSlot === -1) return;
+ state.oresPlaced[openSlot] = tile;
+ renderOresView();
+ });
+ }
+ if (els.oresSlotsWrap) {
+ els.oresSlotsWrap.addEventListener('click', (e) => {
+ const btn = e.target.closest('[data-ores-slot]');
+ if (!btn || state.oresChecked) return;
+ const sIdx = parseInt(btn.getAttribute('data-ores-slot'), 10);
+ if (state.oresPlaced[sIdx]) {
+ state.oresPlaced[sIdx] = null;
+ renderOresView();
+ }
+ });
+ }
+ if (els.btnOresCheck) {
+ els.btnOresCheck.addEventListener('click', () => {
+ const sc = state.oresQueue[state.oresIndex];
+ if (!sc || !state.oresPlaced.every(Boolean)) return;
+ state.oresChecked = true;
+ const roles = ['O', 'R', 'E', 'S'];
+ const allRight = roles.every((r, i) => state.oresPlaced[i]?.role === r);
+ if (allRight) {
+ state.oresSolved += 1;
+ state.oresStreak += 1;
+ playToneSfx('hit');
+ } else {
+ state.oresStreak = 0;
+ playToneSfx('miss');
+ }
+ renderOresView();
+ });
+ }
+ if (els.btnOresNext) {
+ els.btnOresNext.addEventListener('click', () => {
+ if (state.oresQueue.length === 0) return;
+ state.oresIndex = (state.oresIndex + 1) % state.oresQueue.length;
+ loadCurrentOresScenario();
+ });
+ }
+ if (els.btnOresPlayFull) els.btnOresPlayFull.addEventListener('click', playFullOresStory);
 
  // Collapsible "+ Add / Import New Cards" Tool
  els.btnRenshuImportToggle.addEventListener('click', () => {
@@ -8201,6 +9976,9 @@ ${movements[0].content}`.trim();
  renderV4SettingsToggles();
  renderSensesView();
  renderKanaView();
+ renderVoiceDojoView();
+ rebuildManeQueue(true);
+ rebuildOresQueue();
  bindEvents();
  }
 
