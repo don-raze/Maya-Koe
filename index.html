@@ -7,7 +7,7 @@
  <!-- ======================================================================
  PWA FULLSCREEN MOBILE-WEB-APP META TAGS & STANDALONE MANIFEST
  ====================================================================== -->
- <title>[ 💎♾️Maya Koe 🤫🫦🖤💖 ] v4.6 — 7-Tab Sanctuary Studio</title>
+ <title>[ 💎♾️Maya Koe 🤫🫦🖤💖 ] v4.7 — 7-Tab Sanctuary Studio</title>
  <meta name="description" content="Sanctuary Studio — Mobile-first bilingual Mega-Scroll Voice Reader and 3-Register Tokyo Japanese Translator." />
  <meta name="application-name" content="Maya Koe Studio" />
  <meta name="mobile-web-app-capable" content="yes" />
@@ -31,7 +31,7 @@
  <link
  rel="manifest"
  id="pwa-manifest-link"
- href="data:application/manifest+json,%7B%22name%22%3A%22Maya%20Koe%20v4.6%20%E2%80%94%20Sanctuary%20Studio%22%2C%22short_name%22%3A%22Maya%20Koe%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22background_color%22%3A%22%2308090D%22%2C%22theme_color%22%3A%22%2308090D%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%2520viewBox%3D'0%25200%2520512%2520512'%253E%253Crect%2520width%3D'512'%2520height%3D'512'%2520rx%3D'112'%2520fill%3D'%252308090D'%2F%253E%253Crect%2520x%3D'24'%2520y%3D'24'%2520width%3D'464'%2520height%3D'464'%2520rx%3D'92'%2520fill%3D'none'%2520stroke%3D'%2523F3CF65'%2520stroke-width%3D'16'%2F%253E%253Cpath%2520d%3D'M256%2520104%2520L384%2520232%2520L256%2520408%2520L128%2520232%2520Z'%2520fill%3D'none'%2520stroke%3D'%2523F3CF65'%2520stroke-width%3D'20'%2520stroke-linejoin%3D'round'%2F%253E%253Ccircle%2520cx%3D'256'%2520cy%3D'232'%2520r%3D'36'%2520fill%3D'%2523F3CF65'%2F%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D"
+ href="data:application/manifest+json,%7B%22name%22%3A%22Maya%20Koe%20v4.7%20%E2%80%94%20Sanctuary%20Studio%22%2C%22short_name%22%3A%22Maya%20Koe%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22background_color%22%3A%22%2308090D%22%2C%22theme_color%22%3A%22%2308090D%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%2520viewBox%3D'0%25200%2520512%2520512'%253E%253Crect%2520width%3D'512'%2520height%3D'512'%2520rx%3D'112'%2520fill%3D'%252308090D'%2F%253E%253Crect%2520x%3D'24'%2520y%3D'24'%2520width%3D'464'%2520height%3D'464'%2520rx%3D'92'%2520fill%3D'none'%2520stroke%3D'%2523F3CF65'%2520stroke-width%3D'16'%2F%253E%253Cpath%2520d%3D'M256%2520104%2520L384%2520232%2520L256%2520408%2520L128%2520232%2520Z'%2520fill%3D'none'%2520stroke%3D'%2523F3CF65'%2520stroke-width%3D'20'%2520stroke-linejoin%3D'round'%2F%253E%253Ccircle%2520cx%3D'256'%2520cy%3D'232'%2520r%3D'36'%2520fill%3D'%2523F3CF65'%2F%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D"
  />
 
  <style>
@@ -728,6 +728,53 @@
  .lm-node-left .lm-dot { right: -6px; }
  .lm-node-right .lm-dot { left: -6px; }
  .lm-node.is-matched .lm-dot { background: #34D399; }
+
+ /* v4.7 Built-In S-Pen / Finger Kana Draw & Trace Canvas */
+ .kana-canvas-wrap {
+ position: relative;
+ width: 100%;
+ max-width: 340px;
+ aspect-ratio: 1 / 1;
+ margin: 0 auto;
+ border-radius: 20px;
+ border: 1.5px solid var(--result-inner-border);
+ background: var(--result-inner-bg);
+ overflow: hidden;
+ touch-action: none;
+ user-select: none;
+ -webkit-user-select: none;
+ }
+ .kana-canvas-grid {
+ position: absolute;
+ inset: 0;
+ pointer-events: none;
+ background-image:
+ linear-gradient(to right, transparent calc(50% - 0.5px), rgba(255,255,255,0.09) 50%, transparent calc(50% + 0.5px)),
+ linear-gradient(to bottom, transparent calc(50% - 0.5px), rgba(255,255,255,0.09) 50%, transparent calc(50% + 0.5px));
+ }
+ .kana-canvas-ghost {
+ position: absolute;
+ inset: 0;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ font-size: 190px;
+ font-weight: 600;
+ line-height: 1;
+ color: rgba(255, 255, 255, 0.13);
+ pointer-events: none;
+ user-select: none;
+ -webkit-user-select: none;
+ }
+ .kana-draw-canvas {
+ position: relative;
+ z-index: 2;
+ width: 100%;
+ height: 100%;
+ display: block;
+ cursor: crosshair;
+ touch-action: none;
+ }
 
  /* v4.0 On-Stage Quick Switcher Pills */
  .stage-quick-bar {
@@ -1799,7 +1846,7 @@
  </button>
 
  <div class="brand-text">
- <h1 class="brand-title">[ 💎♾️Maya Koe 🤫🫦🖤💖 ] <span class="accent">v4.6</span></h1>
+ <h1 class="brand-title">[ 💎♾️Maya Koe 🤫🫦🖤💖 ] <span class="accent">v4.7</span></h1>
  <div class="brand-sub">
  <span class="brand-studio">Sanctuary Studio</span>
  <span style="opacity:0.4">•</span>
@@ -2630,9 +2677,10 @@
  </div>
  </div>
 
- <div class="segmented-2">
- <button type="button" id="btn-kana-mode-chart" class="seg-btn active">Visual Chart Grid</button>
- <button type="button" id="btn-kana-mode-sprint" class="seg-btn">Timed Mini-Sprint</button>
+ <div class="segmented-3">
+ <button type="button" id="btn-kana-mode-chart" class="seg-btn active">Visual Chart</button>
+ <button type="button" id="btn-kana-mode-draw" class="seg-btn">✏️ Draw &amp; Trace</button>
+ <button type="button" id="btn-kana-mode-sprint" class="seg-btn">Mini-Sprint</button>
  </div>
 
  <button type="button" id="btn-kana-offline-toggle" class="toggle-row" role="switch" aria-checked="true">
@@ -2659,7 +2707,44 @@
  <div id="kana-chart-grid" class="kana-chart-grid"></div>
  </section>
 
- <!-- Sub-mode 2: Kana Timed Mini-Sprint -->
+ <!-- Sub-mode 2 (v4.7): S-Pen & Finger Kana Draw & Trace Canvas -->
+ <section id="kana-draw-panel" class="renshu-stage-card hidden">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+ <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+ <span id="kd-script-badge" class="pill-glow" style="padding:3px 10px;font-size:10.5px;">Hiragana</span>
+ <span id="kd-romaji-badge" class="card-inner accent" style="padding:3px 10px;border-radius:9999px;font-size:12px;font-weight:800;">a</span>
+ </div>
+ <span id="kd-counter" class="accent-muted tabular" style="font-size:11.5px;font-weight:700;">1 / 46</span>
+ </div>
+
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;">
+ <div class="renshu-pill-group">
+ <button type="button" id="btn-kd-guide" class="renshu-opt-pill active">Trace Guide: ON</button>
+ <button type="button" id="btn-kd-size" class="renshu-opt-pill">Pen: Medium</button>
+ </div>
+ <div class="renshu-pill-group">
+ <button type="button" id="btn-kd-undo" class="renshu-opt-pill">Undo</button>
+ <button type="button" id="btn-kd-clear" class="renshu-opt-pill">Clear</button>
+ </div>
+ </div>
+
+ <div class="kana-canvas-wrap">
+ <div class="kana-canvas-grid" aria-hidden="true"></div>
+ <div id="kd-ghost-char" class="kana-canvas-ghost" aria-hidden="true">あ</div>
+ <canvas id="kd-canvas" class="kana-draw-canvas"></canvas>
+ </div>
+
+ <p id="kd-hook-line" class="text-sec" style="margin:0;font-size:12px;text-align:center;line-height:1.45;"></p>
+
+ <div style="display:flex;align-items:center;gap:8px;">
+ <button type="button" id="btn-kd-hear" class="btn-secondary" style="min-height:44px;padding:8px 12px;font-size:12px;border-radius:14px;">🔊 Hear</button>
+ <button type="button" id="btn-kd-prev" class="btn-ghost" style="min-height:44px;padding:8px 11px;font-size:12px;border-radius:14px;">←</button>
+ <button type="button" id="btn-kd-rand" class="btn-ghost" style="min-height:44px;padding:8px 11px;font-size:12px;border-radius:14px;">🎲</button>
+ <button type="button" id="btn-kd-next" class="btn-primary" style="flex:1;min-height:44px;font-size:13px;border-radius:14px;">Next Kana →</button>
+ </div>
+ </section>
+
+ <!-- Sub-mode 3: Kana Timed Mini-Sprint -->
  <section id="kana-sprint-panel" class="renshu-stage-card hidden">
  <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
  <span id="kana-sprint-badge" class="pill-glow" style="padding:3px 10px;font-size:10.5px;">Kana Recognition</span>
@@ -2754,6 +2839,7 @@
  <span id="mane-echo-metrics" class="tabular accent-muted" style="font-size:11.5px;font-weight:700;"></span>
  </div>
  <p id="mane-echo-heard" style="margin:0;font-size:14px;font-weight:600;color:var(--text-primary);"></p>
+ <button type="button" id="btn-mane-homophone-ok" class="btn-ghost hidden" style="min-height:34px;padding:4px 10px;font-size:11px;align-self:flex-start;">✓ Homophone? Mark Correct</button>
  </div>
 
  <!-- DAS Diagnostic Error Banner (Exact Mic / Recorder / API Reason) -->
@@ -3210,7 +3296,7 @@
   },
   {
     "id": "v07",
-    "romaji": "Renshu",
+    "romaji": "Renshū",
     "japanese": "練習",
     "kana": "れんしゅう",
     "english": "Practice / training",
@@ -3287,7 +3373,7 @@
   },
   {
     "id": "v14",
-    "romaji": "Jiyu",
+    "romaji": "Jiyū",
     "japanese": "自由",
     "kana": "じゆう",
     "english": "Freedom / liberty",
@@ -3551,7 +3637,7 @@
   },
   {
     "id": "v38",
-    "romaji": "Kinou",
+    "romaji": "Kinō",
     "japanese": "昨日",
     "kana": "きのう",
     "english": "Yesterday",
@@ -3562,7 +3648,7 @@
   },
   {
     "id": "v39",
-    "romaji": "Kyou",
+    "romaji": "Kyō",
     "japanese": "今日",
     "kana": "きょう",
     "english": "Today",
@@ -3650,7 +3736,7 @@
   },
   {
     "id": "j04",
-    "romaji": "Hachiji juugofun ni ie wo demasu.",
+    "romaji": "Hachiji jūgofun ni ie o demasu.",
     "japanese": "八時十五分に家を出ます。",
     "kana": "はちじじゅうごふんにいえをでます。",
     "english": "I leave the house at 8:15.",
@@ -3661,7 +3747,7 @@
   },
   {
     "id": "j05",
-    "romaji": "Juuichiji goro ni nemasu.",
+    "romaji": "Jūichiji goro ni nemasu.",
     "japanese": "十一時ごろに寝ます。",
     "kana": "じゅういちじごろにねます。",
     "english": "I go to sleep around 11:00.",
@@ -3672,7 +3758,7 @@
   },
   {
     "id": "j06",
-    "romaji": "Watashi wa mainichi Nihongo wo benkyou shimasu.",
+    "romaji": "Watashi wa mainichi Nihongo o benkyō shimasu.",
     "japanese": "私は毎日日本語を勉強します。",
     "kana": "わたしはまいにちにほんごをべんきょうします。",
     "english": "I study Japanese every day.",
@@ -3683,7 +3769,7 @@
   },
   {
     "id": "j07",
-    "romaji": "Kyou wa ame ga futte imasu.",
+    "romaji": "Kyō wa ame ga futte imasu.",
     "japanese": "今日は雨が降っています。",
     "kana": "きょうはあめがふっています。",
     "english": "It is raining today.",
@@ -3694,7 +3780,7 @@
   },
   {
     "id": "j08",
-    "romaji": "Kafe de kōhī wo nomimasu.",
+    "romaji": "Kafe de kōhī o nomimasu.",
     "japanese": "カフェでコーヒーを飲みます。",
     "kana": "かふぇでこーひーをのみます。",
     "english": "I drink coffee at the café.",
@@ -3760,7 +3846,7 @@
   },
   {
     "id": "j14",
-    "romaji": "Ashita no asa, rokuji ni aimashou.",
+    "romaji": "Ashita no asa, rokuji ni aimashō.",
     "japanese": "明日の朝、六時に会いましょう。",
     "kana": "あしたのあさ、ろくじにあいましょう。",
     "english": "Let's meet tomorrow morning at 6:00.",
@@ -3782,7 +3868,7 @@
   },
   {
     "id": "j16",
-    "romaji": "Daijoubu, chanto mamoru yo.",
+    "romaji": "Daijōbu, chanto mamoru yo.",
     "japanese": "大丈夫、ちゃんと守るよ。",
     "kana": "だいじょうぶ、ちゃんとまもるよ。",
     "english": "It's okay, I'll protect you properly.",
@@ -3804,7 +3890,7 @@
   },
   {
     "id": "j18",
-    "romaji": "Mou ichido onegaishimasu.",
+    "romaji": "Mō ichido onegaishimasu.",
     "japanese": "もう一度お願いします。",
     "kana": "もういちどおねがいします。",
     "english": "One more time, please.",
@@ -3848,7 +3934,7 @@
   },
   {
     "id": "m02",
-    "romaji": "Daijoubu",
+    "romaji": "Daijōbu",
     "japanese": "大丈夫",
     "kana": "だいじょうぶ",
     "english": "It's okay / all good / no problem",
@@ -3892,7 +3978,7 @@
   },
   {
     "id": "m06",
-    "romaji": "Hontou ni",
+    "romaji": "Hontō ni",
     "japanese": "本当に",
     "kana": "ほんとうに",
     "english": "Really / truly",
@@ -3958,7 +4044,7 @@
   },
   {
     "id": "m12",
-    "romaji": "Arigatou",
+    "romaji": "Arigatō",
     "japanese": "ありがとう",
     "kana": "ありがとう",
     "english": "Thank you",
@@ -5330,6 +5416,10 @@ ${movements[0].content}`.trim();
  kanaSprintScoreRight: 0,
  kanaSprintScoreTotal: 0,
  kanaSprintStreak: 0,
+ kdIndex: 0,
+ kdShowGuide: true,
+ kdPenWidth: 7,
+ kdStrokes: [],
 
  // v4.5 Mode C: 5-Second Voice Quickfire Dojo state
  vqSize: '10',
@@ -5756,7 +5846,26 @@ ${movements[0].content}`.trim();
  lmColRight: $('lm-col-right'),
  lmCompleteBanner: $('lm-complete-banner'),
  btnLmReshuffle: $('btn-lm-reshuffle'),
- btnLmNext: $('btn-lm-next')
+ btnLmNext: $('btn-lm-next'),
+
+ // v4.7 Kana Draw Canvas & Homophone Override
+ btnKanaModeDraw: $('btn-kana-mode-draw'),
+ kanaDrawPanel: $('kana-draw-panel'),
+ kdScriptBadge: $('kd-script-badge'),
+ kdRomajiBadge: $('kd-romaji-badge'),
+ kdCounter: $('kd-counter'),
+ btnKdGuide: $('btn-kd-guide'),
+ btnKdSize: $('btn-kd-size'),
+ btnKdUndo: $('btn-kd-undo'),
+ btnKdClear: $('btn-kd-clear'),
+ kdGhostChar: $('kd-ghost-char'),
+ kdCanvas: $('kd-canvas'),
+ kdHookLine: $('kd-hook-line'),
+ btnKdHear: $('btn-kd-hear'),
+ btnKdPrev: $('btn-kd-prev'),
+ btnKdRand: $('btn-kd-rand'),
+ btnKdNext: $('btn-kd-next'),
+ btnManeHomophoneOk: $('btn-mane-homophone-ok')
  };
 
  // ======================================================================
@@ -8046,10 +8155,14 @@ ${movements[0].content}`.trim();
  });
 
  const isChart = state.kanaMode === 'chart';
+ const isDraw = state.kanaMode === 'draw';
+ const isSprint = state.kanaMode === 'sprint';
  els.btnKanaModeChart.classList.toggle('active', isChart);
- els.btnKanaModeSprint.classList.toggle('active', !isChart);
+ if (els.btnKanaModeDraw) els.btnKanaModeDraw.classList.toggle('active', isDraw);
+ els.btnKanaModeSprint.classList.toggle('active', isSprint);
  els.kanaChartPanel.classList.toggle('hidden', !isChart);
- els.kanaSprintPanel.classList.toggle('hidden', isChart);
+ if (els.kanaDrawPanel) els.kanaDrawPanel.classList.toggle('hidden', !isDraw);
+ els.kanaSprintPanel.classList.toggle('hidden', !isSprint);
 
  if (isChart) {
  const list = getFilteredKana();
@@ -8065,6 +8178,8 @@ ${movements[0].content}`.trim();
  <span class="kana-char">${escapeHtml(item.char)}</span>
  <span class="kana-romaji">${escapeHtml(item.r)}</span>
  </button>`).join('');
+ } else if (isDraw) {
+ renderKanaDrawView();
  } else {
  renderKanaSprintCard();
  }
@@ -8145,6 +8260,113 @@ ${movements[0].content}`.trim();
  }).join('');
  }
 
+
+
+ // ---------------- v4.7 KANA DRAW & TRACE S-PEN CANVAS ENGINE ----------------
+ let kdDrawing = false;
+ let kdCurrentStroke = null;
+
+ function getKdList() {
+ return getFilteredKana();
+ }
+
+ function resizeAndRedrawKdCanvas() {
+ const canvas = els.kdCanvas;
+ if (!canvas) return;
+ const rect = canvas.getBoundingClientRect();
+ if (rect.width === 0 || rect.height === 0) return;
+ const dpr = window.devicePixelRatio || 1;
+ const targetW = Math.round(rect.width * dpr);
+ const targetH = Math.round(rect.height * dpr);
+ if (canvas.width !== targetW || canvas.height !== targetH) {
+ canvas.width = targetW;
+ canvas.height = targetH;
+ }
+ const ctx = canvas.getContext('2d');
+ ctx.save();
+ ctx.scale(dpr, dpr);
+ ctx.clearRect(0, 0, rect.width, rect.height);
+ ctx.lineCap = 'round';
+ ctx.lineJoin = 'round';
+ const strokeColor = state.theme === 'neon_makai' ? '#FF2A85' : '#F3CF65';
+ const glowColor = state.theme === 'neon_makai' ? 'rgba(255,42,133,0.45)' : 'rgba(243,207,101,0.45)';
+ ctx.strokeStyle = strokeColor;
+ ctx.shadowColor = glowColor;
+ ctx.shadowBlur = 8;
+
+ for (const stroke of state.kdStrokes) {
+ if (!stroke.pts || stroke.pts.length === 0) continue;
+ ctx.lineWidth = stroke.width || state.kdPenWidth;
+ ctx.beginPath();
+ ctx.moveTo(stroke.pts[0].x * rect.width, stroke.pts[0].y * rect.height);
+ for (let i = 1; i < stroke.pts.length; i++) {
+ ctx.lineTo(stroke.pts[i].x * rect.width, stroke.pts[i].y * rect.height);
+ }
+ if (stroke.pts.length === 1) {
+ ctx.lineTo(stroke.pts[0].x * rect.width + 0.5, stroke.pts[0].y * rect.height + 0.5);
+ }
+ ctx.stroke();
+ }
+ ctx.restore();
+ }
+
+ function renderKanaDrawView() {
+ if (!els.kanaDrawPanel) return;
+ const list = getKdList();
+ if (list.length === 0) return;
+ if (state.kdIndex >= list.length || state.kdIndex < 0) state.kdIndex = 0;
+ const cur = list[state.kdIndex];
+
+ els.kdScriptBadge.textContent = cur.scriptLabel;
+ els.kdRomajiBadge.textContent = cur.r;
+ els.kdCounter.textContent = `${state.kdIndex + 1} / ${list.length}`;
+ els.kdGhostChar.textContent = cur.char;
+ els.kdGhostChar.classList.toggle('hidden', !state.kdShowGuide);
+ els.kdHookLine.textContent = state.kdShowGuide ? cur.hook : `Draw "${cur.r}" (${cur.scriptLabel}) from memory — toggle Trace Guide ON to check!`;
+ els.btnKdGuide.classList.toggle('active', state.kdShowGuide);
+ els.btnKdGuide.textContent = state.kdShowGuide ? 'Trace Guide: ON' : 'Trace Guide: OFF';
+ els.btnKdSize.textContent = state.kdPenWidth <= 5 ? 'Pen: Fine' : state.kdPenWidth <= 8 ? 'Pen: Medium' : 'Pen: Brush';
+
+ requestAnimationFrame(resizeAndRedrawKdCanvas);
+ }
+
+ function initKanaDrawCanvasEvents() {
+ const canvas = els.kdCanvas;
+ if (!canvas) return;
+
+ const getNormPt = (e) => {
+ const rect = canvas.getBoundingClientRect();
+ return {
+ x: Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width)),
+ y: Math.max(0, Math.min(1, (e.clientY - rect.top) / rect.height))
+ };
+ };
+
+ canvas.addEventListener('pointerdown', (e) => {
+ e.preventDefault();
+ try { canvas.setPointerCapture(e.pointerId); } catch (_) {}
+ kdDrawing = true;
+ const pressureBoost = e.pointerType === 'pen' && e.pressure > 0 ? Math.max(0.65, Math.min(1.45, e.pressure * 1.4)) : 1;
+ kdCurrentStroke = { width: state.kdPenWidth * pressureBoost, pts: [getNormPt(e)] };
+ state.kdStrokes.push(kdCurrentStroke);
+ resizeAndRedrawKdCanvas();
+ });
+
+ canvas.addEventListener('pointermove', (e) => {
+ if (!kdDrawing || !kdCurrentStroke) return;
+ e.preventDefault();
+ kdCurrentStroke.pts.push(getNormPt(e));
+ resizeAndRedrawKdCanvas();
+ });
+
+ const endStroke = () => {
+ kdDrawing = false;
+ kdCurrentStroke = null;
+ };
+ canvas.addEventListener('pointerup', endStroke);
+ canvas.addEventListener('pointercancel', endStroke);
+ canvas.addEventListener('pointerleave', endStroke);
+ }
 
  // ======================================================================
  // v4.5 AUDIO SFX + SMART JAPANESE VOICE MATCHING HELPERS
@@ -8263,24 +8485,78 @@ ${movements[0].content}`.trim();
  return Math.max(0, 1 - dp[m][n] / Math.max(m, n));
  }
 
+ // v4.7 Homophone-Proof Kanji -> Hiragana Reading Map (Fixes 子音/死因, 待つ/松, 恋/鯉, 肺/はい, etc.)
+ const KANJI_READING_MAP = [
+ ['お疲れ様','おつかれさま'],['お願いします','おねがいします'],['分かりました','わかりました'],['もう一度','もういちど'],
+ ['日本語','にほんご'],['大丈夫','だいじょうぶ'],['面白い','おもしろい'],['暖かい','あたたかい'],['温かい','あたたかい'],
+ ['優しい','やさしい'],['易しい','やさしい'],['嬉しい','うれしい'],['悔しい','くやしい'],['楽しい','たのしい'],
+ ['穏やか','おだやか'],['一昨日','おととい'],['明後日','あさって'],['一緒に','いっしょに'],['本当に','ほんとうに'],
+ ['晩ご飯','ばんごはん'],['朝ご飯','あさごはん'],['昼ご飯','ひるごはん'],['食べ物','たべもの'],['飲み物','のみもの'],
+ ['使いやすい','つかいやすい'],['続ける','つづける'],['続けて','つづけて'],['信じる','しんじる'],['食べる','たべる'],
+ ['忘れる','わすれる'],['覚える','おぼえる'],['見つける','みつける'],['開ける','あける'],['話す','はなす'],
+ ['聞く','きく'],['効く','きく'],['買う','かう'],['飼う','かう'],['守る','まもる'],['笑う','わらう'],
+ ['治る','なおる'],['直る','なおる'],['寝る','ねる'],['飲む','のむ'],['見る','みる'],['診る','みる'],
+ ['待つ','まつ'],['松','まつ'],['末','まつ'],['会う','あう'],['合う','あう'],['使う','つかう'],
+ ['子音','しいん'],['死因','しいん'],['私印','しいん'],['試飲','しいん'],
+ ['名刺','めいし'],['名詞','めいし'],['練習','れんしゅう'],['準備','じゅんび'],['家族','かぞく'],
+ ['自由','じゆう'],['未来','みらい'],['大事','だいじ'],['安心','あんしん'],['改善','かいぜん'],
+ ['本音','ほんね'],['本物','ほんもの'],['静か','しずか'],['約束','やくそく'],['綺麗','きれい'],
+ ['眠い','ねむい'],['昨日','きのう'],['今日','きょう'],['明日','あした'],['時間','じかん'],
+ ['毎日','まいにち'],['友達','ともだち'],['渋谷','しぶや'],['電車','でんしゃ'],['手紙','てがみ'],
+ ['温度','おんど'],['部屋','へや'],['空想','くうそう'],['独学','どくがく'],['確か','たしか'],
+ ['中国','ちゅうごく'],['日本','にほん'],['映画','えいが'],['音楽','おんがく'],['写真','しゃしん'],
+ ['動画','どうが'],['道具','どうぐ'],['値段','ねだん'],['高い','たかい'],['安い','やすい'],
+ ['早い','はやい'],['速い','はやい'],['熱い','あつい'],['暑い','あつい'],['厚い','あつい'],
+ ['晴れ','はれ'],['天気','てんき'],['夜食','やしょく'],['足首','あしくび'],['手首','てくび'],
+ ['お腹','おなか'],['背中','せなか'],['ふくらはぎ','ふくらはぎ'],['匂い','におい'],['香り','かおり'],
+ ['美味しい','おいしい'],['美味い','うまい'],['好き','すき'],['勉強','べんきょう'],['働く','はたらく'],
+ ['起きる','おきる'],['座る','すわる'],['降りる','おりる'],['降る','ふる'],['出る','でる'],
+ ['十一時','じゅういちじ'],['八時','はちじ'],['七時','しちじ'],['九時','くじ'],['六時','ろくじ'],
+ ['五時','ごじ'],['十五分','じゅうごふん'],['何時','なんじ'],['四つ','よっつ'],['三つ','みっつ'],
+ ['二つ','ふたつ'],['一つ','ひとつ'],['冬','ふゆ'],['夏','なつ'],['春','はる'],['秋','あき'],
+ ['雨','あめ'],['飴','あめ'],['雪','ゆき'],['風','かぜ'],['空','そら'],['光','ひかり'],
+ ['傷','きず'],['鍵','かぎ'],['首','くび'],['畳','たたみ'],['布団','ふとん'],['心','こころ'],
+ ['今','いま'],['私','わたし'],['僕','ぼく'],['俺','おれ'],['家','いえ'],['内','うち'],
+ ['駅','えき'],['本','ほん'],['車','くるま'],['水','みず'],['茶','ちゃ'],['飯','はん'],
+ ['恋','こい'],['鯉','こい'],['濃い','こい'],['肺','はい'],['腰','こし'],['顎','あご'],
+ ['頭','あたま'],['目','め'],['耳','みみ'],['鼻','はな'],['花','はな'],['口','くち'],
+ ['肩','かた'],['腕','うで'],['手','て'],['足','あし'],['膝','ひざ'],['胸','むね'],
+ ['尻','しり'],['指','ゆび'],['味','あじ'],['紙','かみ'],['髪','かみ'],['神','かみ'],
+ ['橋','はし'],['箸','はし'],['猫','ねこ'],['犬','いぬ'],['鳥','とり'],['魚','さかな'],
+ ['時','じ'],['分','ふん'],['半','はん'],['夜','よる'],['朝','あさ'],['昼','ひる']
+ ];
+
+ function toPhoneticHiragana(str) {
+ let out = String(str || '');
+ for (let i = 0; i < KANJI_READING_MAP.length; i++) {
+ const [k, r] = KANJI_READING_MAP[i];
+ if (out.includes(k)) out = out.split(k).join(r);
+ }
+ return cleanJpForMatch(out);
+ }
+
  function evaluateSpokenMatch(transcript, card) {
  const heardClean = cleanJpForMatch(transcript);
+ const heardPhonetic = toPhoneticHiragana(transcript);
  if (!heardClean) return { matched: false, score: 0 };
 
- // Support slash-separated variants like "開ける / 開けました"
- const jpParts = String(card.japanese || '').split(/[/／・]/).map((s) => cleanJpForMatch(s)).filter(Boolean);
+ // Support slash-separated variants like "開ける / 開けました" + homophone phonetic matching
+ const jpParts = String(card.japanese || '').split(/[/／・]/).flatMap((s) => [cleanJpForMatch(s), toPhoneticHiragana(s)]).filter(Boolean);
  const kanaParts = String(card.kana || '').split(/[/／・]/).map((s) => cleanJpForMatch(s)).filter(Boolean);
  const romajiParts = String(card.romaji || '').split(/[/／・]/).map((s) => cleanJpForMatch(romajiToHiragana(s))).filter(Boolean);
  const targets = Array.from(new Set([...jpParts, ...kanaParts, ...romajiParts])).filter(Boolean);
+ const heardVariants = Array.from(new Set([heardClean, heardPhonetic])).filter(Boolean);
 
  let best = 0;
+ for (const h of heardVariants) {
  for (const t of targets) {
  if (!t) continue;
- if (heardClean === t || heardClean.includes(t) || (heardClean.length >= 2 && t.includes(heardClean) && heardClean.length >= t.length * 0.72)) {
+ if (h === t || h.includes(t) || (h.length >= 2 && t.includes(h) && h.length >= t.length * 0.72)) {
  return { matched: true, score: 100 };
  }
- const sim = levenshteinSim(heardClean, t);
+ const sim = levenshteinSim(h, t);
  if (sim > best) best = sim;
+ }
  }
  const pct = Math.round(best * 100);
  return { matched: pct >= 68, score: pct };
@@ -8452,7 +8728,7 @@ ${movements[0].content}`.trim();
  rec.lang = 'ja-JP';
  rec.interimResults = true;
  rec.continuous = false;
- rec.maxAlternatives = 3;
+ rec.maxAlternatives = 5;
 
  rec.onresult = (event) => {
  if (state.vqStatus !== 'listening') return;
@@ -8633,6 +8909,7 @@ ${movements[0].content}`.trim();
  els.maneEchoStatus.textContent = 'Playing native Japanese...';
  els.maneEchoMetrics.textContent = '';
  els.maneEchoHeard.textContent = '—';
+ if (els.btnManeHomophoneOk) els.btnManeHomophoneOk.classList.add('hidden');
 
  await playManeReference(card);
 
@@ -8647,7 +8924,7 @@ ${movements[0].content}`.trim();
  rec.lang = 'ja-JP';
  rec.interimResults = true;
  rec.continuous = false;
- rec.maxAlternatives = 3;
+ rec.maxAlternatives = 5;
 
  let bestTranscript = '';
  let bestEval = { matched: false, score: 0 };
@@ -8678,6 +8955,7 @@ ${movements[0].content}`.trim();
  els.maneEchoStatus.style.color = bestEval.matched ? '#34D399' : '#FBBF24';
  els.maneEchoMetrics.textContent = `${bestEval.score}% Match • ${elapsedSec}s`;
  els.manePhasePill.textContent = bestEval.matched ? 'Echo Nailed!' : 'Shadow Again';
+ if (els.btnManeHomophoneOk) els.btnManeHomophoneOk.classList.toggle('hidden', bestEval.matched);
  playToneSfx(bestEval.matched ? 'hit' : 'miss');
  renderManeView();
  } else {
@@ -9476,6 +9754,8 @@ Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brie
  if (scBtn) {
  state.kanaScript = scBtn.getAttribute('data-kana-script');
  state.kanaSprintStarted = false;
+ state.kdIndex = 0;
+ state.kdStrokes = [];
  renderKanaView();
  return;
  }
@@ -9483,6 +9763,8 @@ Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brie
  if (grpBtn) {
  state.kanaGroup = grpBtn.getAttribute('data-kana-group');
  state.kanaSprintStarted = false;
+ state.kdIndex = 0;
+ state.kdStrokes = [];
  renderKanaView();
  return;
  }
@@ -9525,6 +9807,85 @@ Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brie
  renderKanaView();
  });
  }
+ if (els.btnKanaModeDraw) {
+ els.btnKanaModeDraw.addEventListener('click', () => {
+ state.kanaMode = 'draw';
+ renderKanaView();
+ });
+ }
+ if (els.btnKdGuide) {
+ els.btnKdGuide.addEventListener('click', () => {
+ state.kdShowGuide = !state.kdShowGuide;
+ renderKanaDrawView();
+ });
+ }
+ if (els.btnKdSize) {
+ els.btnKdSize.addEventListener('click', () => {
+ state.kdPenWidth = state.kdPenWidth <= 5 ? 7 : state.kdPenWidth <= 8 ? 11 : 4;
+ renderKanaDrawView();
+ });
+ }
+ if (els.btnKdUndo) {
+ els.btnKdUndo.addEventListener('click', () => {
+ state.kdStrokes.pop();
+ resizeAndRedrawKdCanvas();
+ });
+ }
+ if (els.btnKdClear) {
+ els.btnKdClear.addEventListener('click', () => {
+ state.kdStrokes = [];
+ resizeAndRedrawKdCanvas();
+ });
+ }
+ if (els.btnKdHear) {
+ els.btnKdHear.addEventListener('click', () => {
+ const list = getKdList();
+ const cur = list[state.kdIndex];
+ if (cur) playKanaSound(cur.char);
+ });
+ }
+ if (els.btnKdPrev) {
+ els.btnKdPrev.addEventListener('click', () => {
+ const list = getKdList();
+ if (!list.length) return;
+ state.kdIndex = (state.kdIndex - 1 + list.length) % list.length;
+ state.kdStrokes = [];
+ renderKanaDrawView();
+ });
+ }
+ if (els.btnKdRand) {
+ els.btnKdRand.addEventListener('click', () => {
+ const list = getKdList();
+ if (!list.length) return;
+ state.kdIndex = Math.floor(Math.random() * list.length);
+ state.kdStrokes = [];
+ renderKanaDrawView();
+ });
+ }
+ if (els.btnKdNext) {
+ els.btnKdNext.addEventListener('click', () => {
+ const list = getKdList();
+ if (!list.length) return;
+ state.kdIndex = (state.kdIndex + 1) % list.length;
+ state.kdStrokes = [];
+ renderKanaDrawView();
+ });
+ }
+ if (els.btnManeHomophoneOk) {
+ els.btnManeHomophoneOk.addEventListener('click', () => {
+ state.maneAccSum += 100;
+ state.maneEchoCount = Math.max(1, state.maneEchoCount);
+ els.maneEchoStatus.textContent = '✓ Marked Correct (Homophone Match!)';
+ els.maneEchoStatus.style.color = '#34D399';
+ els.manePhasePill.textContent = 'Echo Nailed!';
+ els.btnManeHomophoneOk.classList.add('hidden');
+ playToneSfx('hit');
+ renderManeView();
+ });
+ }
+ window.addEventListener('resize', () => {
+ if (state.activeTab === 'kana' && state.kanaMode === 'draw') resizeAndRedrawKdCanvas();
+ });
  if (els.btnKanaPlaySel) {
  els.btnKanaPlaySel.addEventListener('click', () => {
  if (state.kanaSelectedItem) playKanaSound(state.kanaSelectedItem.char);
@@ -10426,6 +10787,7 @@ Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brie
  rebuildManeQueue(true);
  rebuildOresQueue();
  bindEvents();
+ initKanaDrawCanvasEvents();
  }
 
  if (document.readyState === 'loading') {
