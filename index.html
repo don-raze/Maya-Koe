@@ -7,7 +7,7 @@
  <!-- ======================================================================
  PWA FULLSCREEN MOBILE-WEB-APP META TAGS & STANDALONE MANIFEST
  ====================================================================== -->
- <title>[ 💎♾️Maya Koe 🤫🫦🖤💖 ] v4.7 — 7-Tab Sanctuary Studio</title>
+ <title>[ 💎♾️Maya Koe 🤫🫦🖤💖 ] v4.8 — 7-Tab Sanctuary Studio</title>
  <meta name="description" content="Sanctuary Studio — Mobile-first bilingual Mega-Scroll Voice Reader and 3-Register Tokyo Japanese Translator." />
  <meta name="application-name" content="Maya Koe Studio" />
  <meta name="mobile-web-app-capable" content="yes" />
@@ -31,7 +31,7 @@
  <link
  rel="manifest"
  id="pwa-manifest-link"
- href="data:application/manifest+json,%7B%22name%22%3A%22Maya%20Koe%20v4.7%20%E2%80%94%20Sanctuary%20Studio%22%2C%22short_name%22%3A%22Maya%20Koe%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22background_color%22%3A%22%2308090D%22%2C%22theme_color%22%3A%22%2308090D%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%2520viewBox%3D'0%25200%2520512%2520512'%253E%253Crect%2520width%3D'512'%2520height%3D'512'%2520rx%3D'112'%2520fill%3D'%252308090D'%2F%253E%253Crect%2520x%3D'24'%2520y%3D'24'%2520width%3D'464'%2520height%3D'464'%2520rx%3D'92'%2520fill%3D'none'%2520stroke%3D'%2523F3CF65'%2520stroke-width%3D'16'%2F%253E%253Cpath%2520d%3D'M256%2520104%2520L384%2520232%2520L256%2520408%2520L128%2520232%2520Z'%2520fill%3D'none'%2520stroke%3D'%2523F3CF65'%2520stroke-width%3D'20'%2520stroke-linejoin%3D'round'%2F%253E%253Ccircle%2520cx%3D'256'%2520cy%3D'232'%2520r%3D'36'%2520fill%3D'%2523F3CF65'%2F%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D"
+ href="data:application/manifest+json,%7B%22name%22%3A%22Maya%20Koe%20v4.8%20%E2%80%94%20Sanctuary%20Studio%22%2C%22short_name%22%3A%22Maya%20Koe%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22background_color%22%3A%22%2308090D%22%2C%22theme_color%22%3A%22%2308090D%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%2520viewBox%3D'0%25200%2520512%2520512'%253E%253Crect%2520width%3D'512'%2520height%3D'512'%2520rx%3D'112'%2520fill%3D'%252308090D'%2F%253E%253Crect%2520x%3D'24'%2520y%3D'24'%2520width%3D'464'%2520height%3D'464'%2520rx%3D'92'%2520fill%3D'none'%2520stroke%3D'%2523F3CF65'%2520stroke-width%3D'16'%2F%253E%253Cpath%2520d%3D'M256%2520104%2520L384%2520232%2520L256%2520408%2520L128%2520232%2520Z'%2520fill%3D'none'%2520stroke%3D'%2523F3CF65'%2520stroke-width%3D'20'%2520stroke-linejoin%3D'round'%2F%253E%253Ccircle%2520cx%3D'256'%2520cy%3D'232'%2520r%3D'36'%2520fill%3D'%2523F3CF65'%2F%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D"
  />
 
  <style>
@@ -774,6 +774,164 @@
  display: block;
  cursor: crosshair;
  touch-action: none;
+ }
+
+ /* v4.8 4-Mode Renshu Switcher */
+ .segmented-4 {
+ display: grid;
+ grid-template-columns: repeat(2, 1fr);
+ gap: 4px;
+ padding: 4px;
+ border-radius: 16px;
+ background: var(--card-inner-bg);
+ border: 1px solid var(--card-inner-border);
+ }
+ @media (min-width: 500px) {
+ .segmented-4 { grid-template-columns: repeat(4, 1fr); }
+ }
+ .segmented-4 .seg-btn {
+ min-height: 40px;
+ padding: 6px 5px;
+ font-size: 11px;
+ gap: 4px;
+ }
+
+ /* v4.8 Glue Dojo Blank Pill & Cheat-Sheet */
+ .glue-blank {
+ display: inline-block;
+ min-width: 58px;
+ padding: 1px 10px;
+ margin: 0 3px;
+ border-radius: 10px;
+ border: 1.5px dashed var(--accent);
+ background: rgba(243, 207, 101, 0.14);
+ color: var(--accent);
+ font-weight: 800;
+ }
+ .glue-blank.is-solved {
+ border-style: solid;
+ border-color: #34D399;
+ background: rgba(16, 185, 129, 0.22);
+ color: #34D399;
+ }
+ .glue-sheet-grid {
+ display: grid;
+ grid-template-columns: 1fr;
+ gap: 6px;
+ max-height: 260px;
+ overflow-y: auto;
+ padding-right: 2px;
+ }
+ @media (min-width: 500px) {
+ .glue-sheet-grid { grid-template-columns: 1fr 1fr; }
+ }
+ .glue-sheet-row {
+ padding: 7px 10px;
+ border-radius: 11px;
+ background: rgba(255,255,255,0.035);
+ border: 1px solid var(--card-inner-border);
+ font-size: 11.5px;
+ line-height: 1.4;
+ }
+
+ /* v4.8 Kana Multi-Box Writing Line & Stroke-Order Overlay */
+ .kana-stroke-svg {
+ position: absolute;
+ inset: 0;
+ width: 100%;
+ height: 100%;
+ pointer-events: none;
+ z-index: 1;
+ }
+ .kd-line-grid {
+ display: grid;
+ grid-template-columns: repeat(2, 1fr);
+ gap: 10px;
+ width: 100%;
+ }
+ .kd-mini-wrap {
+ position: relative;
+ width: 100%;
+ aspect-ratio: 1 / 1;
+ border-radius: 16px;
+ border: 1.5px solid var(--result-inner-border);
+ background: var(--result-inner-bg);
+ overflow: hidden;
+ touch-action: none;
+ user-select: none;
+ -webkit-user-select: none;
+ }
+ .kd-mini-ghost {
+ position: absolute;
+ inset: 0;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ font-size: 88px;
+ font-weight: 600;
+ line-height: 1;
+ color: rgba(255, 255, 255, 0.12);
+ pointer-events: none;
+ user-select: none;
+ }
+ .kd-mini-num {
+ position: absolute;
+ top: 6px;
+ left: 8px;
+ font-size: 10px;
+ font-weight: 700;
+ color: var(--accent-muted);
+ opacity: 0.7;
+ pointer-events: none;
+ z-index: 3;
+ }
+
+ /* v4.8 Tab 7 Mode C: Memory Flip-Card Pair Game */
+ .mf-grid {
+ display: grid;
+ grid-template-columns: repeat(3, 1fr);
+ gap: 8px;
+ }
+ .mf-grid.is-16 {
+ grid-template-columns: repeat(4, 1fr);
+ gap: 6px;
+ }
+ .mf-tile {
+ min-height: 82px;
+ padding: 7px 6px;
+ border-radius: 14px;
+ border: 1.5px solid var(--card-inner-border);
+ background: var(--card-inner-bg);
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ justify-content: center;
+ text-align: center;
+ gap: 3px;
+ transition: all 0.18s ease;
+ word-break: break-word;
+ }
+ .mf-tile:hover:not(:disabled) {
+ border-color: var(--tab-active-border);
+ background: var(--btn-ghost-hover);
+ }
+ .mf-tile.is-face-down {
+ background: linear-gradient(145deg, rgba(255,255,255,0.05), rgba(255,255,255,0.015));
+ border-color: var(--card-border);
+ }
+ .mf-tile.is-flipped {
+ border-color: var(--accent);
+ background: var(--tab-active-bg);
+ box-shadow: 0 0 14px var(--ring-glow);
+ }
+ .mf-tile.is-matched {
+ border-color: #34D399 !important;
+ background: rgba(16, 185, 129, 0.18) !important;
+ color: #ECFDF5 !important;
+ }
+ .mf-tile.is-wrong {
+ border-color: #FB7185 !important;
+ background: rgba(244, 63, 94, 0.22) !important;
  }
 
  /* v4.0 On-Stage Quick Switcher Pills */
@@ -1846,7 +2004,7 @@
  </button>
 
  <div class="brand-text">
- <h1 class="brand-title">[ 💎♾️Maya Koe 🤫🫦🖤💖 ] <span class="accent">v4.7</span></h1>
+ <h1 class="brand-title">[ 💎♾️Maya Koe 🤫🫦🖤💖 ] <span class="accent">v4.8</span></h1>
  <div class="brand-sub">
  <span class="brand-studio">Sanctuary Studio</span>
  <span style="opacity:0.4">•</span>
@@ -2263,19 +2421,19 @@
  </button>
  </div>
 
- <!-- Mode A vs Mode B vs Mode C (v4.5 5s Voice Dojo) Switcher -->
- <div class="segmented-3" role="tablist" aria-label="Renshu Drill Mode">
+ <!-- Mode A vs Mode B vs Mode C vs Mode D (v4.8 Glue Dojo) Switcher -->
+ <div class="segmented-4" role="tablist" aria-label="Renshu Drill Mode">
  <button type="button" id="btn-renshu-mode-a" class="seg-btn active" role="tab" aria-selected="true">
- <svg class="icon-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 8h10"/><path d="M7 12h6"/></svg>
  <span>Flashcards</span>
  </button>
  <button type="button" id="btn-renshu-mode-b" class="seg-btn" role="tab" aria-selected="false">
- <svg class="icon-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
  <span>Freestyle</span>
  </button>
  <button type="button" id="btn-renshu-mode-c" class="seg-btn" role="tab" aria-selected="false">
- <svg class="icon-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
- <span>5s Voice Dojo</span>
+ <span>5s Voice</span>
+ </button>
+ <button type="button" id="btn-renshu-mode-d" class="seg-btn" role="tab" aria-selected="false">
+ <span>🧩 Glue Dojo</span>
  </button>
  </div>
 
@@ -2597,6 +2755,65 @@
  </div>
  </div>
  </section>
+
+ <!-- 5. MODE D (v4.8): GLUE DOJO — ALL JOSHI + ALL CONNECTORS & 5W1H FILL-IN-THE-BLANK -->
+ <section id="renshu-mode-d-panel" class="stack-16 hidden">
+ <div class="card stack-12">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+ <div>
+ <h3 class="section-kicker" style="font-size:11px;">🧩 Glue Dojo • Joshi &amp; Connectors Fill-in-the-Blank</h3>
+ <p class="sub-caption">Pick the missing Joshi particle, connector, pointer, or 5W1H word</p>
+ </div>
+ <span id="gd-score-pill" class="pill-glow tabular" style="padding:4px 10px;font-size:11px;">0 / 0 • Streak 0</span>
+ </div>
+
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+ <div id="gd-filter-pills" class="renshu-pill-group">
+ <button type="button" class="renshu-opt-pill active" data-gd-cat="all">All Glue (36)</button>
+ <button type="button" class="renshu-opt-pill" data-gd-cat="joshi">Joshi Particles</button>
+ <button type="button" class="renshu-opt-pill" data-gd-cat="connector">Connectors &amp; 5W1H</button>
+ </div>
+ <button type="button" id="btn-gd-sheet-toggle" class="btn-secondary" style="min-height:34px;padding:4px 11px;font-size:11px;">📖 Cheat-Sheet</button>
+ </div>
+
+ <!-- Collapsible Full Joshi & Connectors Master Cheat-Sheet -->
+ <div id="gd-cheat-sheet" class="card-inner hidden" style="padding:12px;display:flex;flex-direction:column;gap:8px;">
+ <div style="display:flex;align-items:center;justify-content:space-between;">
+ <span class="accent" style="font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:0.06em;">Master Joshi, Connectors &amp; 5W1H Reference</span>
+ <button type="button" id="btn-gd-sheet-close" class="btn-ghost" style="min-height:26px;padding:2px 8px;font-size:11px;">Hide</button>
+ </div>
+ <div id="gd-sheet-grid" class="glue-sheet-grid"></div>
+ </div>
+ </div>
+
+ <div class="renshu-stage-card">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+ <span id="gd-tag-badge" class="pill-glow" style="padding:3px 10px;font-size:10.5px;">Connector</span>
+ <span id="gd-counter" class="accent-muted tabular" style="font-size:11.5px;font-weight:700;">1 / 36</span>
+ </div>
+
+ <div class="renshu-prompt-box" style="min-height:134px;">
+ <span id="gd-en-prompt" class="accent-muted" style="font-size:13px;font-weight:700;line-height:1.45;"></span>
+ <p id="gd-romaji-sentence" class="renshu-prompt-main" style="font-size:20px;margin-top:4px;"></p>
+ <p id="gd-jp-sentence" class="text-sec" style="margin:2px 0 0;font-size:13.5px;"></p>
+ </div>
+
+ <div id="gd-choices-grid" class="renshu-choice-grid"></div>
+
+ <div id="gd-feedback-box" class="result-inner hidden" style="display:flex;flex-direction:column;gap:6px;">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+ <span id="gd-verdict" style="font-size:12.5px;font-weight:800;"></span>
+ <button type="button" id="btn-gd-hear" class="btn-secondary" style="min-height:34px;padding:4px 10px;font-size:11.5px;">🔊 Hear Full Line</button>
+ </div>
+ <p id="gd-explain" class="text-sec" style="margin:0;font-size:12px;line-height:1.55;"></p>
+ </div>
+
+ <div style="display:flex;align-items:center;gap:8px;">
+ <button type="button" id="btn-gd-shuffle" class="btn-ghost" style="min-height:46px;padding:8px 14px;font-size:12.5px;border-radius:14px;">Shuffle</button>
+ <button type="button" id="btn-gd-next" class="btn-primary" style="flex:1;min-height:46px;font-size:13.5px;border-radius:14px;">Next Sentence →</button>
+ </div>
+ </div>
+ </section>
  </div>
 
  <!-- ====================================================================
@@ -2719,8 +2936,10 @@
 
  <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;">
  <div class="renshu-pill-group">
- <button type="button" id="btn-kd-guide" class="renshu-opt-pill active">Trace Guide: ON</button>
- <button type="button" id="btn-kd-size" class="renshu-opt-pill">Pen: Medium</button>
+ <button type="button" id="btn-kd-layout" class="renshu-opt-pill">Box: Single</button>
+ <button type="button" id="btn-kd-guide" class="renshu-opt-pill active">Ghost: ON</button>
+ <button type="button" id="btn-kd-strokes" class="renshu-opt-pill active">Strokes: ON</button>
+ <button type="button" id="btn-kd-size" class="renshu-opt-pill">Pen: Med</button>
  </div>
  <div class="renshu-pill-group">
  <button type="button" id="btn-kd-undo" class="renshu-opt-pill">Undo</button>
@@ -2728,10 +2947,18 @@
  </div>
  </div>
 
- <div class="kana-canvas-wrap">
+ <div id="kd-single-wrap" class="kana-canvas-wrap">
  <div class="kana-canvas-grid" aria-hidden="true"></div>
  <div id="kd-ghost-char" class="kana-canvas-ghost" aria-hidden="true">あ</div>
+ <svg id="kd-stroke-svg" class="kana-stroke-svg" viewBox="0 0 100 100" aria-hidden="true"></svg>
  <canvas id="kd-canvas" class="kana-draw-canvas"></canvas>
+ </div>
+
+ <div id="kd-line-grid" class="kd-line-grid hidden">
+ <div class="kd-mini-wrap"><span class="kd-mini-num">1</span><div class="kana-canvas-grid"></div><div class="kd-mini-ghost" data-kd-mini-ghost="0">あ</div><canvas class="kana-draw-canvas" data-kd-mini="0"></canvas></div>
+ <div class="kd-mini-wrap"><span class="kd-mini-num">2</span><div class="kana-canvas-grid"></div><div class="kd-mini-ghost" data-kd-mini-ghost="1">あ</div><canvas class="kana-draw-canvas" data-kd-mini="1"></canvas></div>
+ <div class="kd-mini-wrap"><span class="kd-mini-num">3</span><div class="kana-canvas-grid"></div><div class="kd-mini-ghost" data-kd-mini-ghost="2">あ</div><canvas class="kana-draw-canvas" data-kd-mini="2"></canvas></div>
+ <div class="kd-mini-wrap"><span class="kd-mini-num">4</span><div class="kana-canvas-grid"></div><div class="kd-mini-ghost" data-kd-mini-ghost="3">あ</div><canvas class="kana-draw-canvas" data-kd-mini="3"></canvas></div>
  </div>
 
  <p id="kd-hook-line" class="text-sec" style="margin:0;font-size:12px;text-align:center;line-height:1.45;"></p>
@@ -2878,13 +3105,16 @@
  <span id="ores-score-pill" class="pill-glow tabular" style="padding:5px 12px;font-size:11.5px;">Solved 0 • Streak 0</span>
  </div>
 
- <!-- v4.6 Mode Switch: Line-Match Pairs vs O.R.E.S. Stories -->
- <div class="segmented-2" role="tablist" aria-label="Tab 7 Game Mode">
+ <!-- v4.8 Mode Switch: Line-Match vs Memory Flip-Cards vs O.R.E.S. Stories -->
+ <div class="segmented-3" role="tablist" aria-label="Tab 7 Game Mode">
  <button type="button" id="btn-tab7-mode-match" class="seg-btn active" role="tab" aria-selected="true">
- <span>⚡ Line-Match Pairs</span>
+ <span>⚡ Line-Match</span>
+ </button>
+ <button type="button" id="btn-tab7-mode-flip" class="seg-btn" role="tab" aria-selected="false">
+ <span>🃏 Flip-Cards</span>
  </button>
  <button type="button" id="btn-tab7-mode-ores" class="seg-btn" role="tab" aria-selected="false">
- <span>📖 O.R.E.S. Stories</span>
+ <span>📖 O.R.E.S.</span>
  </button>
  </div>
 
@@ -2948,6 +3178,39 @@
  <div style="display:flex;align-items:center;gap:8px;">
  <button type="button" id="btn-lm-reshuffle" class="btn-ghost" style="min-height:46px;padding:8px 14px;font-size:12.5px;border-radius:14px;">Shuffle</button>
  <button type="button" id="btn-lm-next" class="btn-primary" style="flex:1;min-height:46px;font-size:13.5px;border-radius:14px;">Next 4 Pairs →</button>
+ </div>
+ </section>
+
+ <!-- v4.8 MODE C: MEMORY FLIP-CARD PAIRS GAME -->
+ <section id="mf-stage-card" class="renshu-stage-card hidden">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+ <div id="mf-pool-pills" class="renshu-pill-group">
+ <button type="button" class="renshu-opt-pill active" data-mf-pool="all">All Cards</button>
+ <button type="button" class="renshu-opt-pill" data-mf-pool="active">Active</button>
+ <button type="button" class="renshu-opt-pill" data-mf-pool="joshi">Joshi</button>
+ <button type="button" class="renshu-opt-pill" data-mf-pool="custom">Custom</button>
+ </div>
+ <div class="renshu-pill-group">
+ <button type="button" id="btn-mf-size" class="renshu-opt-pill active">6 Pairs</button>
+ <button type="button" id="btn-mf-romaji" class="renshu-opt-pill active">Romaji: ON</button>
+ </div>
+ </div>
+
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+ <span id="mf-status-pill" class="pill-glow" style="padding:3px 10px;font-size:10.5px;">Flip 2 matching EN ↔ JP tiles!</span>
+ <span id="mf-stats" class="accent-muted tabular" style="font-size:11.5px;font-weight:700;">0 / 6 • Flips 0</span>
+ </div>
+
+ <div id="mf-grid" class="mf-grid"></div>
+
+ <div id="mf-win-banner" class="result-inner hidden" style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:11px 13px;">
+ <span id="mf-win-text" style="font-size:13px;font-weight:800;color:#34D399;">🏆 Board Cleared!</span>
+ <span class="text-sec" style="font-size:11.5px;">Tap New Board for fresh pairs!</span>
+ </div>
+
+ <div style="display:flex;align-items:center;gap:8px;">
+ <button type="button" id="btn-mf-peek" class="btn-ghost" style="min-height:46px;padding:8px 13px;font-size:12px;border-radius:14px;">👀 2s Peek</button>
+ <button type="button" id="btn-mf-new" class="btn-primary" style="flex:1;min-height:46px;font-size:13.5px;border-radius:14px;">New Flip Board →</button>
  </div>
  </section>
 
@@ -4522,6 +4785,136 @@ Tap any passage right here in the Live Story Stage to jump directly to its chunk
  }
  ];
 
+
+ const GLUE_CHEAT_SHEET = [
+ { g: 'wa (は)', role: 'Joshi', meaning: 'Topic marker — "As for [X]..." (Watashi wa...)' },
+ { g: 'ga (が)', role: 'Joshi', meaning: 'Subject / spotlight / likes (Nihongo ga suki, Ame ga furu)' },
+ { g: 'o (を)', role: 'Joshi', meaning: 'Direct object being acted on (Mizu o nomu, Kuruma o unten suru)' },
+ { g: 'ni (に)', role: 'Joshi', meaning: 'Exact clock time, destination, or target (Hachi-ji ni, Tōkyō ni)' },
+ { g: 'de (で)', role: 'Joshi', meaning: 'Location of action OR tool/transport (Kafe de, Densha de, Nihongo de)' },
+ { g: 'e (へ)', role: 'Joshi', meaning: 'Direction toward a place (Shibuya e ikimasu)' },
+ { g: 'to (と)', role: 'Joshi', meaning: '"And" between nouns / "with" a person (Maya to issho ni)' },
+ { g: 'mo (も)', role: 'Joshi', meaning: 'Short "also / too" (Watashi mo!) — vs. long Mō (already/now)' },
+ { g: 'no (の)', role: 'Joshi', meaning: 'Possession / noun glue (Watashi no kuruma, Nihon no ongaku)' },
+ { g: 'kara / made (から・まで)', role: 'Joshi', meaning: '"From [A] until [B]" (Ku-ji kara go-ji made)' },
+ { g: 'yori (より)', role: 'Joshi', meaning: '"Rather than / compared to" (Kōhī yori ocha no hō ga suki)' },
+ { g: 'ka / ne / yo (か・ね・よ)', role: 'Joshi', meaning: 'Sentence enders: ka (?) • ne (isn’t it?) • yo (emphasis!)' },
+ { g: 'kara (から)', role: 'Connector', meaning: 'Mid-sentence "because / so" (Nemui kara, neru!)' },
+ { g: 'dakara (だから)', role: 'Connector', meaning: 'Sentence-starter "So / Therefore..." (Da car-a!)' },
+ { g: 'kedo (けど)', role: 'Connector', meaning: 'Mid-sentence "but / although" (Muzukashii kedo, tanoshii!)' },
+ { g: 'demo (でも)', role: 'Connector', meaning: 'Sentence-starter "But / However..."' },
+ { g: 'soshite (そして)', role: 'Connector', meaning: 'Sentence-starter "And then / Also..."' },
+ { g: 'tokidoki (時々)', role: 'Connector', meaning: 'Frequency adverb: "Sometimes" (never takes no!)' },
+ { g: 'kore / sore / are / dore', role: 'Pointer', meaning: 'Standalone: this / that / that over there / which?' },
+ { g: 'kono / sono / ano / dono', role: 'Pointer', meaning: 'Before a NOUN: this X / that X / that X over there / which X?' },
+ { g: 'nani / dare / doko', role: '5W1H', meaning: 'What / Who / Where' },
+ { g: 'itsu / dōshite / dō', role: '5W1H', meaning: 'When / Why / How' }
+ ];
+
+ const GLUE_DOJO_DECK = [
+ // 18 Joshi Particle Drills
+ { id: 'g01', cat: 'joshi', tag: 'Joshi • Topic', en: 'As for me, I am Ramone.', before: 'Ore', after: 'Ramone desu.', jp: '俺 [ ___ ] ラモーンです。', ans: 'wa', opts: ['wa', 'o', 'de', 'kara'], why: 'wa (は) marks the topic of the sentence ("As for me...").', fullJp: '俺はラモーンです。' },
+ { id: 'g02', cat: 'joshi', tag: 'Joshi • Object', en: 'Please check the notebook!', before: 'Nōto', after: 'kakunin shite kudasai!', jp: 'ノート [ ___ ] 確認してください！', ans: 'o', opts: ['o', 'ni', 'de', 'ga'], why: 'o (を) marks the direct object receiving the verb (checking the notebook).', fullJp: 'ノートを確認してください！' },
+ { id: 'g03', cat: 'joshi', tag: 'Joshi • Action Place', en: 'I drink coffee at the café.', before: 'Kafe', after: 'kōhī o nomimasu.', jp: 'カフェ [ ___ ] コーヒーを飲みます。', ans: 'de', opts: ['de', 'ni', 'o', 'e'], why: 'de (で) marks WHERE an action happens (drinking at the café).', fullJp: 'カフェでコーヒーを飲みます。' },
+ { id: 'g04', cat: 'joshi', tag: 'Joshi • Clock Time', en: 'I take Sertraline at 2:00 PM.', before: 'Gogo ni-ji', after: 'kusuri o nomimasu.', jp: '午後二時 [ ___ ] 薬を飲みます。', ans: 'ni', opts: ['ni', 'de', 'wa', 'o'], why: 'ni (に) pins an exact clock time (at 2:00 PM).', fullJp: '午後二時に薬を飲みます。' },
+ { id: 'g05', cat: 'joshi', tag: 'Joshi • Subject / Like', en: 'I love Japanese music!', before: 'Nihon no ongaku', after: 'daisuki desu!', jp: '日本の音楽 [ ___ ] 大好きです！', ans: 'ga', opts: ['ga', 'o', 'de', 'ni'], why: 'suki / daisuki ALWAYS pair with ga (が), never o!', fullJp: '日本の音楽が大好きです！' },
+ { id: 'g06', cat: 'joshi', tag: 'Joshi • Transport', en: 'I go to Tokyo by train.', before: 'Densha', after: 'Tōkyō ni ikimasu.', jp: '電車 [ ___ ] 東京に行きます。', ans: 'de', opts: ['de', 'ni', 'to', 'o'], why: 'de (で) marks the vehicle, tool, or language medium ("by train").', fullJp: '電車で東京に行きます。' },
+ { id: 'g07', cat: 'joshi', tag: 'Joshi • Companion', en: 'Let’s eat together with Maya!', before: 'Maya', after: 'issho ni tabemashō!', jp: 'マヤ [ ___ ] 一緒に食べましょう！', ans: 'to', opts: ['to', 'de', 'o', 'mo'], why: 'to (と) means "with [person]" or "and" between nouns.', fullJp: 'マヤと一緒に食べましょう！' },
+ { id: 'g08', cat: 'joshi', tag: 'Joshi • Also', en: 'I want to go too!', before: 'Watashi', after: 'ikitai desu!', jp: '私 [ ___ ] 行きたいです！', ans: 'mo', opts: ['mo', 'mō', 'o', 'de'], why: 'Short mo (も) replaces wa to mean "also / too"!', fullJp: '私も行きたいです！' },
+ { id: 'g09', cat: 'joshi', tag: 'Joshi • Possession', en: 'That is my car.', before: 'Are wa ore', after: 'kuruma da yo.', jp: 'あれは俺 [ ___ ] 車だよ。', ans: 'no', opts: ['no', 'ni', 'ga', 'to'], why: 'no (の) glues nouns together to show possession ("my car").', fullJp: 'あれは俺の車だよ。' },
+ { id: 'g10', cat: 'joshi', tag: 'Joshi • From', en: 'I work from 9:00 to 5:00.', before: 'Ku-ji', after: 'go-ji made hatarakimasu.', jp: '九時 [ ___ ] 五時まで働きます。', ans: 'kara', opts: ['kara', 'made', 'ni', 'yori'], why: 'kara (から) marks the starting point ("from 9:00").', fullJp: '九時から五時まで働きます。' },
+ { id: 'g11', cat: 'joshi', tag: 'Joshi • Until', en: 'I stayed until 10:00.', before: 'Jū-ji', after: 'imashita.', jp: '十時 [ ___ ] いました。', ans: 'made', opts: ['made', 'kara', 'de', 'e'], why: 'made (まで) marks the endpoint ("until 10:00").', fullJp: '十時までいました。' },
+ { id: 'g12', cat: 'joshi', tag: 'Joshi • Comparison', en: 'Rather than coffee, I prefer water.', before: 'Kōhī', after: 'mizu no hō ga suki desu.', jp: 'コーヒー [ ___ ] 水の方が好きです。', ans: 'yori', opts: ['yori', 'kara', 'to', 'de'], why: 'yori (より) means "rather than / compared to"!', fullJp: 'コーヒーより水の方が好きです。' },
+ { id: 'g13', cat: 'joshi', tag: 'Joshi • Question', en: 'What time is it right now?', before: 'Ima nan-ji desu', after: '?', jp: '今、何時です [ ___ ] ？', ans: 'ka', opts: ['ka', 'yo', 'ne', 'wa'], why: 'ka (か) turns any polite sentence into a clean question mark.', fullJp: '今、何時ですか？' },
+ { id: 'g14', cat: 'joshi', tag: 'Joshi • Agreement', en: 'Tonight is peaceful, isn’t it?', before: 'Kon’ya wa odayaka da', after: '.', jp: '今夜は穏やかだ [ ___ ] 。', ans: 'ne', opts: ['ne', 'ka', 'o', 'de'], why: 'Sentence-ending ne (ね) invites warm shared agreement ("isn’t it?").', fullJp: '今夜は穏やかだね。' },
+ { id: 'g15', cat: 'joshi', tag: 'Joshi • Emphasis', en: 'It’s okay, I’ll protect you!', before: 'Daijōbu, mamoru', after: '!', jp: '大丈夫、守る [ ___ ] ！', ans: 'yo', opts: ['yo', 'ka', 'o', 'ni'], why: 'Sentence-ending yo (よ) adds warm assurance or emphasis.', fullJp: '大丈夫、守るよ！' },
+ { id: 'g16', cat: 'joshi', tag: 'Joshi • Natural Sight', en: 'I can see the sky!', before: 'Sora', after: 'mieru!', jp: '空 [ ___ ] 見える！', ans: 'ga', opts: ['ga', 'o', 'de', 'to'], why: 'Mieru (natural sight) & kikoeru (hearing) ALWAYS take ga (が)!', fullJp: '空が見える！' },
+ { id: 'g17', cat: 'joshi', tag: 'Joshi • Destination', en: 'Let’s go home now!', before: 'Mō uchi', after: 'kaerō!', jp: 'もう家 [ ___ ] 帰ろう！', ans: 'ni', opts: ['ni', 'de', 'o', 'ga'], why: 'ni (に) or e (へ) marks the destination you return/go to.', fullJp: 'もう家に帰ろう！' },
+ { id: 'g18', cat: 'joshi', tag: 'Joshi • Language Medium', en: 'What is this in Japanese?', before: 'Kore wa Nihongo', after: 'nan desu ka?', jp: 'これは日本語 [ ___ ] 何ですか？', ans: 'de', opts: ['de', 'ni', 'o', 'wa'], why: 'de (で) marks the tool or language used ("in Japanese").', fullJp: 'これは日本語で何ですか？' },
+
+ // 18 Connector, Pointer & 5W1H Drills
+ { id: 'c01', cat: 'connector', tag: 'Connector • So/Because', en: 'I’m tired, so let’s go home!', before: 'Tsukareta', after: ', uchi ni kaerō!', jp: '疲れた [ ___ ] 、家に帰ろう！', ans: 'kara', opts: ['kara', 'kedo', 'soshite', 'doko'], why: 'Mid-sentence "because / so" gluing reason -> action is kara (から)!', fullJp: '疲れたから、家に帰ろう！' },
+ { id: 'c02', cat: 'connector', tag: 'Connector • Therefore', en: 'It’s fun. Therefore, I will keep going!', before: 'Tanoshii.', after: 'tsuzukeru yo!', jp: '楽しい。 [ ___ ] 続けるよ！', ans: 'Dakara', opts: ['Dakara', 'Demo', 'Kedo', 'Mō'], why: 'Dakara (だから — "Da car-a!") starts a new sentence as "Therefore / So"!', fullJp: '楽しい。だから続けるよ！' },
+ { id: 'c03', cat: 'connector', tag: 'Connector • Mid-But', en: 'It’s difficult, but it’s fun!', before: 'Muzukashii', after: ', tanoshii yo!', jp: '難しい [ ___ ] 、楽しいよ！', ans: 'kedo', opts: ['kedo', 'kara', 'dakara', 'soshite'], why: 'kedo (けど — "Kay, though...") connects two contrasting halves mid-sentence!', fullJp: '難しいけど、楽しいよ！' },
+ { id: 'c04', cat: 'connector', tag: 'Connector • Start-But', en: 'I lost my voice. But it was fun!', before: 'Koe ga kareta.', after: 'tanoshikatta!', jp: '声が枯れた。 [ ___ ] 楽しかった！', ans: 'Demo', opts: ['Demo', 'Dakara', 'Soshite', 'Kara'], why: 'Demo (でも) cleanly starts a brand-new sentence with "But / However"!', fullJp: '声が枯れた。でも楽しかった！' },
+ { id: 'c05', cat: 'connector', tag: 'Connector • And Then', en: 'I went to the shop. And then I bought water.', before: 'Mise ni itta.', after: 'mizu o katta.', jp: '店に行った。 [ ___ ] 水を買った。', ans: 'Soshite', opts: ['Soshite', 'Demo', 'Dakara', 'Kedo'], why: 'Soshite (そして) chains sentences sequentially ("And / And then...").', fullJp: '店に行った。そして水を買った。' },
+ { id: 'c06', cat: 'connector', tag: 'Connector • Sometimes', en: 'Sometimes speaking Japanese is hard.', before: '', after: 'Nihongo o hanasu no wa muzukashii.', jp: '[ ___ ] 日本語を話すのは難しい。', ans: 'Tokidoki', opts: ['Tokidoki', 'Dakara', 'Itsu', 'Mō'], why: 'Tokidoki (時々) = "sometimes" — adverbs drop straight in with zero "no"!', fullJp: '時々日本語を話すのは難しい。' },
+ { id: 'c07', cat: 'connector', tag: 'Pointer • Before Noun', en: 'This food is delicious!', before: '', after: 'tabemono wa oishii!', jp: '[ ___ ] 食べ物は美味しい！', ans: 'Kono', opts: ['Kono', 'Kore', 'Sore', 'Dore'], why: 'Kono (この) MUST go right before a noun (Kono tabemono), never Kore!', fullJp: 'この食べ物は美味しい！' },
+ { id: 'c08', cat: 'connector', tag: 'Pointer • Standalone', en: 'What is this?', before: '', after: 'wa nan desu ka?', jp: '[ ___ ] は何ですか？', ans: 'Kore', opts: ['Kore', 'Kono', 'Sono', 'Ano'], why: 'Kore (これ) stands ALONE without a noun right after it ("This is...").', fullJp: 'これは何ですか？' },
+ { id: 'c09', cat: 'connector', tag: 'Pointer • Near You', en: 'That story is super funny!', before: '', after: 'hanashi wa meccha omoshiroi!', jp: '[ ___ ] 話はめっちゃ面白い！', ans: 'Sono', opts: ['Sono', 'Sore', 'Kore', 'Doko'], why: 'Sono (その) goes before a noun referring to something you just mentioned!', fullJp: 'その話はめっちゃ面白い！' },
+ { id: 'c10', cat: 'connector', tag: 'Pointer • Over There', en: 'That movie over there was great.', before: '', after: 'eiga wa yokatta yo.', jp: '[ ___ ] 映画は良かったよ。', ans: 'Ano', opts: ['Ano', 'Are', 'Kore', 'Dore'], why: 'Ano (あの) goes before a noun ("that [movie] over there / we both know").', fullJp: 'あの映画は良かったよ。' },
+ { id: 'c11', cat: 'connector', tag: '5W1H • Where', en: 'Where is the station?', before: 'Eki wa', after: 'ni arimasu ka?', jp: '駅は [ ___ ] にありますか？', ans: 'doko', opts: ['doko', 'dare', 'itsu', 'nani'], why: 'doko (どこ) = "where" (part of Ko-So-A-Do: koko/soko/asoko/doko!).', fullJp: '駅はどこにありますか？' },
+ { id: 'c12', cat: 'connector', tag: '5W1H • When', en: 'When are you going to Japan?', before: '', after: 'Nihon ni ikimasu ka?', jp: '[ ___ ] 日本に行きますか？', ans: 'Itsu', opts: ['Itsu', 'Doko', 'Dare', 'Dō'], why: 'Itsu (いつ) = "when"!', fullJp: 'いつ日本に行きますか？' },
+ { id: 'c13', cat: 'connector', tag: '5W1H • Why', en: 'Why are you learning Japanese?', before: '', after: 'Nihongo o benkyō shite imasu ka?', jp: '[ ___ ] 日本語を勉強していますか？', ans: 'Dōshite', opts: ['Dōshite', 'Doko', 'Dare', 'Itsu'], why: 'Dōshite (どうして) = natural everyday "why?"!', fullJp: 'どうして日本語を勉強していますか？' },
+ { id: 'c14', cat: 'connector', tag: '5W1H • Who', en: 'Who is that person?', before: 'Ano hito wa', after: 'desu ka?', jp: 'あの人は [ ___ ] ですか？', ans: 'dare', opts: ['dare', 'nani', 'doko', 'itsu'], why: 'dare (誰) = "who?"!', fullJp: 'あの人は誰ですか？' },
+ { id: 'c15', cat: 'connector', tag: '5W1H • What', en: 'What shall we eat tonight?', before: 'Kon’ya', after: 'taberu?', jp: '今夜 [ ___ ] 食べる？', ans: 'nani', opts: ['nani', 'dare', 'itsu', 'dō'], why: 'nani (何) = "what?"!', fullJp: '今夜何食べる？' },
+ { id: 'c16', cat: 'connector', tag: '5W1H • How', en: 'How is this ramen?', before: 'Kono rāmen wa', after: 'desu ka?', jp: 'このラーメンは [ ___ ] ですか？', ans: 'dō', opts: ['dō', 'doko', 'dare', 'itsu'], why: 'dō (どう) = "how?" (also in Dō shita no? = What’s wrong?).', fullJp: 'このラーメンはどうですか？' },
+ { id: 'c17', cat: 'connector', tag: 'Connector • Already/Now', en: 'I’m already ready!', before: 'Junbi wa', after: 'dekiteru yo.', jp: '準備は [ ___ ] できてるよ。', ans: 'mō', opts: ['mō', 'mo', 'mada', 'mata'], why: 'Long mō (もう) = "already / now" (vs. short mo = also, mata = again)!', fullJp: '準備はもうできてるよ。' },
+ { id: 'c18', cat: 'connector', tag: 'Connector • Again', en: 'See you again tomorrow!', before: '', after: 'ashita ne!', jp: '[ ___ ] 明日ね！', ans: 'Mata', opts: ['Mata', 'Mō', 'Demo', 'Dakara'], why: 'Mata (また) = "again" (Mata ashita! / Mata koe ga karechatta!).', fullJp: 'また明日ね！' }
+ ];
+
+ // v4.8 Stroke-Order Numbered Start Dots & Directional Arrows for Popular Hiragana/Katakana
+ const KANA_STROKE_GUIDES = {
+ 'あ': [[25,28,75,28],[48,15,44,78],[65,42,35,72]],
+ 'い': [[30,26,34,74],[68,30,74,64]],
+ 'う': [[42,18,58,24],[34,42,66,76]],
+ 'え': [[40,18,58,24],[28,40,74,76]],
+ 'お': [[24,30,62,30],[44,16,44,78],[72,26,82,36]],
+ 'か': [[24,38,62,72],[44,18,34,76],[74,28,84,48]],
+ 'き': [[26,30,72,26],[28,46,74,42],[44,16,58,56],[32,68,68,78]],
+ 'く': [[58,18,32,50],[32,50,62,82]],
+ 'け': [[26,22,28,78],[46,36,78,34],[64,20,58,78]],
+ 'こ': [[30,28,70,32],[28,68,74,72]],
+ 'さ': [[24,34,74,30],[44,16,60,54],[30,68,68,78]],
+ 'し': [[38,20,38,76],[38,76,72,62]],
+ 'す': [[22,30,78,28],[54,16,48,80]],
+ 'せ': [[20,44,80,40],[62,22,60,54],[34,24,70,74]],
+ 'そ': [[32,22,64,22],[24,48,74,78]],
+ 'た': [[22,32,54,30],[38,16,28,78],[54,48,76,46],[54,70,78,74]],
+ 'ち': [[24,32,74,28],[44,16,38,54],[38,54,68,78]],
+ 'つ': [[24,40,74,36],[74,36,44,76]],
+ 'て': [[22,30,76,26],[62,28,60,78]],
+ 'と': [[42,18,50,48],[70,36,36,74]],
+ 'な': [[22,32,50,30],[36,16,26,64],[64,34,76,44],[58,48,60,78]],
+ 'に': [[28,22,28,78],[48,34,76,34],[48,68,76,70]],
+ 'ぬ': [[30,26,48,72],[58,20,34,76]],
+ 'ね': [[34,18,34,82],[20,36,76,76]],
+ 'の': [[54,28,28,68],[28,68,74,72]],
+ 'は': [[26,22,26,78],[46,34,78,34],[64,18,62,78]],
+ 'ひ': [[24,34,42,76],[42,76,76,42]],
+ 'ふ': [[44,18,56,26],[46,42,54,76],[24,52,28,68],[74,50,82,66]],
+ 'へ': [[18,56,42,36],[42,36,82,68]],
+ 'ほ': [[24,22,24,78],[44,28,76,28],[44,46,76,46],[62,28,60,78]],
+ 'ま': [[26,30,74,28],[28,48,72,46],[52,16,52,78]],
+ 'み': [[30,26,56,24],[56,24,32,72],[72,42,60,78]],
+ 'む': [[24,32,54,30],[40,16,66,78],[72,26,82,38]],
+ 'め': [[30,26,46,72],[60,20,34,76]],
+ 'も': [[46,16,58,80],[26,34,68,34],[26,54,68,54]],
+ 'や': [[22,42,76,36],[54,20,62,32],[36,24,52,80]],
+ 'ゆ': [[28,24,28,76],[30,42,74,48],[56,22,52,82]],
+ 'よ': [[52,32,76,32],[50,18,50,78]],
+ 'ら': [[40,18,58,26],[34,36,68,76]],
+ 'り': [[34,22,36,64],[64,20,56,80]],
+ 'る': [[30,24,62,24],[62,24,30,54],[30,54,68,78]],
+ 'れ': [[34,18,34,82],[20,38,78,76]],
+ 'ろ': [[30,24,62,24],[62,24,30,54],[30,54,66,78]],
+ 'わ': [[34,18,34,82],[20,38,76,74]],
+ 'を': [[24,30,70,28],[44,18,34,54],[66,46,36,78]],
+ 'ん': [[52,18,24,78],[48,54,78,74]],
+ 'ア': [[22,28,78,28],[50,42,36,80]],
+ 'イ': [[64,20,26,54],[52,44,52,82]],
+ 'ウ': [[50,16,50,30],[26,32,26,52],[26,32,76,32],[76,32,44,82]],
+ 'エ': [[26,28,74,28],[50,28,50,74],[20,74,80,74]],
+ 'オ': [[22,36,78,36],[58,18,58,82],[58,36,24,74]],
+ 'カ': [[24,36,76,36],[50,18,30,80]],
+ 'キ': [[24,36,74,30],[22,58,78,52],[46,18,56,82]],
+ 'ク': [[44,18,26,48],[44,28,74,28],[74,28,36,82]],
+ 'コ': [[26,28,74,28],[74,28,74,74],[26,74,74,74]],
+ 'シ': [[26,28,40,36],[20,48,34,56],[30,78,78,36]],
+ 'ツ': [[26,24,34,42],[46,20,52,38],[76,26,42,80]],
+ 'ン': [[26,28,42,40],[26,76,78,36]]
+ };
+
  // Inline SVG snippets
  const ICONS = {
  camera: '<svg class="icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>',
@@ -5472,7 +5865,34 @@ ${movements[0].content}`.trim();
  oresPlaced: [null, null, null, null],
  oresChecked: false,
  oresSolved: 0,
- oresStreak: 0
+ oresStreak: 0,
+
+ // v4.8 Glue Dojo (Tab 3 Mode D)
+ gdFilter: 'all',
+ gdQueue: [],
+ gdIndex: 0,
+ gdAnswered: false,
+ gdSelected: null,
+ gdScoreRight: 0,
+ gdScoreTotal: 0,
+ gdStreak: 0,
+ gdSheetOpen: false,
+
+ // v4.8 Kana Draw Writing Line & Stroke Guides
+ kdLayout: 'single', // 'single' | 'line'
+ kdShowStrokes: true,
+ kdMiniStrokes: [[], [], [], []],
+
+ // v4.8 Tab 7 Mode C: Memory Flip-Cards
+ mfPool: 'all',
+ mfPairCount: 6, // 6 or 8
+ mfShowRomaji: true,
+ mfTiles: [],
+ mfFlippedIdxs: [],
+ mfMatchedIds: [],
+ mfLocked: false,
+ mfFlips: 0,
+ mfWrongIdxs: []
  };
 
  // Persistent audio players for rock-solid Android Chrome continuity
@@ -5865,7 +6285,50 @@ ${movements[0].content}`.trim();
  btnKdPrev: $('btn-kd-prev'),
  btnKdRand: $('btn-kd-rand'),
  btnKdNext: $('btn-kd-next'),
- btnManeHomophoneOk: $('btn-mane-homophone-ok')
+ btnManeHomophoneOk: $('btn-mane-homophone-ok'),
+
+ // v4.8 Glue Dojo
+ btnRenshuModeD: $('btn-renshu-mode-d'),
+ renshuModeDPanel: $('renshu-mode-d-panel'),
+ gdScorePill: $('gd-score-pill'),
+ gdFilterPills: $('gd-filter-pills'),
+ btnGdSheetToggle: $('btn-gd-sheet-toggle'),
+ gdCheatSheet: $('gd-cheat-sheet'),
+ btnGdSheetClose: $('btn-gd-sheet-close'),
+ gdSheetGrid: $('gd-sheet-grid'),
+ gdTagBadge: $('gd-tag-badge'),
+ gdCounter: $('gd-counter'),
+ gdEnPrompt: $('gd-en-prompt'),
+ gdRomajiSentence: $('gd-romaji-sentence'),
+ gdJpSentence: $('gd-jp-sentence'),
+ gdChoicesGrid: $('gd-choices-grid'),
+ gdFeedbackBox: $('gd-feedback-box'),
+ gdVerdict: $('gd-verdict'),
+ btnGdHear: $('btn-gd-hear'),
+ gdExplain: $('gd-explain'),
+ btnGdShuffle: $('btn-gd-shuffle'),
+ btnGdNext: $('btn-gd-next'),
+
+ // v4.8 Kana Writing Line & Stroke Guides
+ btnKdLayout: $('btn-kd-layout'),
+ btnKdStrokes: $('btn-kd-strokes'),
+ kdSingleWrap: $('kd-single-wrap'),
+ kdStrokeSvg: $('kd-stroke-svg'),
+ kdLineGrid: $('kd-line-grid'),
+
+ // v4.8 Tab 7 Mode C: Memory Flip-Cards
+ btnTab7ModeFlip: $('btn-tab7-mode-flip'),
+ mfStageCard: $('mf-stage-card'),
+ mfPoolPills: $('mf-pool-pills'),
+ btnMfSize: $('btn-mf-size'),
+ btnMfRomaji: $('btn-mf-romaji'),
+ mfStatusPill: $('mf-status-pill'),
+ mfStats: $('mf-stats'),
+ mfGrid: $('mf-grid'),
+ mfWinBanner: $('mf-win-banner'),
+ mfWinText: $('mf-win-text'),
+ btnMfPeek: $('btn-mf-peek'),
+ btnMfNew: $('btn-mf-new')
  };
 
  // ======================================================================
@@ -5952,8 +6415,10 @@ ${movements[0].content}`.trim();
  renderFlashcardView();
  } else if (state.renshuMode === 'freestyle') {
  renderFreestyleView();
- } else {
+ } else if (state.renshuMode === 'voicedojo') {
  renderVoiceDojoView();
+ } else {
+ renderGlueDojoView();
  }
  }
  if (!isMane) stopManeActiveCapture();
@@ -7284,6 +7749,7 @@ ${movements[0].content}`.trim();
  const isModeA = state.renshuMode === 'flashcards';
  const isModeB = state.renshuMode === 'freestyle';
  const isModeC = state.renshuMode === 'voicedojo';
+ const isModeD = state.renshuMode === 'gluedojo';
  els.btnRenshuModeA.classList.toggle('active', isModeA);
  els.btnRenshuModeA.setAttribute('aria-selected', String(isModeA));
  els.btnRenshuModeB.classList.toggle('active', isModeB);
@@ -7292,9 +7758,14 @@ ${movements[0].content}`.trim();
  els.btnRenshuModeC.classList.toggle('active', isModeC);
  els.btnRenshuModeC.setAttribute('aria-selected', String(isModeC));
  }
+ if (els.btnRenshuModeD) {
+ els.btnRenshuModeD.classList.toggle('active', isModeD);
+ els.btnRenshuModeD.setAttribute('aria-selected', String(isModeD));
+ }
  els.renshuModeAPanel.classList.toggle('hidden', !isModeA);
  els.renshuModeBPanel.classList.toggle('hidden', !isModeB);
  if (els.renshuModeCPanel) els.renshuModeCPanel.classList.toggle('hidden', !isModeC);
+ if (els.renshuModeDPanel) els.renshuModeDPanel.classList.toggle('hidden', !isModeD);
  }
 
  function clearFcTimer() {
@@ -8310,24 +8781,137 @@ ${movements[0].content}`.trim();
  ctx.restore();
  }
 
+ function renderKdStrokeSvg(char) {
+ if (!els.kdStrokeSvg) return;
+ if (!state.kdShowStrokes || !state.kdShowGuide) {
+ els.kdStrokeSvg.innerHTML = '';
+ return;
+ }
+ const strokes = KANA_STROKE_GUIDES[char];
+ if (!strokes || strokes.length === 0) {
+ els.kdStrokeSvg.innerHTML = '<text x="50" y="93" text-anchor="middle" fill="rgba(243,207,101,0.55)" font-size="4.8" font-weight="700">Tip: Top → Bottom, Left → Right</text>';
+ return;
+ }
+ const accentCol = state.theme === 'neon_makai' ? '#FF2A85' : '#F3CF65';
+ const parts = [
+ `<defs><marker id="kdArr" markerWidth="6" markerHeight="6" refX="4.5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="${accentCol}" /></marker></defs>`
+ ];
+ strokes.forEach((st, idx) => {
+ const [x1, y1, x2, y2] = st;
+ parts.push(`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${accentCol}" stroke-opacity="0.65" stroke-width="1.35" stroke-dasharray="2.4 1.8" marker-end="url(#kdArr)" />`);
+ parts.push(`<circle cx="${x1}" cy="${y1}" r="4.2" fill="${accentCol}" />`);
+ parts.push(`<text x="${x1}" y="${y1 + 1.6}" text-anchor="middle" fill="#08090D" font-size="4.8" font-weight="900">${idx + 1}</text>`);
+ });
+ els.kdStrokeSvg.innerHTML = parts.join('');
+ }
+
+ function redrawAllKdMiniCanvases() {
+ if (!els.kdLineGrid) return;
+ const strokeColor = state.theme === 'neon_makai' ? '#FF2A85' : '#F3CF65';
+ els.kdLineGrid.querySelectorAll('canvas[data-kd-mini]').forEach((canvas) => {
+ const idx = parseInt(canvas.getAttribute('data-kd-mini'), 10);
+ const rect = canvas.getBoundingClientRect();
+ if (rect.width === 0 || rect.height === 0) return;
+ const dpr = window.devicePixelRatio || 1;
+ const tw = Math.round(rect.width * dpr);
+ const th = Math.round(rect.height * dpr);
+ if (canvas.width !== tw || canvas.height !== th) {
+ canvas.width = tw;
+ canvas.height = th;
+ }
+ const ctx = canvas.getContext('2d');
+ ctx.save();
+ ctx.scale(dpr, dpr);
+ ctx.clearRect(0, 0, rect.width, rect.height);
+ ctx.lineCap = 'round';
+ ctx.lineJoin = 'round';
+ ctx.strokeStyle = strokeColor;
+ const list = state.kdMiniStrokes[idx] || [];
+ for (const st of list) {
+ if (!st.pts || !st.pts.length) continue;
+ ctx.lineWidth = Math.max(2.5, (st.width || state.kdPenWidth) * 0.65);
+ ctx.beginPath();
+ ctx.moveTo(st.pts[0].x * rect.width, st.pts[0].y * rect.height);
+ for (let i = 1; i < st.pts.length; i++) {
+ ctx.lineTo(st.pts[i].x * rect.width, st.pts[i].y * rect.height);
+ }
+ if (st.pts.length === 1) ctx.lineTo(st.pts[0].x * rect.width + 0.5, st.pts[0].y * rect.height + 0.5);
+ ctx.stroke();
+ }
+ ctx.restore();
+ });
+ }
+
+ function initKdMiniCanvasEvents() {
+ if (!els.kdLineGrid) return;
+ els.kdLineGrid.querySelectorAll('canvas[data-kd-mini]').forEach((canvas) => {
+ const idx = parseInt(canvas.getAttribute('data-kd-mini'), 10);
+ let active = false;
+ let curSt = null;
+ const getPt = (e) => {
+ const r = canvas.getBoundingClientRect();
+ return { x: Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)), y: Math.max(0, Math.min(1, (e.clientY - r.top) / r.height)) };
+ };
+ canvas.addEventListener('pointerdown', (e) => {
+ e.preventDefault();
+ try { canvas.setPointerCapture(e.pointerId); } catch (_) {}
+ active = true;
+ curSt = { width: state.kdPenWidth, pts: [getPt(e)] };
+ state.kdMiniStrokes[idx].push(curSt);
+ redrawAllKdMiniCanvases();
+ });
+ canvas.addEventListener('pointermove', (e) => {
+ if (!active || !curSt) return;
+ e.preventDefault();
+ curSt.pts.push(getPt(e));
+ redrawAllKdMiniCanvases();
+ });
+ const end = () => { active = false; curSt = null; };
+ canvas.addEventListener('pointerup', end);
+ canvas.addEventListener('pointercancel', end);
+ canvas.addEventListener('pointerleave', end);
+ });
+ }
+
  function renderKanaDrawView() {
  if (!els.kanaDrawPanel) return;
  const list = getKdList();
  if (list.length === 0) return;
  if (state.kdIndex >= list.length || state.kdIndex < 0) state.kdIndex = 0;
  const cur = list[state.kdIndex];
+ const isLine = state.kdLayout === 'line';
 
  els.kdScriptBadge.textContent = cur.scriptLabel;
  els.kdRomajiBadge.textContent = cur.r;
  els.kdCounter.textContent = `${state.kdIndex + 1} / ${list.length}`;
  els.kdGhostChar.textContent = cur.char;
  els.kdGhostChar.classList.toggle('hidden', !state.kdShowGuide);
- els.kdHookLine.textContent = state.kdShowGuide ? cur.hook : `Draw "${cur.r}" (${cur.scriptLabel}) from memory — toggle Trace Guide ON to check!`;
+ if (els.kdSingleWrap) els.kdSingleWrap.classList.toggle('hidden', isLine);
+ if (els.kdLineGrid) {
+ els.kdLineGrid.classList.toggle('hidden', !isLine);
+ els.kdLineGrid.querySelectorAll('[data-kd-mini-ghost]').forEach((g) => {
+ g.textContent = cur.char;
+ g.classList.toggle('hidden', !state.kdShowGuide);
+ });
+ }
+ if (els.btnKdLayout) {
+ els.btnKdLayout.classList.toggle('active', isLine);
+ els.btnKdLayout.textContent = isLine ? 'Box: 4x Line' : 'Box: Single';
+ }
+ if (els.btnKdStrokes) {
+ els.btnKdStrokes.classList.toggle('active', state.kdShowStrokes);
+ els.btnKdStrokes.textContent = state.kdShowStrokes ? 'Strokes: ON' : 'Strokes: OFF';
+ }
+ els.kdHookLine.textContent = state.kdShowGuide ? cur.hook : `Draw "${cur.r}" (${cur.scriptLabel}) from memory — toggle Ghost ON to check!`;
  els.btnKdGuide.classList.toggle('active', state.kdShowGuide);
- els.btnKdGuide.textContent = state.kdShowGuide ? 'Trace Guide: ON' : 'Trace Guide: OFF';
- els.btnKdSize.textContent = state.kdPenWidth <= 5 ? 'Pen: Fine' : state.kdPenWidth <= 8 ? 'Pen: Medium' : 'Pen: Brush';
+ els.btnKdGuide.textContent = state.kdShowGuide ? 'Ghost: ON' : 'Ghost: OFF';
+ els.btnKdSize.textContent = state.kdPenWidth <= 5 ? 'Pen: Fine' : state.kdPenWidth <= 8 ? 'Pen: Med' : 'Pen: Brush';
 
- requestAnimationFrame(resizeAndRedrawKdCanvas);
+ renderKdStrokeSvg(cur.char);
+ requestAnimationFrame(() => {
+ if (isLine) redrawAllKdMiniCanvases();
+ else resizeAndRedrawKdCanvas();
+ });
  }
 
  function initKanaDrawCanvasEvents() {
@@ -9359,19 +9943,27 @@ Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brie
 
  function renderTab7View() {
  const isMatch = state.tab7Mode === 'match';
+ const isFlip = state.tab7Mode === 'flip';
+ const isOres = state.tab7Mode === 'ores';
  if (els.btnTab7ModeMatch) {
  els.btnTab7ModeMatch.classList.toggle('active', isMatch);
  els.btnTab7ModeMatch.setAttribute('aria-selected', String(isMatch));
  }
+ if (els.btnTab7ModeFlip) {
+ els.btnTab7ModeFlip.classList.toggle('active', isFlip);
+ els.btnTab7ModeFlip.setAttribute('aria-selected', String(isFlip));
+ }
  if (els.btnTab7ModeOres) {
- els.btnTab7ModeOres.classList.toggle('active', !isMatch);
- els.btnTab7ModeOres.setAttribute('aria-selected', String(!isMatch));
+ els.btnTab7ModeOres.classList.toggle('active', isOres);
+ els.btnTab7ModeOres.setAttribute('aria-selected', String(isOres));
  }
  if (els.lmControlsBar) els.lmControlsBar.classList.toggle('hidden', !isMatch);
  if (els.lmStageCard) els.lmStageCard.classList.toggle('hidden', !isMatch);
- if (els.oresControlsBar) els.oresControlsBar.classList.toggle('hidden', isMatch);
- if (els.oresStageCard) els.oresStageCard.classList.toggle('hidden', isMatch);
+ if (els.mfStageCard) els.mfStageCard.classList.toggle('hidden', !isFlip);
+ if (els.oresControlsBar) els.oresControlsBar.classList.toggle('hidden', !isOres);
+ if (els.oresStageCard) els.oresStageCard.classList.toggle('hidden', !isOres);
  if (isMatch) renderLineMatchView();
+ else if (isFlip) renderMemoryFlipView();
  else renderOresView();
  }
 
@@ -9492,6 +10084,202 @@ Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brie
  runId,
  styleOverride: 'Warm, expressive native Tokyo Japanese speaker telling a short story smoothly'
  });
+ }
+
+
+ // ======================================================================
+ // v4.8 TAB 3 MODE D: GLUE DOJO (ALL JOSHI + ALL CONNECTORS & 5W1H)
+ // ======================================================================
+ function getFilteredGlueDeck() {
+ if (state.gdFilter === 'joshi') return GLUE_DOJO_DECK.filter((x) => x.cat === 'joshi');
+ if (state.gdFilter === 'connector') return GLUE_DOJO_DECK.filter((x) => x.cat === 'connector');
+ return [...GLUE_DOJO_DECK];
+ }
+
+ function rebuildGlueDojoQueue(shuffle = true) {
+ const pool = getFilteredGlueDeck();
+ state.gdQueue = shuffle ? shuffleArray(pool) : pool;
+ state.gdIndex = 0;
+ state.gdAnswered = false;
+ state.gdSelected = null;
+ renderGlueDojoView();
+ }
+
+ function renderGlueCheatSheet() {
+ if (!els.gdSheetGrid) return;
+ els.gdSheetGrid.innerHTML = GLUE_CHEAT_SHEET.map((item) => `
+ <div class="glue-sheet-row">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;">
+ <strong class="accent">${escapeHtml(item.g)}</strong>
+ <span class="text-sec" style="font-size:9.5px;text-transform:uppercase;font-weight:700;">${escapeHtml(item.role)}</span>
+ </div>
+ <div class="text-sec" style="margin-top:2px;">${escapeHtml(item.meaning)}</div>
+ </div>`).join('');
+ }
+
+ function renderGlueDojoView() {
+ if (!els.renshuModeDPanel) return;
+ if (state.gdQueue.length === 0) {
+ state.gdQueue = shuffleArray(getFilteredGlueDeck());
+ }
+ if (state.gdIndex >= state.gdQueue.length) {
+ state.gdQueue = shuffleArray(getFilteredGlueDeck());
+ state.gdIndex = 0;
+ }
+ const item = state.gdQueue[state.gdIndex];
+ if (!item) return;
+
+ els.gdScorePill.textContent = `${state.gdScoreRight} / ${state.gdScoreTotal} • Streak ${state.gdStreak}`;
+ els.gdFilterPills.querySelectorAll('[data-gd-cat]').forEach((b) => {
+ b.classList.toggle('active', b.getAttribute('data-gd-cat') === state.gdFilter);
+ });
+ els.gdCheatSheet.classList.toggle('hidden', !state.gdSheetOpen);
+ if (state.gdSheetOpen && !els.gdSheetGrid.innerHTML) renderGlueCheatSheet();
+
+ els.gdTagBadge.textContent = item.tag;
+ els.gdCounter.textContent = `${state.gdIndex + 1} / ${state.gdQueue.length}`;
+ els.gdEnPrompt.textContent = item.en;
+
+ const blankText = state.gdAnswered ? item.ans : '_____';
+ const blankCls = state.gdAnswered ? 'glue-blank is-solved' : 'glue-blank';
+ const beforeHtml = item.before ? `${escapeHtml(item.before)} ` : '';
+ const afterHtml = item.after ? ` ${escapeHtml(item.after)}` : '';
+ els.gdRomajiSentence.innerHTML = `${beforeHtml}<span class="${blankCls}">${escapeHtml(blankText)}</span>${afterHtml}`;
+ els.gdJpSentence.textContent = state.gdAnswered ? item.fullJp : item.jp;
+
+ const opts = item._shuffledOpts || (item._shuffledOpts = shuffleArray(item.opts));
+ els.gdChoicesGrid.innerHTML = opts.map((opt) => {
+ let cls = '';
+ if (state.gdAnswered) {
+ if (opt === item.ans) cls = 'is-correct';
+ else if (opt === state.gdSelected) cls = 'is-wrong';
+ }
+ return `<button type="button" class="renshu-choice-btn ${cls}" data-gd-opt="${escapeHtml(opt)}" ${state.gdAnswered ? 'disabled' : ''} style="align-items:center;text-align:center;">
+ <span style="font-size:17px;font-weight:800;">${escapeHtml(opt)}</span>
+ </button>`;
+ }).join('');
+
+ if (state.gdAnswered) {
+ const ok = state.gdSelected === item.ans;
+ els.gdVerdict.textContent = ok ? '✓ Spot On! Clean Glue!' : `Correct glue: ${item.ans}`;
+ els.gdVerdict.style.color = ok ? '#34D399' : '#FB7185';
+ els.gdExplain.textContent = item.why;
+ els.gdFeedbackBox.classList.remove('hidden');
+ } else {
+ els.gdFeedbackBox.classList.add('hidden');
+ }
+ }
+
+ // ======================================================================
+ // v4.8 TAB 7 MODE C: MEMORY FLIP-CARD PAIRS GAME
+ // ======================================================================
+ function getMfPoolCards() {
+ const all = getAllRenshuCards();
+ if (state.mfPool === 'active') return all.filter((c) => !state.renshuMasteredIds.has(c.id) && c.category !== 'joshi');
+ if (state.mfPool === 'joshi') return all.filter((c) => c.category === 'joshi');
+ if (state.mfPool === 'custom') return state.customRenshuCards.length >= state.mfPairCount ? [...state.customRenshuCards] : all;
+ return all;
+ }
+
+ function buildNewMemoryFlipBoard() {
+ const pool = shuffleArray(getMfPoolCards());
+ const count = Math.min(state.mfPairCount, pool.length);
+ const picked = pool.slice(0, count);
+ const tiles = [];
+ picked.forEach((c) => {
+ tiles.push({ key: `en_${c.id}`, pairId: c.id, side: 'en', main: c.english, sub: '', jpSpeak: c.japanese });
+ tiles.push({ key: `jp_${c.id}`, pairId: c.id, side: 'jp', main: c.japanese, sub: c.romaji, jpSpeak: c.japanese });
+ });
+ state.mfTiles = shuffleArray(tiles);
+ state.mfFlippedIdxs = [];
+ state.mfMatchedIds = [];
+ state.mfWrongIdxs = [];
+ state.mfLocked = false;
+ state.mfFlips = 0;
+ renderMemoryFlipView();
+ }
+
+ function handleMfTileTap(idx) {
+ if (state.mfLocked) return;
+ const tile = state.mfTiles[idx];
+ if (!tile) return;
+ if (state.mfMatchedIds.includes(tile.pairId) || state.mfFlippedIdxs.includes(idx)) return;
+
+ state.mfFlippedIdxs.push(idx);
+ playToneSfx('start');
+ renderMemoryFlipView();
+
+ if (state.mfFlippedIdxs.length === 2) {
+ state.mfFlips += 1;
+ const [i1, i2] = state.mfFlippedIdxs;
+ const t1 = state.mfTiles[i1];
+ const t2 = state.mfTiles[i2];
+
+ if (t1.pairId === t2.pairId && t1.side !== t2.side) {
+ state.mfMatchedIds.push(t1.pairId);
+ state.mfFlippedIdxs = [];
+ playToneSfx('hit');
+ renderMemoryFlipView();
+ const runId = ++renshuRunId;
+ speakRenshuPhrase({ text: t1.jpSpeak, lang: 'ja', forceOffline: true, runId });
+ } else {
+ state.mfLocked = true;
+ state.mfWrongIdxs = [i1, i2];
+ playToneSfx('miss');
+ renderMemoryFlipView();
+ setTimeout(() => {
+ state.mfFlippedIdxs = [];
+ state.mfWrongIdxs = [];
+ state.mfLocked = false;
+ renderMemoryFlipView();
+ }, 750);
+ }
+ }
+ }
+
+ function renderMemoryFlipView() {
+ if (!els.mfGrid) return;
+ if (state.mfTiles.length === 0) {
+ buildNewMemoryFlipBoard();
+ return;
+ }
+ els.mfPoolPills.querySelectorAll('[data-mf-pool]').forEach((b) => {
+ b.classList.toggle('active', b.getAttribute('data-mf-pool') === state.mfPool);
+ });
+ els.btnMfSize.textContent = `${state.mfPairCount} Pairs`;
+ els.btnMfRomaji.classList.toggle('active', state.mfShowRomaji);
+ els.btnMfRomaji.textContent = state.mfShowRomaji ? 'Romaji: ON' : 'Romaji: OFF';
+
+ const totalPairs = state.mfTiles.length / 2;
+ const matched = state.mfMatchedIds.length;
+ const cleared = matched === totalPairs && totalPairs > 0;
+ els.mfStats.textContent = `${matched} / ${totalPairs} • Flips ${state.mfFlips}`;
+ els.oresScorePill.textContent = `Flip ${matched}/${totalPairs} • Moves ${state.mfFlips}`;
+ els.mfStatusPill.textContent = cleared ? '🏆 All Pairs Found!' : 'Flip 2 matching EN ↔ JP tiles!';
+
+ els.mfGrid.classList.toggle('is-16', state.mfTiles.length >= 16);
+ els.mfGrid.innerHTML = state.mfTiles.map((t, idx) => {
+ const isMatched = state.mfMatchedIds.includes(t.pairId);
+ const isFlipped = state.mfFlippedIdxs.includes(idx);
+ const isWrong = state.mfWrongIdxs.includes(idx);
+ const faceUp = isMatched || isFlipped || isWrong;
+ const cls = isMatched ? 'is-matched' : isWrong ? 'is-wrong' : isFlipped ? 'is-flipped' : 'is-face-down';
+ if (!faceUp) {
+ return `<button type="button" class="mf-tile ${cls}" data-mf-idx="${idx}">
+ <span style="font-size:18px;opacity:0.75;">${t.side === 'jp' ? '🇯🇵' : '🇬🇧'}</span>
+ <span class="accent-muted" style="font-size:9.5px;font-weight:700;text-transform:uppercase;">${t.side === 'jp' ? 'JP' : 'EN'}</span>
+ </button>`;
+ }
+ return `<button type="button" class="mf-tile ${cls}" data-mf-idx="${idx}" ${isMatched ? 'disabled' : ''}>
+ <span style="font-size:${t.side === 'jp' ? '13.5px' : '11.5px'};font-weight:700;line-height:1.25;">${escapeHtml(t.main)}</span>
+ ${t.side === 'jp' && state.mfShowRomaji ? `<span class="accent" style="font-size:10px;font-weight:600;line-height:1.2;">${escapeHtml(t.sub)}</span>` : ''}
+ </button>`;
+ }).join('');
+
+ els.mfWinBanner.classList.toggle('hidden', !cleared);
+ if (cleared) {
+ els.mfWinText.textContent = `🏆 Cleared ${totalPairs} Pairs in ${state.mfFlips} Flips!`;
+ }
  }
 
  // ======================================================================
@@ -9825,16 +10613,43 @@ Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brie
  renderKanaDrawView();
  });
  }
+ if (els.btnKdLayout) {
+ els.btnKdLayout.addEventListener('click', () => {
+ state.kdLayout = state.kdLayout === 'single' ? 'line' : 'single';
+ renderKanaDrawView();
+ });
+ }
+ if (els.btnKdStrokes) {
+ els.btnKdStrokes.addEventListener('click', () => {
+ state.kdShowStrokes = !state.kdShowStrokes;
+ renderKanaDrawView();
+ });
+ }
  if (els.btnKdUndo) {
  els.btnKdUndo.addEventListener('click', () => {
+ if (state.kdLayout === 'line') {
+ for (let i = 3; i >= 0; i--) {
+ if (state.kdMiniStrokes[i].length > 0) {
+ state.kdMiniStrokes[i].pop();
+ break;
+ }
+ }
+ redrawAllKdMiniCanvases();
+ } else {
  state.kdStrokes.pop();
  resizeAndRedrawKdCanvas();
+ }
  });
  }
  if (els.btnKdClear) {
  els.btnKdClear.addEventListener('click', () => {
+ if (state.kdLayout === 'line') {
+ state.kdMiniStrokes = [[], [], [], []];
+ redrawAllKdMiniCanvases();
+ } else {
  state.kdStrokes = [];
  resizeAndRedrawKdCanvas();
+ }
  });
  }
  if (els.btnKdHear) {
@@ -9850,6 +10665,7 @@ Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brie
  if (!list.length) return;
  state.kdIndex = (state.kdIndex - 1 + list.length) % list.length;
  state.kdStrokes = [];
+ state.kdMiniStrokes = [[], [], [], []];
  renderKanaDrawView();
  });
  }
@@ -9859,6 +10675,7 @@ Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brie
  if (!list.length) return;
  state.kdIndex = Math.floor(Math.random() * list.length);
  state.kdStrokes = [];
+ state.kdMiniStrokes = [[], [], [], []];
  renderKanaDrawView();
  });
  }
@@ -9868,6 +10685,7 @@ Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brie
  if (!list.length) return;
  state.kdIndex = (state.kdIndex + 1) % list.length;
  state.kdStrokes = [];
+ state.kdMiniStrokes = [[], [], [], []];
  renderKanaDrawView();
  });
  }
@@ -9884,7 +10702,7 @@ Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brie
  });
  }
  window.addEventListener('resize', () => {
- if (state.activeTab === 'kana' && state.kanaMode === 'draw') resizeAndRedrawKdCanvas();
+ if (state.activeTab === 'kana' && state.kanaMode === 'draw') { if (state.kdLayout === 'line') redrawAllKdMiniCanvases(); else resizeAndRedrawKdCanvas(); }
  });
  if (els.btnKanaPlaySel) {
  els.btnKanaPlaySel.addEventListener('click', () => {
@@ -9946,6 +10764,126 @@ Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brie
  renderRenshuModeSwitch();
  renderVoiceDojoView();
  });
+ }
+ if (els.btnRenshuModeD) {
+ els.btnRenshuModeD.addEventListener('click', () => {
+ clearFcTimer();
+ state.fcSessionStarted = false;
+ stopVoiceQuickfire(false);
+ stopRenshuAudio(true);
+ state.renshuMode = 'gluedojo';
+ renderRenshuModeSwitch();
+ renderGlueDojoView();
+ });
+ }
+ if (els.gdFilterPills) {
+ els.gdFilterPills.addEventListener('click', (e) => {
+ const btn = e.target.closest('[data-gd-cat]');
+ if (!btn) return;
+ state.gdFilter = btn.getAttribute('data-gd-cat');
+ rebuildGlueDojoQueue(true);
+ });
+ }
+ if (els.btnGdSheetToggle) {
+ els.btnGdSheetToggle.addEventListener('click', () => {
+ state.gdSheetOpen = !state.gdSheetOpen;
+ renderGlueDojoView();
+ });
+ }
+ if (els.btnGdSheetClose) {
+ els.btnGdSheetClose.addEventListener('click', () => {
+ state.gdSheetOpen = false;
+ renderGlueDojoView();
+ });
+ }
+ if (els.gdChoicesGrid) {
+ els.gdChoicesGrid.addEventListener('click', (e) => {
+ const btn = e.target.closest('[data-gd-opt]');
+ if (!btn || state.gdAnswered) return;
+ const item = state.gdQueue[state.gdIndex];
+ if (!item) return;
+ state.gdSelected = btn.getAttribute('data-gd-opt');
+ state.gdAnswered = true;
+ state.gdScoreTotal += 1;
+ if (state.gdSelected === item.ans) {
+ state.gdScoreRight += 1;
+ state.gdStreak += 1;
+ playToneSfx('hit');
+ } else {
+ state.gdStreak = 0;
+ playToneSfx('miss');
+ }
+ renderGlueDojoView();
+ });
+ }
+ if (els.btnGdHear) {
+ els.btnGdHear.addEventListener('click', () => {
+ const item = state.gdQueue[state.gdIndex];
+ if (!item) return;
+ const runId = ++renshuRunId;
+ speakRenshuPhrase({ text: item.fullJp, lang: 'ja', forceOffline: true, runId });
+ });
+ }
+ if (els.btnGdShuffle) {
+ els.btnGdShuffle.addEventListener('click', () => rebuildGlueDojoQueue(true));
+ }
+ if (els.btnGdNext) {
+ els.btnGdNext.addEventListener('click', () => {
+ state.gdIndex += 1;
+ state.gdAnswered = false;
+ state.gdSelected = null;
+ renderGlueDojoView();
+ });
+ }
+ if (els.btnTab7ModeFlip) {
+ els.btnTab7ModeFlip.addEventListener('click', () => {
+ state.tab7Mode = 'flip';
+ renderTab7View();
+ });
+ }
+ if (els.mfPoolPills) {
+ els.mfPoolPills.addEventListener('click', (e) => {
+ const btn = e.target.closest('[data-mf-pool]');
+ if (!btn) return;
+ state.mfPool = btn.getAttribute('data-mf-pool');
+ buildNewMemoryFlipBoard();
+ });
+ }
+ if (els.btnMfSize) {
+ els.btnMfSize.addEventListener('click', () => {
+ state.mfPairCount = state.mfPairCount === 6 ? 8 : 6;
+ buildNewMemoryFlipBoard();
+ });
+ }
+ if (els.btnMfRomaji) {
+ els.btnMfRomaji.addEventListener('click', () => {
+ state.mfShowRomaji = !state.mfShowRomaji;
+ renderMemoryFlipView();
+ });
+ }
+ if (els.mfGrid) {
+ els.mfGrid.addEventListener('click', (e) => {
+ const btn = e.target.closest('[data-mf-idx]');
+ if (!btn) return;
+ handleMfTileTap(parseInt(btn.getAttribute('data-mf-idx'), 10));
+ });
+ }
+ if (els.btnMfPeek) {
+ els.btnMfPeek.addEventListener('click', () => {
+ if (state.mfLocked || state.mfTiles.length === 0) return;
+ state.mfLocked = true;
+ const prev = [...state.mfFlippedIdxs];
+ state.mfFlippedIdxs = state.mfTiles.map((_, i) => i);
+ renderMemoryFlipView();
+ setTimeout(() => {
+ state.mfFlippedIdxs = prev;
+ state.mfLocked = false;
+ renderMemoryFlipView();
+ }, 2000);
+ });
+ }
+ if (els.btnMfNew) {
+ els.btnMfNew.addEventListener('click', buildNewMemoryFlipBoard);
  }
 
  // v4.5 Mode C: 5s Voice Quickfire Dojo Events
@@ -10788,6 +11726,7 @@ Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brie
  rebuildOresQueue();
  bindEvents();
  initKanaDrawCanvasEvents();
+ initKdMiniCanvasEvents();
  }
 
  if (document.readyState === 'loading') {
