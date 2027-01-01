@@ -7,7 +7,7 @@
  <!-- ======================================================================
  PWA FULLSCREEN MOBILE-WEB-APP META TAGS & STANDALONE MANIFEST
  ====================================================================== -->
- <title>[ 💎♾️Maya Koe 🤫🫦🖤💖 ] v4.8.1 — 7-Tab Sanctuary Studio</title>
+ <title>[ 💎♾️Maya Koe 🤫🫦🖤💖 ] v5.0 — 7-Tab Sanctuary Studio</title>
  <meta name="description" content="Sanctuary Studio — Mobile-first bilingual Mega-Scroll Voice Reader and 3-Register Tokyo Japanese Translator." />
  <meta name="application-name" content="Maya Koe Studio" />
  <meta name="mobile-web-app-capable" content="yes" />
@@ -31,7 +31,7 @@
  <link
  rel="manifest"
  id="pwa-manifest-link"
- href="data:application/manifest+json,%7B%22name%22%3A%22Maya%20Koe%20v4.8.1%20%E2%80%94%20Sanctuary%20Studio%22%2C%22short_name%22%3A%22Maya%20Koe%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22background_color%22%3A%22%2308090D%22%2C%22theme_color%22%3A%22%2308090D%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%2520viewBox%3D'0%25200%2520512%2520512'%253E%253Crect%2520width%3D'512'%2520height%3D'512'%2520rx%3D'112'%2520fill%3D'%252308090D'%2F%253E%253Crect%2520x%3D'24'%2520y%3D'24'%2520width%3D'464'%2520height%3D'464'%2520rx%3D'92'%2520fill%3D'none'%2520stroke%3D'%2523F3CF65'%2520stroke-width%3D'16'%2F%253E%253Cpath%2520d%3D'M256%2520104%2520L384%2520232%2520L256%2520408%2520L128%2520232%2520Z'%2520fill%3D'none'%2520stroke%3D'%2523F3CF65'%2520stroke-width%3D'20'%2520stroke-linejoin%3D'round'%2F%253E%253Ccircle%2520cx%3D'256'%2520cy%3D'232'%2520r%3D'36'%2520fill%3D'%2523F3CF65'%2F%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D"
+ href="data:application/manifest+json,%7B%22name%22%3A%22Maya%20Koe%20v5.0%20%E2%80%94%20Sanctuary%20Studio%22%2C%22short_name%22%3A%22Maya%20Koe%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22background_color%22%3A%22%2308090D%22%2C%22theme_color%22%3A%22%2308090D%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%2520viewBox%3D'0%25200%2520512%2520512'%253E%253Crect%2520width%3D'512'%2520height%3D'512'%2520rx%3D'112'%2520fill%3D'%252308090D'%2F%253E%253Crect%2520x%3D'24'%2520y%3D'24'%2520width%3D'464'%2520height%3D'464'%2520rx%3D'92'%2520fill%3D'none'%2520stroke%3D'%2523F3CF65'%2520stroke-width%3D'16'%2F%253E%253Cpath%2520d%3D'M256%2520104%2520L384%2520232%2520L256%2520408%2520L128%2520232%2520Z'%2520fill%3D'none'%2520stroke%3D'%2523F3CF65'%2520stroke-width%3D'20'%2520stroke-linejoin%3D'round'%2F%253E%253Ccircle%2520cx%3D'256'%2520cy%3D'232'%2520r%3D'36'%2520fill%3D'%2523F3CF65'%2F%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D"
  />
 
  <style>
@@ -1969,6 +1969,105 @@
  border-color: var(--tab-active-border);
  box-shadow: var(--tab-active-shadow);
  }
+
+ /* v5.0 Bigger Bold Kana Sound Banner */
+ .kd-sound-hero {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ gap: 12px;
+ padding: 10px 14px;
+ border-radius: 16px;
+ border: 1.5px solid var(--tab-active-border);
+ background: var(--tab-active-bg);
+ box-shadow: var(--tab-active-shadow);
+ }
+ .kd-sound-romaji {
+ font-size: 36px;
+ font-weight: 900;
+ line-height: 1;
+ letter-spacing: 0.04em;
+ color: var(--accent);
+ text-transform: lowercase;
+ }
+
+ /* v5.0 Joshi-Pause Reading Studio (Inside Mane Shite!) */
+ .jp-read-line {
+ width: 100%;
+ padding: 11px 13px;
+ border-radius: 15px;
+ border: 1px solid var(--card-inner-border);
+ background: var(--card-inner-bg);
+ text-align: left;
+ display: flex;
+ flex-direction: column;
+ gap: 4px;
+ transition: all 0.18s ease;
+ }
+ .jp-read-line:hover {
+ border-color: var(--tab-active-border);
+ background: var(--btn-ghost-hover);
+ }
+ .jp-read-line.is-active {
+ border-color: var(--accent);
+ background: var(--tab-active-bg);
+ box-shadow: var(--tab-active-shadow);
+ }
+ .joshi-slash {
+ display: inline-block;
+ margin: 0 5px;
+ color: var(--accent);
+ font-weight: 900;
+ opacity: 0.85;
+ }
+
+ /* v5.0 Tokyo Passport & 4-Step Anticipation Dialogue Tree */
+ .passport-box {
+ border-radius: 18px;
+ border: 1.5px solid var(--result-card-border);
+ background: var(--result-inner-bg);
+ padding: 14px;
+ display: flex;
+ flex-direction: column;
+ gap: 10px;
+ }
+ .tree-step-card {
+ border-radius: 15px;
+ border: 1px solid var(--card-inner-border);
+ background: var(--card-inner-bg);
+ padding: 12px 13px;
+ display: flex;
+ flex-direction: column;
+ gap: 6px;
+ }
+ .tree-branch-btn {
+ width: 100%;
+ padding: 10px 12px;
+ border-radius: 13px;
+ border: 1px solid var(--btn-ghost-border);
+ background: var(--btn-ghost-bg);
+ text-align: left;
+ display: flex;
+ flex-direction: column;
+ gap: 2px;
+ transition: all 0.16s ease;
+ }
+ .tree-branch-btn.active {
+ border-color: var(--tab-active-border);
+ background: var(--tab-active-bg);
+ box-shadow: var(--tab-active-shadow);
+ }
+ .phrase-card {
+ border-radius: 14px;
+ border: 1px solid var(--card-inner-border);
+ background: var(--card-inner-bg);
+ padding: 11px 13px;
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ gap: 10px;
+ }
+
  </style>
 </head>
 <body>
@@ -2004,7 +2103,7 @@
  </button>
 
  <div class="brand-text">
- <h1 class="brand-title">[ 💎♾️Maya Koe 🤫🫦🖤💖 ] <span class="accent">v4.8.1</span></h1>
+ <h1 class="brand-title">[ 💎♾️Maya Koe 🤫🫦🖤💖 ] <span class="accent">v5.0</span></h1>
  <div class="brand-sub">
  <span class="brand-studio">Sanctuary Studio</span>
  <span style="opacity:0.4">•</span>
@@ -2551,10 +2650,19 @@
  <!-- 4-Choice Options Grid -->
  <div id="fc-choices-grid" class="renshu-choice-grid hidden"></div>
 
- <!-- Flip Card Reveal Button -->
- <button type="button" id="btn-fc-flip-reveal" class="btn-primary hidden" style="width:100%;min-height:48px;font-size:13.5px;">
+ <!-- Flip Card Reveal + Spoken Mic Row (v5.0 Upgrade #6) -->
+ <div id="fc-flip-action-row" class="hidden" style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+ <button type="button" id="btn-fc-flip-speak" class="btn-secondary" style="min-height:48px;font-size:13px;border-radius:16px;">
+ 🎙️ Speak Answer
+ </button>
+ <button type="button" id="btn-fc-flip-reveal" class="btn-primary" style="min-height:48px;font-size:13.5px;border-radius:16px;">
  Reveal Answer
  </button>
+ </div>
+ <div id="fc-flip-mic-box" class="mic-transcript-box hidden">
+ <span id="fc-flip-mic-status" class="accent" style="font-size:11.5px;font-weight:700;flex-shrink:0;">🎙️ Listening...</span>
+ <span id="fc-flip-mic-heard" style="flex:1;font-weight:600;color:var(--text-primary);text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">—</span>
+ </div>
 
  <!-- Answer Breakdown Panel (Shown after choice, flip, or timeout) -->
  <div id="fc-answer-panel" class="result-inner hidden" style="display:flex;flex-direction:column;gap:8px;">
@@ -2926,12 +3034,15 @@
 
  <!-- Sub-mode 2 (v4.7): S-Pen & Finger Kana Draw & Trace Canvas -->
  <section id="kana-draw-panel" class="renshu-stage-card hidden">
- <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
- <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
- <span id="kd-script-badge" class="pill-glow" style="padding:3px 10px;font-size:10.5px;">Hiragana</span>
- <span id="kd-romaji-badge" class="card-inner accent" style="padding:3px 10px;border-radius:9999px;font-size:12px;font-weight:800;">a</span>
+ <div class="kd-sound-hero">
+ <div style="display:flex;align-items:center;gap:12px;min-width:0;">
+ <span id="kd-romaji-badge" class="kd-sound-romaji">a</span>
+ <div style="display:flex;flex-direction:column;gap:2px;min-width:0;">
+ <span id="kd-script-badge" class="pill-glow" style="padding:2px 9px;font-size:10px;align-self:flex-start;">Hiragana</span>
+ <span id="kd-sound-caption" class="text-sec" style="font-size:11.5px;font-weight:600;">Tap 🔊 Hear to shadow</span>
  </div>
- <span id="kd-counter" class="accent-muted tabular" style="font-size:11.5px;font-weight:700;">1 / 46</span>
+ </div>
+ <span id="kd-counter" class="accent-muted tabular" style="font-size:12px;font-weight:800;flex-shrink:0;">1 / 46</span>
  </div>
 
  <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;">
@@ -3000,12 +3111,20 @@
  <section class="card stack-12">
  <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
  <div>
- <h2 class="section-kicker">Mane Shite! • 真似して！ Shadowing Lab</h2>
- <p class="sub-caption">Hear native Japanese → echo immediately → optional Gemini 6-Axis DAS</p>
+ <h2 class="section-kicker">Mane Shite! • 真似して！ Speaking Studio</h2>
+ <p class="sub-caption">Shadowing &amp; DAS • Joshi-Pause Reading • 🌟 Tokyo Passport &amp; Phrasebook</p>
  </div>
  <span id="mane-score-pill" class="pill-glow tabular" style="padding:5px 12px;font-size:11.5px;">Echoes 0 • Avg —</span>
  </div>
 
+ <!-- v5.0 3-Mode Switcher inside Tab 6 -->
+ <div class="segmented-3" role="tablist" aria-label="Mane Shite Studio Mode">
+ <button type="button" id="btn-mane-mode-shadow" class="seg-btn active" role="tab" aria-selected="true"><span>🎙️ Shadow &amp; DAS</span></button>
+ <button type="button" id="btn-mane-mode-reading" class="seg-btn" role="tab" aria-selected="false"><span>📖 Joshi Reading</span></button>
+ <button type="button" id="btn-mane-mode-passport" class="seg-btn" role="tab" aria-selected="false"><span>🌟 Passport &amp; Street</span></button>
+ </div>
+
+ <div id="mane-shadow-controls" class="stack-12">
  <div class="renshu-controls-row">
  <div>
  <span class="accent-muted" style="display:block;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:6px;">Shadowing Pool</span>
@@ -3033,10 +3152,11 @@
  </div>
  <span id="mane-offline-track" class="switch-track is-on" aria-hidden="true"><span class="switch-thumb"></span></span>
  </button>
+ </div>
  </section>
 
- <!-- Live Mane Shite Stage -->
- <section class="renshu-stage-card">
+ <!-- Mode 1: Live Mane Shite Shadowing Stage -->
+ <section id="mane-shadow-stage" class="renshu-stage-card">
  <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
  <span id="mane-phase-pill" class="pill-glow" style="padding:4px 11px;font-size:11px;">Ready to Shadow</span>
  <span id="mane-card-counter" class="accent-muted tabular" style="font-size:11.5px;font-weight:700;">Card 1 / 1</span>
@@ -3090,6 +3210,106 @@
  <button type="button" id="btn-mane-next" class="btn-primary" style="flex:1;min-height:44px;font-size:13px;border-radius:14px;">Next Phrase →</button>
  </div>
  </section>
+
+ <!-- Mode 2 (v5.0 Upgrade #3): 8-10 Line Joshi-Pause Reading Studio -->
+ <section id="mane-reading-stage" class="renshu-stage-card hidden">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+ <div>
+ <h3 class="section-kicker" style="font-size:11px;">📖 Joshi-Pause Reading Studio (8–10 Lines)</h3>
+ <p class="sub-caption">Sliced at natural Joshi breath-marks (<span class="accent">│</span>) for real Tokyo mouth-motor rhythm</p>
+ </div>
+ <span id="jr-line-counter" class="pill-glow tabular" style="padding:3px 10px;font-size:10.5px;">Line 1 / 9</span>
+ </div>
+
+ <div id="jr-passage-pills" class="renshu-pill-group"></div>
+
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+ <div class="renshu-pill-group">
+ <button type="button" id="btn-jr-romaji" class="renshu-opt-pill active">Romaji: ON</button>
+ <button type="button" id="btn-jr-english" class="renshu-opt-pill active">English: ON</button>
+ </div>
+ <div style="display:flex;gap:6px;">
+ <button type="button" id="btn-jr-play-all" class="btn-primary" style="min-height:36px;padding:6px 12px;font-size:11.5px;border-radius:12px;">▶ Read All</button>
+ <button type="button" id="btn-jr-stop" class="btn-ghost" style="min-height:36px;padding:6px 10px;font-size:11.5px;border-radius:12px;">Stop</button>
+ </div>
+ </div>
+
+ <div id="jr-lines-wrap" class="stack-12" style="gap:8px;"></div>
+ </section>
+
+ <!-- Mode 3 (v5.0 Upgrades #4 & #5): 🌟 Tokyo Passport + 4-Step Anticipation Tree + Pocket Street Phrasebook -->
+ <div id="mane-passport-stage" class="stack-16 hidden">
+ <section class="renshu-stage-card">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+ <div>
+ <h3 class="section-kicker" style="font-size:11.5px;">🌟 Tokyo Passport • Permanent 2-Sentence Intro</h3>
+ <p class="sub-caption">Hardcoded permanently so your London → Tokyo opener never gets buried</p>
+ </div>
+ <button type="button" id="btn-tp-blind" class="renshu-opt-pill">Hide Text (Cold Test)</button>
+ </div>
+
+ <div class="passport-box">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+ <span class="pill-glow" style="padding:3px 10px;font-size:10.5px;">Polite (Desu / Masu)</span>
+ <div style="display:flex;gap:6px;">
+ <button type="button" id="btn-tp-play-polite" class="btn-secondary" style="min-height:34px;padding:4px 10px;font-size:11px;">🔊 Hear Polite</button>
+ <button type="button" id="btn-tp-test-polite" class="btn-primary" style="min-height:34px;padding:4px 10px;font-size:11px;border-radius:12px;">🎙️ Speak Test</button>
+ </div>
+ </div>
+ <div id="tp-polite-text">
+ <p class="jp-main" style="font-size:17px;">初めまして！ラモーンです。イギリスのロンドンから来ました。日本語はまだまだですが、よろしくお願いします！</p>
+ <p class="jp-romaji" style="font-size:13.5px;margin-top:5px;">Hajimemashite! Ramōn desu. Igirisu no Rondon kara kimashita. Nihongo wa mada mada desu ga, yoroshiku onegaishimasu!</p>
+ <p class="text-sec" style="margin:4px 0 0;font-size:11.5px;">Nice to meet you! I’m Ramone. I came from London in the UK. My Japanese still has a long way to go, but nice to meet you!</p>
+ </div>
+ </div>
+
+ <div class="passport-box">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+ <span class="card-inner accent" style="padding:3px 10px;border-radius:9999px;font-size:10.5px;font-weight:700;">Casual (Tameguchi Twin)</span>
+ <div style="display:flex;gap:6px;">
+ <button type="button" id="btn-tp-play-casual" class="btn-secondary" style="min-height:34px;padding:4px 10px;font-size:11px;">🔊 Hear Casual</button>
+ <button type="button" id="btn-tp-test-casual" class="btn-primary" style="min-height:34px;padding:4px 10px;font-size:11px;border-radius:12px;">🎙️ Speak Test</button>
+ </div>
+ </div>
+ <div id="tp-casual-text">
+ <p class="jp-main" style="font-size:17px;">ロンドンから来たよ！まだ勉強中だけど、よろしくね！</p>
+ <p class="jp-romaji" style="font-size:13.5px;margin-top:5px;">Rondon kara kita yo! Mada benkyō-chū da kedo, yoroshiku ne!</p>
+ <p class="text-sec" style="margin:4px 0 0;font-size:11.5px;">I came from London! I’m still studying, nice to meet you!</p>
+ </div>
+ </div>
+
+ <div id="tp-mic-feedback" class="mic-transcript-box hidden">
+ <span id="tp-mic-status" class="accent" style="font-size:11.5px;font-weight:700;flex-shrink:0;">🎙️ Listening...</span>
+ <span id="tp-mic-heard" style="flex:1;font-weight:600;color:var(--text-primary);text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">—</span>
+ </div>
+ </section>
+
+ <section class="card stack-12">
+ <div>
+ <h3 class="section-kicker" style="font-size:11.5px;">🌳 4-Step Tokyo Anticipation Dialogue Tree</h3>
+ <p class="sub-caption">Pre-wire what locals ask right after your opener so real convos run on autopilot</p>
+ </div>
+ <div id="tree-branch-pills" class="stack-12" style="gap:7px;"></div>
+ <div id="tree-steps-wrap" class="stack-12" style="gap:9px;"></div>
+ </section>
+
+ <section class="card stack-12">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+ <div>
+ <h3 class="section-kicker" style="font-size:11.5px;">🗼 Pocket Tokyo Street Phrasebook</h3>
+ <p class="sub-caption">Instant 1-tap audio for cafés, splitting bills, slowing locals down &amp; daily flow</p>
+ </div>
+ </div>
+ <div id="sb-cat-pills" class="renshu-pill-group">
+ <button type="button" class="renshu-opt-pill active" data-sb-cat="all">All</button>
+ <button type="button" class="renshu-opt-pill" data-sb-cat="cafe">🍜 Café &amp; Order</button>
+ <button type="button" class="renshu-opt-pill" data-sb-cat="pay">💳 Pay &amp; Split</button>
+ <button type="button" class="renshu-opt-pill" data-sb-cat="survival">🛡️ Slow Down</button>
+ <button type="button" class="renshu-opt-pill" data-sb-cat="social">🤝 Daily Flow</button>
+ </div>
+ <div id="sb-list-wrap" class="stack-12" style="gap:8px;"></div>
+ </section>
+ </div>
  </div>
 
  <!-- ====================================================================
@@ -4949,6 +5169,143 @@ Tap any passage right here in the Live Story Stage to jump directly to its chunk
  'ン': [[26,28,42,40],[26,76,78,36]]
  };
 
+
+ // v5.0 Upgrade #3: 8-10 Line Joshi-Pause Reading Studio Passages
+ const JOSHI_READING_PASSAGES = [
+ {
+ id: 'jr_morning',
+ title: '☀️ Morning in Tokyo',
+ lines: [
+ { jp: '朝、│ 静かな │ 部屋で │ 目が │ 覚めます。', romaji: 'Asa, │ shizuka na │ heya de │ me ga │ samemasu.', en: 'In the morning, I wake up in a quiet room.' },
+ { jp: '窓を │ 開けて、│ 冷たい │ 空気を │ 吸います。', romaji: 'Mado o │ akete, │ tsumetai │ kūki o │ suimasu.', en: 'I open the window and breathe in the cool air.' },
+ { jp: '今日は │ 晴れ │ だから、│ 気分が │ とても │ いいです。', romaji: 'Kyō wa │ hare │ dakara, │ kibun ga │ totemo │ ii desu.', en: 'Because today is sunny, my mood is really good.' },
+ { jp: 'まずは │ ゆっくり │ 冷たい │ 水を │ 飲みます。', romaji: 'Mazu wa │ yukkuri │ tsumetai │ mizu o │ nomimasu.', en: 'First, I slowly drink cold water.' },
+ { jp: 'それから、│ コーヒーを │ 飲みながら │ 音楽を │ 聴きます。', romaji: 'Sore kara, │ kōhī o │ nominagara │ ongaku o │ kikimasu.', en: 'After that, I listen to music while drinking coffee.' },
+ { jp: '十分 │ ぐらい、│ 日本語の │ 練習を │ します。', romaji: 'Jup-pun │ gurai, │ Nihongo no │ renshū o │ shimasu.', en: 'For about ten minutes, I practice Japanese.' },
+ { jp: '難しい │ 言葉も │ あるけど、│ 毎日 │ 続けると │ 楽しいです。', romaji: 'Muzukashii │ kotoba mo │ aru kedo, │ mainichi │ tsuzukeru to │ tanoshii desu.', en: 'There are hard words too, but continuing daily is fun.' },
+ { jp: '準備が │ できたら、│ 鍵を │ 持って │ 外に │ 出ます。', romaji: 'Junbi ga │ dekitara, │ kagi o │ motte │ soto ni │ demasu.', en: 'Once I’m ready, I grab my keys and step outside.' },
+ { jp: '今日も │ 気楽に │ 自分の │ ペースで │ 頑張ろう！', romaji: 'Kyō mo │ kiraku ni │ jibun no │ pēsu de │ ganbarō!', en: 'Today too, let’s do our best easygoing at my own pace!' }
+ ]
+ },
+ {
+ id: 'jr_cafe',
+ title: '🍜 Tokyo Ramen & Café',
+ lines: [
+ { jp: '駅の │ 近くで │ 小さな │ カフェを │ 見つけました。', romaji: 'Eki no │ chikaku de │ chiisana │ kafe o │ mitsukemashita.', en: 'Near the station, I found a small café.' },
+ { jp: '店の │ 中は │ 穏やかで、│ いい │ 音楽が │ 流れています。', romaji: 'Mise no │ naka wa │ odayaka de, │ ii │ ongaku ga │ nagarete imasu.', en: 'Inside the shop is peaceful, and great music is playing.' },
+ { jp: '店員さんに │ 「すみません、│ どれが │ おすすめですか？」と │ 聞きました。', romaji: 'Ten’in-san ni │ "Sumimasen, │ dore ga │ osusume desu ka?" to │ kikimashita.', en: 'I asked the staff, "Excuse me, which one do you recommend?"' },
+ { jp: '店員さんは │ 優しく │ 笑って、│ 抹茶を │ 教えてくれました。', romaji: 'Ten’in-san wa │ yasashiku │ waratte, │ matcha o │ oshiete kuremashita.', en: 'The staff smiled kindly and recommended matcha.' },
+ { jp: '「じゃあ、│ 抹茶と │ 水を │ ください。│ 以上です！」と │ 言いました。', romaji: '"Jaa, │ matcha to │ mizu o │ kudasai. │ Ijō desu!" to │ iimashita.', en: 'I said, "Then matcha and water please. That’s all!"' },
+ { jp: '席に │ 座って、│ 温かい │ カップに │ 触ります。', romaji: 'Seki ni │ suwatte, │ atatakai │ kappu ni │ sawarimasu.', en: 'I sit down and touch the warm cup.' },
+ { jp: 'すごく │ いい │ 匂いが │ して、│ 本当に │ 美味しいです！', romaji: 'Sugoku │ ii │ nioi ga │ shite, │ hontō ni │ oishii desu!', en: 'It smells amazing and tastes genuinely delicious!' },
+ { jp: '友達と │ 来たので、│ 最後は │ 別々で │ 払いました。', romaji: 'Tomodachi to │ kita node, │ saigo wa │ betsubetsu de │ haraimashita.', en: 'Since I came with a friend, at the end we paid separately.' },
+ { jp: '「ごちそうさまでした！│ また │ 来ますね！」と │ 挨拶しました。', romaji: '"Gochisōsama deshita! │ Mata │ kimasu ne!" to │ aisatsu shimashita.', en: 'I greeted them: "Thank you for the meal! I’ll come again!"' }
+ ]
+ },
+ {
+ id: 'jr_night',
+ title: '🌙 Night Drive & Self-Study',
+ lines: [
+ { jp: '夜に │ なると、│ 街は │ とても │ 静かに │ なります。', romaji: 'Yoru ni │ naru to, │ machi wa │ totemo │ shizuka ni │ narimasu.', en: 'When night falls, the city becomes very quiet.' },
+ { jp: '俺は │ 夜行性 │ だから、│ この │ 時間が │ 一番 │ 落ち着きます。', romaji: 'Ore wa │ yakō-sei │ dakara, │ kono │ jikan ga │ ichiban │ ochitsukimasu.', en: 'Because I’m nocturnal, this time calms me down the most.' },
+ { jp: '自分の │ 車に │ 乗って、│ ハンドルに │ 触ります。', romaji: 'Jibun no │ kuruma ni │ notte, │ handoru ni │ sawarimasu.', en: 'I get into my car and rest my hands on the steering wheel.' },
+ { jp: '日本の │ ヒップホップを │ 聴きながら、│ ゆっくり │ 走ります。', romaji: 'Nihon no │ hippu-hoppu o │ kikinagara, │ yukkuri │ hashirimasu.', en: 'Listening to Japanese hip-hop, I cruise slowly.' },
+ { jp: '家へ │ 帰ってから、│ 独学で │ 日本語を │ 練習します。', romaji: 'Ie e │ kaette kara, │ dokugaku de │ Nihongo o │ renshū shimasu.', en: 'After returning home, I practice Japanese by self-study.' },
+ { jp: '完璧じゃなくても │ 大丈夫。│ 間違えても │ 気にしません。', romaji: 'Kanpeki janakute mo │ daijōbu. │ Machigaete mo │ ki ni shimasen.', en: 'It doesn’t have to be perfect. Even if I make mistakes, I don’t stress.' },
+ { jp: '一日に │ 少しだけでも、│ 確実に │ 前へ │ 進んでいます。', romaji: 'Ichinichi ni │ sukoshi dake demo, │ kakujitsu ni │ mae e │ susunde imasu.', en: 'Even just a little each day, I am steadily moving forward.' },
+ { jp: '二〇二八年の │ 東京の │ ために、│ 今を │ 大切にします。', romaji: 'Nisen nijū-hachi-nen no │ Tōkyō no │ tame ni, │ ima o │ taisetsu ni shimasu.', en: 'For Tokyo 2028, I treasure the present.' }
+ ]
+ }
+ ];
+
+ // v5.0 Upgrade #5: 4-Step Tokyo Anticipation Dialogue Tree
+ const TOKYO_ANTICIPATION_TREE = [
+ {
+ id: 'branch_study',
+ label: '📚 Branch A: "How are you studying Japanese?"',
+ localQ_jp: '日本語上手ですね！どうやって勉強していますか？',
+ localQ_romaji: 'Nihongo jōzu desu ne! Dōyatte benkyō shite imasu ka?',
+ localQ_en: 'Your Japanese is great! How are you studying?',
+ politeA_jp: 'ありがとうございます！アプリと日本の音楽で独学しています。',
+ politeA_romaji: 'Arigatō gozaimasu! Apuri to Nihon no ongaku de dokugaku shite imasu.',
+ politeA_en: 'Thank you! I’m self-studying with an app and Japanese music.',
+ casualA_jp: 'ありがとう！アプリと音楽で独学してるんだ。楽しいよ！',
+ casualA_romaji: 'Arigatō! Apuri to ongaku de dokugaku shiteru nda. Tanoshii yo!',
+ casualA_en: 'Thanks! I’m self-studying with an app and music. It’s fun!',
+ bounce_jp: 'おすすめの日本の音楽や映画はありますか？',
+ bounce_romaji: 'Osusume no Nihon no ongaku ya eiga wa arimasu ka?',
+ bounce_en: 'Do you have any Japanese music or movie recommendations?'
+ },
+ {
+ id: 'branch_first',
+ label: '✈️ Branch B: "Is this your first time in Japan?"',
+ localQ_jp: 'ロンドンからですか！日本は初めてですか？',
+ localQ_romaji: 'Rondon kara desu ka! Nihon wa hajimete desu ka?',
+ localQ_en: 'From London! Is this your first time in Japan?',
+ politeA_jp: 'はい、初めてです！ずっと日本に来たかったです。',
+ politeA_romaji: 'Hai, hajimete desu! Zutto Nihon ni kitakatta desu.',
+ politeA_en: 'Yes, it’s my first time! I’ve always wanted to come to Japan.',
+ casualA_jp: 'うん、初めてだよ！ずっと来たかったんだ。',
+ casualA_romaji: 'Un, hajimete da yo! Zutto kitakatta nda.',
+ casualA_en: 'Yeah, first time! I’ve wanted to come forever.',
+ bounce_jp: 'この辺りでおすすめの場所はどこですか？',
+ bounce_romaji: 'Kono atari de osusume no basho wa doko desu ka?',
+ bounce_en: 'What places do you recommend around here?'
+ },
+ {
+ id: 'branch_why',
+ label: '❤️ Branch C: "Why do you like Japan?"',
+ localQ_jp: 'どうして日本が好きなんですか？',
+ localQ_romaji: 'Dōshite Nihon ga suki nan desu ka?',
+ localQ_en: 'Why do you like Japan?',
+ politeA_jp: '日本の文化と食べ物、それに静かな雰囲気が大好きです。',
+ politeA_romaji: 'Nihon no bunka to tabemono, sore ni shizuka na fun’iki ga daisuki desu.',
+ politeA_en: 'I love Japanese culture and food, and on top of that, the calm vibe.',
+ casualA_jp: '文化もご飯も好きだし、街の雰囲気が落ち着くんだよね。',
+ casualA_romaji: 'Bunka mo gohan mo suki da shi, machi no fun’iki ga ochitsuku nda yo ne.',
+ casualA_en: 'I love the culture and food, and the city’s vibe feels calming.',
+ bounce_jp: 'ロンドンに行ったことはありますか？',
+ bounce_romaji: 'Rondon ni itta koto wa arimasu ka?',
+ bounce_en: 'Have you ever been to London?'
+ },
+ {
+ id: 'branch_places',
+ label: '🚄 Branch D: "Where do you want to visit in Japan?"',
+ localQ_jp: '日本ではどこに行きたいですか？',
+ localQ_romaji: 'Nihon de wa doko ni ikitai desu ka?',
+ localQ_en: 'Where do you want to go in Japan?',
+ politeA_jp: '東京と京都に行きたいです。次は大阪にも行きたいです！',
+ politeA_romaji: 'Tōkyō to Kyōto ni ikitai desu. Tsugi wa Ōsaka ni mo ikitai desu!',
+ politeA_en: 'I want to visit Tokyo and Kyoto. Next time, Osaka too!',
+ casualA_jp: 'まずは東京と京都かな。ラーメンもたくさん食べたいよ！',
+ casualA_romaji: 'Mazu wa Tōkyō to Kyōto ka na. Rāmen mo takusan tabetai yo!',
+ casualA_en: 'First Tokyo and Kyoto probably. I want to eat loads of ramen too!',
+ bounce_jp: '美味しいラーメン屋を知っていますか？',
+ bounce_romaji: 'Oishii rāmen-ya o shitte imasu ka?',
+ bounce_en: 'Do you know any delicious ramen shops?'
+ }
+ ];
+
+ // v5.0 Upgrade #4: Pocket Tokyo Street Phrasebook
+ const TOKYO_STREET_PHRASEBOOK = [
+ { id: 'sb01', cat: 'cafe', jp: 'すみません、メニューありますか？', romaji: 'Sumimasen, menyū arimasu ka?', en: 'Excuse me, do you have a menu?' },
+ { id: 'sb02', cat: 'cafe', jp: 'どれがおすすめですか？', romaji: 'Dore ga osusume desu ka?', en: 'Which one do you recommend?' },
+ { id: 'sb03', cat: 'cafe', jp: 'すみません、これください。以上です！', romaji: 'Sumimasen, kore kudasai. Ijō desu!', en: 'Excuse me, this please. That’s all!' },
+ { id: 'sb04', cat: 'cafe', jp: 'お水を一つお願いします。', romaji: 'O-mizu o hitotsu onegaishimasu.', en: 'One water, please.' },
+ { id: 'sb05', cat: 'pay', jp: 'お会計お願いします。', romaji: 'O-kaikei onegaishimasu.', en: 'The bill/check, please.' },
+ { id: 'sb06', cat: 'pay', jp: '別々でお願いします。', romaji: 'Betsubetsu de onegaishimasu.', en: 'Separately, please. (Split bill)' },
+ { id: 'sb07', cat: 'pay', jp: '別々でできますか？', romaji: 'Betsubetsu de dekimasu ka?', en: 'Can we pay separately?' },
+ { id: 'sb08', cat: 'pay', jp: 'カードで払えますか？', romaji: 'Kādo de haraemasu ka?', en: 'Can I pay by card?' },
+ { id: 'sb09', cat: 'survival', jp: 'すみません、もう一度ゆっくり言ってください。', romaji: 'Sumimasen, mō ichido yukkuri itte kudasai.', en: 'Excuse me, please say that slowly one more time.' },
+ { id: 'sb10', cat: 'survival', jp: '日本語、少しだけ話せます。', romaji: 'Nihongo, sukoshi dake hanasemasu.', en: 'I can speak Japanese just a little bit.' },
+ { id: 'sb11', cat: 'survival', jp: 'ちょっと待ってください。', romaji: 'Chotto matte kudasai.', en: 'Please wait a moment.' },
+ { id: 'sb12', cat: 'survival', jp: 'これは日本語で何ですか？', romaji: 'Kore wa Nihongo de nan desu ka?', en: 'What is this in Japanese?' },
+ { id: 'sb13', cat: 'social', jp: 'ごちそうさまでした！美味しかったです！', romaji: 'Gochisōsama deshita! Oishikatta desu!', en: 'Thank you for the meal! It was delicious!' },
+ { id: 'sb14', cat: 'social', jp: '心配しないでください。大丈夫です！', romaji: 'Shinpai shinaide kudasai. Daijōbu desu!', en: 'Please don’t worry. It’s all good!' },
+ { id: 'sb15', cat: 'social', jp: '駅はどこにありますか？', romaji: 'Eki wa doko ni arimasu ka?', en: 'Where is the station?' },
+ { id: 'sb16', cat: 'social', jp: 'また来ますね！ありがとうございます！', romaji: 'Mata kimasu ne! Arigatō gozaimasu!', en: 'I’ll come again! Thank you very much!' }
+ ];
+
  // Inline SVG snippets
  const ICONS = {
  camera: '<svg class="icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>',
@@ -5926,7 +6283,19 @@ ${movements[0].content}`.trim();
  mfMatchedIds: [],
  mfLocked: false,
  mfFlips: 0,
- mfWrongIdxs: []
+ mfWrongIdxs: [],
+
+ // v5.0 State
+ maneSubMode: 'shadow', // 'shadow' | 'reading' | 'passport'
+ jrPassageId: 'jr_morning',
+ jrActiveLineIdx: 0,
+ jrShowRomaji: true,
+ jrShowEnglish: true,
+ jrPlayingAll: false,
+ tpBlindMode: false,
+ treeBranchId: 'branch_study',
+ sbCat: 'all',
+ fcFlipListening: false
  };
 
  // Persistent audio players for rock-solid Android Chrome continuity
@@ -5947,6 +6316,9 @@ ${movements[0].content}`.trim();
  let vqNextTimeout = null;
  let vqSpeechRec = null;
  let maneSpeechRec = null;
+ let fcFlipSpeechRec = null;
+ let tpSpeechRec = null;
+ let jrRunId = 0;
  let maneMediaRecorder = null;
  let maneAudioChunks = [];
  let maneRecTimer = null;
@@ -6362,7 +6734,43 @@ ${movements[0].content}`.trim();
  mfWinBanner: $('mf-win-banner'),
  mfWinText: $('mf-win-text'),
  btnMfPeek: $('btn-mf-peek'),
- btnMfNew: $('btn-mf-new')
+ btnMfNew: $('btn-mf-new'),
+
+ // v5.0 DOM Elements
+ fcFlipActionRow: $('fc-flip-action-row'),
+ btnFcFlipSpeak: $('btn-fc-flip-speak'),
+ fcFlipMicBox: $('fc-flip-mic-box'),
+ fcFlipMicStatus: $('fc-flip-mic-status'),
+ fcFlipMicHeard: $('fc-flip-mic-heard'),
+ kdSoundCaption: $('kd-sound-caption'),
+ btnManeModeShadow: $('btn-mane-mode-shadow'),
+ btnManeModeReading: $('btn-mane-mode-reading'),
+ btnManeModePassport: $('btn-mane-mode-passport'),
+ maneShadowControls: $('mane-shadow-controls'),
+ maneShadowStage: $('mane-shadow-stage'),
+ maneReadingStage: $('mane-reading-stage'),
+ manePassportStage: $('mane-passport-stage'),
+ jrLineCounter: $('jr-line-counter'),
+ jrPassagePills: $('jr-passage-pills'),
+ btnJrRomaji: $('btn-jr-romaji'),
+ btnJrEnglish: $('btn-jr-english'),
+ btnJrPlayAll: $('btn-jr-play-all'),
+ btnJrStop: $('btn-jr-stop'),
+ jrLinesWrap: $('jr-lines-wrap'),
+ btnTpBlind: $('btn-tp-blind'),
+ btnTpPlayPolite: $('btn-tp-play-polite'),
+ btnTpTestPolite: $('btn-tp-test-polite'),
+ tpPoliteText: $('tp-polite-text'),
+ btnTpPlayCasual: $('btn-tp-play-casual'),
+ btnTpTestCasual: $('btn-tp-test-casual'),
+ tpCasualText: $('tp-casual-text'),
+ tpMicFeedback: $('tp-mic-feedback'),
+ tpMicStatus: $('tp-mic-status'),
+ tpMicHeard: $('tp-mic-heard'),
+ treeBranchPills: $('tree-branch-pills'),
+ treeStepsWrap: $('tree-steps-wrap'),
+ sbCatPills: $('sb-cat-pills'),
+ sbListWrap: $('sb-list-wrap')
  };
 
  // ======================================================================
@@ -6789,13 +7197,26 @@ ${movements[0].content}`.trim();
  const subSentences = (spokenText.match(/[^.!?。！？]+(?:[.!?。！？]+["'”’」』)\]]*|$)/g) || [spokenText])
  .map((s) => s.trim())
  .filter(Boolean);
- const selectedVoice = state.browserVoices.find((v) => v.voiceURI === state.selectedBrowserVoiceURI) || null;
- const jaVoice =
- (selectedVoice && /^ja/i.test(selectedVoice.lang) ? selectedVoice : null) ||
- findPreferredJapaneseFemaleVoice(state.browserVoices);
- const enVoice =
- (selectedVoice && /^en/i.test(selectedVoice.lang) ? selectedVoice : null) ||
- findEnglishBrowserVoice();
+
+ // v5.0 Upgrade #1: Re-pin the exact chosen Tokyo Japanese voice URI live on EVERY queued chunk & sentence
+ const resolvePinnedVoice = (detectedLang) => {
+ const liveList = (window.speechSynthesis.getVoices && window.speechSynthesis.getVoices()) || [];
+ const pool = liveList.length > 0 ? liveList : state.browserVoices;
+ if (liveList.length > 0 && state.browserVoices.length === 0) {
+ state.browserVoices = liveList;
+ }
+ const pinnedByUri = state.selectedBrowserVoiceURI
+ ? pool.find((v) => v.voiceURI === state.selectedBrowserVoiceURI) || null
+ : null;
+ // Always honor user's pinned Japanese voice URI across every chunk so Chunk 2 never drifts to US English!
+ if (pinnedByUri) {
+ return pinnedByUri;
+ }
+ if (detectedLang === 'ja-JP') {
+ return findPreferredJapaneseFemaleVoice(pool);
+ }
+ return findPreferredJapaneseFemaleVoice(pool) || findEnglishBrowserVoice();
+ };
 
  const detectSentenceLang = (sentence) => {
  const str = String(sentence || '');
@@ -6810,7 +7231,10 @@ ${movements[0].content}`.trim();
  if (activeRunId !== runId) return;
  if (subIdx >= subSentences.length) {
  if (clampedIndex + 1 < state.chunks.length) {
- playChunkAtIndex(clampedIndex + 1);
+ // Brief 80ms settle pause prevents Android Chrome from dropping voiceURI on Chunk 2+
+ setTimeout(() => {
+ if (activeRunId === runId) playChunkAtIndex(clampedIndex + 1);
+ }, 80);
  } else if (advanceToNextMovement(true)) {
  return;
  } else {
@@ -6823,22 +7247,15 @@ ${movements[0].content}`.trim();
 
  const rawSentenceText = subSentences[subIdx];
  const detectedLang = detectSentenceLang(rawSentenceText);
- const sentenceText = detectedLang === 'en' ? polishOfflineEnglishPronunciation(rawSentenceText) : rawSentenceText;
+ const pinnedVoice = resolvePinnedVoice(detectedLang);
+ const isJaVoice = Boolean(pinnedVoice && /^ja/i.test(pinnedVoice.lang));
+ const sentenceText = (!isJaVoice && detectedLang === 'en') ? polishOfflineEnglishPronunciation(rawSentenceText) : rawSentenceText;
  const utt = new SpeechSynthesisUtterance(sentenceText);
- if (detectedLang === 'ja-JP') {
- if (jaVoice && /^ja/i.test(jaVoice.lang)) {
- utt.voice = jaVoice;
- utt.lang = jaVoice.lang;
+ if (pinnedVoice) {
+ utt.voice = pinnedVoice;
+ utt.lang = pinnedVoice.lang;
  } else {
- utt.lang = 'ja-JP';
- }
- } else {
- if (enVoice) {
- utt.voice = enVoice;
- utt.lang = enVoice.lang;
- } else {
- utt.lang = 'en-GB';
- }
+ utt.lang = detectedLang === 'ja-JP' ? 'ja-JP' : 'en-GB';
  }
  utt.rate = state.browserRate;
  utt.pitch = state.browserPitch;
@@ -6875,7 +7292,9 @@ ${movements[0].content}`.trim();
 
  state.playbackStatus = 'playing';
  renderPlaybackUI();
- speakSub(0);
+ setTimeout(() => {
+ if (activeRunId === runId) speakSub(0);
+ }, 55);
  }
 
  function advanceToNextMovement(autoPlay = false) {
@@ -8001,8 +8420,92 @@ ${movements[0].content}`.trim();
  return shuffleArray([targetCard, ...distractors]);
  }
 
+ function stopFcFlipMic() {
+ if (fcFlipSpeechRec) { try { fcFlipSpeechRec.onresult = null; fcFlipSpeechRec.onerror = null; fcFlipSpeechRec.onend = null; fcFlipSpeechRec.abort(); } catch (_) {} fcFlipSpeechRec = null; }
+ state.fcFlipListening = false;
+ if (els.btnFcFlipSpeak) els.btnFcFlipSpeak.textContent = '🎙️ Speak Answer';
+ }
+
+ function handleFcFlipSpeak() {
+ const card = state.fcQueue[state.fcIndex];
+ if (!card || state.fcRevealed) return;
+ if (state.fcFlipListening) { stopFcFlipMic(); if (els.fcFlipMicBox) els.fcFlipMicBox.classList.add('hidden'); return; }
+ const RecCtor = getSpeechRecognitionCtor();
+ if (!RecCtor) { showToast('Voice mic requires Chrome (Android or Desktop)'); return; }
+ clearFcTimer();
+ stopRenshuAudio(false);
+ stopFcFlipMic();
+ const isForward = state.fcCurrentDir === 'forward';
+ state.fcFlipListening = true;
+ if (els.btnFcFlipSpeak) els.btnFcFlipSpeak.textContent = '⏹ Listening...';
+ if (els.fcFlipMicBox) els.fcFlipMicBox.classList.remove('hidden');
+ if (els.fcFlipMicStatus) els.fcFlipMicStatus.textContent = isForward ? '🎙️ Speak Japanese...' : '🎙️ Speak English...';
+ if (els.fcFlipMicHeard) els.fcFlipMicHeard.textContent = '—';
+ playToneSfx('start');
+ try {
+ const rec = new RecCtor();
+ fcFlipSpeechRec = rec;
+ rec.lang = isForward ? 'ja-JP' : 'en-GB';
+ rec.interimResults = true;
+ rec.continuous = false;
+ rec.maxAlternatives = 4;
+ let finalText = '';
+ rec.onresult = (ev) => {
+ let heard = '';
+ let best = { matched: false, score: 0 };
+ for (let i = 0; i < ev.results.length; i++) {
+ const r = ev.results[i];
+ heard += r[0].transcript;
+ if (isForward) {
+ for (let a = 0; a < r.length; a++) {
+ const m = evaluateSpokenMatch(r[a].transcript, card);
+ if (m.score > best.score) best = m;
+ }
+ } else {
+ const normEn = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9\s]/g, ' ').trim();
+ const hWords = normEn(r[0].transcript).split(/\s+/).filter((w) => w.length > 2);
+ const tStr = normEn(card.english);
+ const hit = hWords.some((w) => tStr.includes(w)) || levenshteinSim(normEn(r[0].transcript), tStr) >= 0.55;
+ if (hit) best = { matched: true, score: 90 };
+ }
+ }
+ finalText = heard.trim();
+ if (els.fcFlipMicHeard) els.fcFlipMicHeard.textContent = finalText || '—';
+ if (best.matched) {
+ stopFcFlipMic();
+ playToneSfx('hit');
+ state.fcRevealed = true;
+ renderFlashcardView();
+ if (els.fcFeedbackLine) { els.fcFeedbackLine.textContent = `🎙️ Heard "${finalText}" — Clean match (${best.score}%)! Tap Got It ✓`; els.fcFeedbackLine.style.color = '#34D399'; }
+ }
+ };
+ rec.onerror = (ev) => {
+ stopFcFlipMic();
+ if (ev?.error === 'not-allowed') showToast('Mic permission denied — allow mic in Chrome settings');
+ };
+ rec.onend = () => {
+ const wasListening = state.fcFlipListening;
+ stopFcFlipMic();
+ if (wasListening && !state.fcRevealed) {
+ state.fcRevealed = true;
+ renderFlashcardView();
+ if (els.fcFeedbackLine) {
+ els.fcFeedbackLine.textContent = finalText ? `🎙️ Heard "${finalText}" — compare with answer above & grade!` : 'No speech detected — compare above & grade!';
+ els.fcFeedbackLine.style.color = 'var(--accent)';
+ }
+ }
+ };
+ rec.start();
+ } catch (_) {
+ stopFcFlipMic();
+ showToast('Could not start mic — tap Speak Answer again');
+ }
+ }
+
  function prepareCurrentFlashcard() {
  clearFcTimer();
+ stopFcFlipMic();
+ if (els.fcFlipMicBox) els.fcFlipMicBox.classList.add('hidden');
  state.fcSelectedId = null;
  state.fcRevealed = false;
  state.fcTimedOut = false;
@@ -8202,7 +8705,8 @@ ${movements[0].content}`.trim();
  els.btnFcStartSession.classList.add('hidden');
  els.fcChoicesGrid.classList.add('hidden');
  els.fcChoicesGrid.innerHTML = '';
- els.btnFcFlipReveal.classList.add('hidden');
+ if (els.fcFlipActionRow) els.fcFlipActionRow.classList.add('hidden');
+ if (els.fcFlipMicBox) els.fcFlipMicBox.classList.add('hidden');
  els.fcAnswerPanel.classList.add('hidden');
  els.fcFlipGradeRow.classList.add('hidden');
  els.fcFooterRow.classList.add('hidden');
@@ -8228,7 +8732,8 @@ ${movements[0].content}`.trim();
  els.fcPromptSub.classList.remove('hidden');
  els.btnFcStartSession.classList.remove('hidden');
  els.fcChoicesGrid.classList.add('hidden');
- els.btnFcFlipReveal.classList.add('hidden');
+ if (els.fcFlipActionRow) els.fcFlipActionRow.classList.add('hidden');
+ if (els.fcFlipMicBox) els.fcFlipMicBox.classList.add('hidden');
  els.fcAnswerPanel.classList.add('hidden');
  els.fcFlipGradeRow.classList.add('hidden');
  els.fcFooterRow.classList.add('hidden');
@@ -8267,7 +8772,8 @@ ${movements[0].content}`.trim();
  // Choice mode vs Flip mode
  if (state.fcFormat === 'choice') {
  els.fcChoicesGrid.classList.remove('hidden');
- els.btnFcFlipReveal.classList.add('hidden');
+ if (els.fcFlipActionRow) els.fcFlipActionRow.classList.add('hidden');
+ if (els.fcFlipMicBox) els.fcFlipMicBox.classList.add('hidden');
  els.fcFlipGradeRow.classList.add('hidden');
 
  els.fcChoicesGrid.innerHTML = state.fcChoices
@@ -8290,7 +8796,8 @@ ${movements[0].content}`.trim();
  .join('');
  } else {
  els.fcChoicesGrid.classList.add('hidden');
- els.btnFcFlipReveal.classList.toggle('hidden', state.fcRevealed);
+ if (els.fcFlipActionRow) els.fcFlipActionRow.classList.toggle('hidden', state.fcRevealed);
+ if (state.fcRevealed && els.fcFlipMicBox && !state.fcFlipListening) els.fcFlipMicBox.classList.add('hidden');
  els.fcFlipGradeRow.classList.toggle('hidden', !state.fcRevealed);
  }
 
@@ -8917,6 +9424,7 @@ ${movements[0].content}`.trim();
 
  els.kdScriptBadge.textContent = cur.scriptLabel;
  els.kdRomajiBadge.textContent = cur.r;
+ if (els.kdSoundCaption) els.kdSoundCaption.textContent = `Sound: "${cur.r}" • Tap 🔊 Hear`;
  els.kdCounter.textContent = `${state.kdIndex + 1} / ${list.length}`;
  els.kdGhostChar.textContent = cur.char;
  els.kdGhostChar.classList.toggle('hidden', !state.kdShowGuide);
@@ -9448,6 +9956,7 @@ ${movements[0].content}`.trim();
 
  function renderManeView() {
  if (!els.panelMane) return;
+ renderManeSubModeSwitch();
  if (state.maneQueue.length === 0) state.maneQueue = shuffleArray(getManeCards());
  const card = state.maneQueue[state.maneIndex] || state.maneQueue[0];
 
@@ -10363,6 +10872,262 @@ Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brie
  ).join('');
  }
 
+
+ // ======================================================================
+ // v5.0 TAB 6 SUB-MODES: JOSHI-PAUSE READING STUDIO, TOKYO PASSPORT,
+ // 4-STEP ANTICIPATION DIALOGUE TREE & POCKET TOKYO STREET PHRASEBOOK
+ // ======================================================================
+ function stopJoshiReading() {
+ jrRunId++;
+ state.jrPlayingAll = false;
+ stopRenshuAudio(false);
+ if (els.btnJrPlayAll) els.btnJrPlayAll.textContent = '▶ Read All';
+ }
+
+ function stopTpMic() {
+ if (tpSpeechRec) {
+ try { tpSpeechRec.onresult = null; tpSpeechRec.onerror = null; tpSpeechRec.onend = null; tpSpeechRec.abort(); } catch (_) {}
+ tpSpeechRec = null;
+ }
+ }
+
+ function renderManeSubModeSwitch() {
+ const m = state.maneSubMode;
+ if (els.btnManeModeShadow) els.btnManeModeShadow.classList.toggle('active', m === 'shadow');
+ if (els.btnManeModeReading) els.btnManeModeReading.classList.toggle('active', m === 'reading');
+ if (els.btnManeModePassport) els.btnManeModePassport.classList.toggle('active', m === 'passport');
+ if (els.maneShadowControls) els.maneShadowControls.classList.toggle('hidden', m !== 'shadow');
+ if (els.maneShadowStage) els.maneShadowStage.classList.toggle('hidden', m !== 'shadow');
+ if (els.maneReadingStage) els.maneReadingStage.classList.toggle('hidden', m !== 'reading');
+ if (els.manePassportStage) els.manePassportStage.classList.toggle('hidden', m !== 'passport');
+ if (m !== 'reading') stopJoshiReading();
+ if (m !== 'passport') stopTpMic();
+ if (m === 'reading') renderJoshiReadingView();
+ if (m === 'passport') renderTokyoPassportView();
+ }
+
+ function formatJoshiSlashHtml(str) {
+ return escapeHtml(str).replace(/│/g, '<span class="joshi-slash">│</span>');
+ }
+
+ function renderJoshiReadingView() {
+ if (!els.jrLinesWrap) return;
+ const passage = JOSHI_READING_PASSAGES.find((p) => p.id === state.jrPassageId) || JOSHI_READING_PASSAGES[0];
+ if (state.jrActiveLineIdx >= passage.lines.length) state.jrActiveLineIdx = 0;
+
+ els.jrLineCounter.textContent = `Line ${state.jrActiveLineIdx + 1} / ${passage.lines.length}`;
+ els.jrPassagePills.innerHTML = JOSHI_READING_PASSAGES.map((p) => `
+ <button type="button" class="renshu-opt-pill ${p.id === passage.id ? 'active' : ''}" data-jr-passage="${escapeHtml(p.id)}">${escapeHtml(p.title)}</button>`).join('');
+
+ els.btnJrRomaji.classList.toggle('active', state.jrShowRomaji);
+ els.btnJrRomaji.textContent = state.jrShowRomaji ? 'Romaji: ON' : 'Romaji: OFF';
+ els.btnJrEnglish.classList.toggle('active', state.jrShowEnglish);
+ els.btnJrEnglish.textContent = state.jrShowEnglish ? 'English: ON' : 'English: OFF';
+ els.btnJrPlayAll.textContent = state.jrPlayingAll ? 'Reading...' : '▶ Read All';
+
+ els.jrLinesWrap.innerHTML = passage.lines.map((line, idx) => `
+ <button type="button" class="jp-read-line ${idx === state.jrActiveLineIdx ? 'is-active' : ''}" data-jr-line="${idx}">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+ <span class="accent-muted tabular" style="font-size:10px;font-weight:800;">LINE ${idx + 1}</span>
+ <span class="accent" style="font-size:11px;font-weight:700;">🔊 Tap to Hear</span>
+ </div>
+ <span style="font-size:16px;font-weight:700;line-height:1.55;color:var(--text-primary);">${formatJoshiSlashHtml(line.jp)}</span>
+ ${state.jrShowRomaji ? `<span style="font-size:13px;font-weight:600;line-height:1.5;color:var(--accent);">${formatJoshiSlashHtml(line.romaji)}</span>` : ''}
+ ${state.jrShowEnglish ? `<span class="text-sec" style="font-size:11.5px;line-height:1.45;">${escapeHtml(line.en)}</span>` : ''}
+ </button>`).join('');
+ }
+
+ async function playJoshiReadingLine(lineIdx, continueAfter = false) {
+ const passage = JOSHI_READING_PASSAGES.find((p) => p.id === state.jrPassageId) || JOSHI_READING_PASSAGES[0];
+ if (lineIdx < 0 || lineIdx >= passage.lines.length) {
+ stopJoshiReading();
+ renderJoshiReadingView();
+ return;
+ }
+ const myJrRun = continueAfter ? jrRunId : ++jrRunId;
+ state.jrActiveLineIdx = lineIdx;
+ state.jrPlayingAll = continueAfter;
+ renderJoshiReadingView();
+
+ const line = passage.lines[lineIdx];
+ const cleanJp = line.jp.replace(/│/g, '、');
+ stopReaderAudio(false);
+ stopCardAudio();
+ stopRenshuAudio(true);
+ const runId = ++renshuRunId;
+ const savedRate = state.browserRate;
+ state.browserRate = state.maneSpeed;
+ await speakRenshuPhrase({
+ text: cleanJp,
+ lang: 'ja',
+ forceOffline: state.maneOffline,
+ runId,
+ styleOverride: 'Clear Tokyo Japanese reading with natural breath pauses after Joshi particles'
+ });
+ state.browserRate = savedRate;
+
+ if (continueAfter && jrRunId === myJrRun && state.jrPlayingAll) {
+ if (lineIdx + 1 < passage.lines.length) {
+ setTimeout(() => {
+ if (jrRunId === myJrRun && state.jrPlayingAll) playJoshiReadingLine(lineIdx + 1, true);
+ }, 550);
+ } else {
+ state.jrPlayingAll = false;
+ renderJoshiReadingView();
+ showToast('Finished Joshi-Pause Reading passage!');
+ }
+ }
+ }
+
+ async function playPassportPhrase(textJp) {
+ stopReaderAudio(false);
+ stopCardAudio();
+ stopRenshuAudio(true);
+ const runId = ++renshuRunId;
+ const savedRate = state.browserRate;
+ state.browserRate = state.maneSpeed;
+ await speakRenshuPhrase({
+ text: textJp,
+ lang: 'ja',
+ forceOffline: state.maneOffline,
+ runId,
+ styleOverride: 'Warm, natural everyday Tokyo Japanese'
+ });
+ state.browserRate = savedRate;
+ }
+
+ function runPassportSpeakTest(targetJp, targetRomaji, label) {
+ const RecCtor = getSpeechRecognitionCtor();
+ if (!RecCtor) {
+ showToast('Speak test needs Chrome Web Speech API');
+ return;
+ }
+ stopTpMic();
+ stopRenshuAudio(false);
+ if (els.tpMicFeedback) els.tpMicFeedback.classList.remove('hidden');
+ if (els.tpMicStatus) els.tpMicStatus.textContent = `🎙️ Speak ${label}...`;
+ if (els.tpMicHeard) els.tpMicHeard.textContent = 'Listening...';
+ playToneSfx('start');
+ try {
+ const rec = new RecCtor();
+ tpSpeechRec = rec;
+ rec.lang = 'ja-JP';
+ rec.interimResults = true;
+ rec.continuous = false;
+ rec.maxAlternatives = 3;
+ let lastHeard = '';
+ rec.onresult = (ev) => {
+ let txt = '';
+ for (let i = 0; i < ev.results.length; i++) txt += ev.results[i][0].transcript;
+ lastHeard = txt.trim();
+ if (els.tpMicHeard) els.tpMicHeard.textContent = lastHeard || '—';
+ };
+ rec.onend = () => {
+ stopTpMic();
+ if (!lastHeard) {
+ if (els.tpMicStatus) els.tpMicStatus.textContent = 'No voice heard — tap Speak Test again';
+ return;
+ }
+ const ev = evaluateSpokenMatch(lastHeard, { japanese: targetJp, romaji: targetRomaji, kana: '' });
+ if (ev.score >= 55) {
+ playToneSfx('hit');
+ if (els.tpMicStatus) els.tpMicStatus.textContent = `✓ ${label} Locked (${ev.score}% match!)`;
+ } else {
+ playToneSfx('miss');
+ if (els.tpMicStatus) els.tpMicStatus.textContent = `Keep practicing (${ev.score}% match)`;
+ }
+ };
+ rec.onerror = () => {
+ stopTpMic();
+ if (els.tpMicStatus) els.tpMicStatus.textContent = 'Mic unavailable — check Chrome permissions';
+ };
+ rec.start();
+ } catch (_) {
+ stopTpMic();
+ showToast('Could not start mic — try again');
+ }
+ }
+
+ function renderTokyoPassportView() {
+ if (!els.manePassportStage) return;
+ if (els.btnTpBlind) {
+ els.btnTpBlind.classList.toggle('active', state.tpBlindMode);
+ els.btnTpBlind.textContent = state.tpBlindMode ? 'Show Text' : 'Hide Text (Cold Test)';
+ }
+ if (els.tpPoliteText) els.tpPoliteText.classList.toggle('hidden', state.tpBlindMode);
+ if (els.tpCasualText) els.tpCasualText.classList.toggle('hidden', state.tpBlindMode);
+
+ const branch = TOKYO_ANTICIPATION_TREE.find((b) => b.id === state.treeBranchId) || TOKYO_ANTICIPATION_TREE[0];
+ if (els.treeBranchPills) {
+ els.treeBranchPills.innerHTML = TOKYO_ANTICIPATION_TREE.map((b) => `
+ <button type="button" class="tree-branch-btn ${b.id === branch.id ? 'active' : ''}" data-tree-branch="${escapeHtml(b.id)}">
+ <span style="font-size:12.5px;font-weight:700;color:var(--text-primary);">${escapeHtml(b.label)}</span>
+ <span class="text-sec" style="font-size:11px;">${escapeHtml(b.localQ_romaji)}</span>
+ </button>`).join('');
+ }
+ if (els.treeStepsWrap) {
+ els.treeStepsWrap.innerHTML = `
+ <div class="tree-step-card">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+ <span class="pill-glow" style="padding:2px 9px;font-size:10px;">STEP 1 • YOUR OPENER</span>
+ <button type="button" class="btn-secondary" data-tp-say="初めまして！ラモーンです。イギリスのロンドンから来ました。日本語はまだまだですが、よろしくお願いします！" style="min-height:30px;padding:3px 9px;font-size:10.5px;">🔊 Hear</button>
+ </div>
+ <span style="font-size:13.5px;font-weight:700;">Hajimemashite! Ramōn desu. Igirisu no Rondon kara kimashita...</span>
+ </div>
+ <div class="tree-step-card">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+ <span class="pill-glow" style="padding:2px 9px;font-size:10px;">STEP 2 • LOCAL FOLLOWS UP</span>
+ <button type="button" class="btn-secondary" data-tp-say="${escapeHtml(branch.localQ_jp)}" style="min-height:30px;padding:3px 9px;font-size:10.5px;">🔊 Hear Local</button>
+ </div>
+ <span style="font-size:15px;font-weight:700;">${escapeHtml(branch.localQ_jp)}</span>
+ <span class="accent" style="font-size:12.5px;font-weight:600;">${escapeHtml(branch.localQ_romaji)}</span>
+ <span class="text-sec" style="font-size:11.5px;">${escapeHtml(branch.localQ_en)}</span>
+ </div>
+ <div class="tree-step-card">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+ <span class="pill-glow" style="padding:2px 9px;font-size:10px;">STEP 3 • YOUR PRE-WIRED REPLY</span>
+ <div style="display:flex;gap:5px;">
+ <button type="button" class="btn-secondary" data-tp-say="${escapeHtml(branch.politeA_jp)}" style="min-height:30px;padding:3px 9px;font-size:10.5px;">🔊 Polite</button>
+ <button type="button" class="btn-ghost" data-tp-say="${escapeHtml(branch.casualA_jp)}" style="min-height:30px;padding:3px 9px;font-size:10.5px;">🔊 Casual</button>
+ </div>
+ </div>
+ <span style="font-size:14.5px;font-weight:700;">Polite: ${escapeHtml(branch.politeA_jp)}</span>
+ <span class="accent" style="font-size:12.5px;font-weight:600;">${escapeHtml(branch.politeA_romaji)}</span>
+ <span class="text-sec" style="font-size:11.5px;">${escapeHtml(branch.politeA_en)}</span>
+ <span style="font-size:13px;font-weight:600;margin-top:4px;opacity:0.9;">Casual: ${escapeHtml(branch.casualA_romaji)}</span>
+ </div>
+ <div class="tree-step-card">
+ <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+ <span class="pill-glow" style="padding:2px 9px;font-size:10px;">STEP 4 • BOUNCE IT BACK</span>
+ <button type="button" class="btn-secondary" data-tp-say="${escapeHtml(branch.bounce_jp)}" style="min-height:30px;padding:3px 9px;font-size:10.5px;">🔊 Hear</button>
+ </div>
+ <span style="font-size:15px;font-weight:700;">${escapeHtml(branch.bounce_jp)}</span>
+ <span class="accent" style="font-size:12.5px;font-weight:600;">${escapeHtml(branch.bounce_romaji)}</span>
+ <span class="text-sec" style="font-size:11.5px;">${escapeHtml(branch.bounce_en)}</span>
+ </div>`;
+ }
+
+ if (els.sbCatPills) {
+ els.sbCatPills.querySelectorAll('[data-sb-cat]').forEach((b) => {
+ b.classList.toggle('active', b.getAttribute('data-sb-cat') === state.sbCat);
+ });
+ }
+ if (els.sbListWrap) {
+ const filtered = state.sbCat === 'all'
+ ? TOKYO_STREET_PHRASEBOOK
+ : TOKYO_STREET_PHRASEBOOK.filter((p) => p.cat === state.sbCat);
+ els.sbListWrap.innerHTML = filtered.map((p) => `
+ <div class="phrase-card">
+ <div style="min-width:0;display:flex;flex-direction:column;gap:2px;">
+ <span style="font-size:14.5px;font-weight:700;color:var(--text-primary);">${escapeHtml(p.jp)}</span>
+ <span class="accent" style="font-size:12.5px;font-weight:600;">${escapeHtml(p.romaji)}</span>
+ <span class="text-sec" style="font-size:11.5px;">${escapeHtml(p.en)}</span>
+ </div>
+ <button type="button" class="btn-secondary" data-tp-say="${escapeHtml(p.jp)}" style="min-height:38px;padding:5px 11px;font-size:11.5px;flex-shrink:0;">🔊</button>
+ </div>`).join('');
+ }
+ }
+
  function loadBrowserVoices() {
  if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
  state.speechSynthSupported = false;
@@ -11247,6 +12012,7 @@ Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brie
  });
 
  els.btnFcFlipReveal.addEventListener('click', handleFcFlipReveal);
+ if (els.btnFcFlipSpeak) els.btnFcFlipSpeak.addEventListener('click', handleFcFlipSpeak);
  els.btnFcGradeAgain.addEventListener('click', () => handleFcFlipGrade(false));
  els.btnFcGradeGotit.addEventListener('click', () => handleFcFlipGrade(true));
  els.btnFcPlayAudio.addEventListener('click', playCurrentFlashcardAudio);
@@ -11724,6 +12490,95 @@ Also provide a crisp, specific 1-line Tokyo coaching tip (max 24 words) and brie
  renderPlaybackUI();
  closeSettingsModal();
  });
+
+
+ // v5.0 Tab 6 3-Mode Switcher + Joshi Reading + Tokyo Passport + Anticipation Tree + Street Phrasebook
+ if (els.btnManeModeShadow) {
+ els.btnManeModeShadow.addEventListener('click', () => { state.maneSubMode = 'shadow'; renderManeSubModeSwitch(); });
+ }
+ if (els.btnManeModeReading) {
+ els.btnManeModeReading.addEventListener('click', () => { state.maneSubMode = 'reading'; renderManeSubModeSwitch(); });
+ }
+ if (els.btnManeModePassport) {
+ els.btnManeModePassport.addEventListener('click', () => { state.maneSubMode = 'passport'; renderManeSubModeSwitch(); });
+ }
+ if (els.jrPassagePills) {
+ els.jrPassagePills.addEventListener('click', (e) => {
+ const btn = e.target.closest('[data-jr-passage]');
+ if (!btn) return;
+ stopJoshiReading();
+ state.jrPassageId = btn.getAttribute('data-jr-passage');
+ state.jrActiveLineIdx = 0;
+ renderJoshiReadingView();
+ });
+ }
+ if (els.btnJrRomaji) {
+ els.btnJrRomaji.addEventListener('click', () => { state.jrShowRomaji = !state.jrShowRomaji; renderJoshiReadingView(); });
+ }
+ if (els.btnJrEnglish) {
+ els.btnJrEnglish.addEventListener('click', () => { state.jrShowEnglish = !state.jrShowEnglish; renderJoshiReadingView(); });
+ }
+ if (els.btnJrPlayAll) {
+ els.btnJrPlayAll.addEventListener('click', () => {
+ stopJoshiReading();
+ jrRunId++;
+ playJoshiReadingLine(0, true);
+ });
+ }
+ if (els.btnJrStop) {
+ els.btnJrStop.addEventListener('click', () => { stopJoshiReading(); renderJoshiReadingView(); });
+ }
+ if (els.jrLinesWrap) {
+ els.jrLinesWrap.addEventListener('click', (e) => {
+ const btn = e.target.closest('[data-jr-line]');
+ if (!btn) return;
+ stopJoshiReading();
+ playJoshiReadingLine(parseInt(btn.getAttribute('data-jr-line'), 10), false);
+ });
+ }
+ if (els.btnTpBlind) {
+ els.btnTpBlind.addEventListener('click', () => { state.tpBlindMode = !state.tpBlindMode; renderTokyoPassportView(); });
+ }
+ if (els.btnTpPlayPolite) {
+ els.btnTpPlayPolite.addEventListener('click', () => playPassportPhrase('初めまして！ラモーンです。イギリスのロンドンから来ました。日本語はまだまだですが、よろしくお願いします！'));
+ }
+ if (els.btnTpPlayCasual) {
+ els.btnTpPlayCasual.addEventListener('click', () => playPassportPhrase('ロンドンから来たよ！まだ勉強中だけど、よろしくね！'));
+ }
+ if (els.btnTpTestPolite) {
+ els.btnTpTestPolite.addEventListener('click', () => runPassportSpeakTest(
+ '初めましてラモーンですイギリスのロンドンから来ました日本語はまだまだですがよろしくお願いします',
+ 'Hajimemashite Ramōn desu Igirisu no Rondon kara kimashita Nihongo wa mada mada desu ga yoroshiku onegaishimasu',
+ 'Polite Tokyo Passport'
+ ));
+ }
+ if (els.btnTpTestCasual) {
+ els.btnTpTestCasual.addEventListener('click', () => runPassportSpeakTest(
+ 'ロンドンから来たよまだ勉強中だけどよろしくね',
+ 'Rondon kara kita yo mada benkyō-chū da kedo yoroshiku ne',
+ 'Casual Tokyo Passport'
+ ));
+ }
+ if (els.manePassportStage) {
+ els.manePassportStage.addEventListener('click', (e) => {
+ const branchBtn = e.target.closest('[data-tree-branch]');
+ if (branchBtn) {
+ state.treeBranchId = branchBtn.getAttribute('data-tree-branch');
+ renderTokyoPassportView();
+ return;
+ }
+ const catBtn = e.target.closest('[data-sb-cat]');
+ if (catBtn) {
+ state.sbCat = catBtn.getAttribute('data-sb-cat');
+ renderTokyoPassportView();
+ return;
+ }
+ const sayBtn = e.target.closest('[data-tp-say]');
+ if (sayBtn) {
+ playPassportPhrase(sayBtn.getAttribute('data-tp-say'));
+ }
+ });
+ }
 
  // Voice list listener
  if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
